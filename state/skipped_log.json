@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_57870",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497654",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-23"
-  },
-  {
-    "id": "tg-koreaworld111_57871",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-23"
-  },
-  {
-    "id": "tg-koreaworld111_57874",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-23"
-  },
-  {
     "id": "tg-Crazy_Koreans_497571",
     "reason": "filter: same story already looked at",
     "run": "2026-11-23"
@@ -2497,6 +2477,26 @@
   {
     "id": "rss-Google_News_EN-CBMirgJBVV95cUxOV1RWVHhkR0RuZ2dEUnllZkFFbG1KOUVwNi1nLWpsV0oxaUFQNkttXzk1c1FPQ3h4SHFSdjFsbVJjdVNoQi1zS",
     "reason": "Calvin Klein engagement ranking vs 33 other celebrities (comparison, rule 3)",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498374",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498376",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498377",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-koreaworld111_58032",
+    "reason": "filter: same story already looked at",
     "run": "2026-11-28"
   }
 ]
