@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_498385",
     "reason": "filter: not about BTS",
     "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498373",
+    "reason": "casual food remark from a member, no news value",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-koreaworld111_58033",
+    "reason": "casual food remark from a member, no news value",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498378",
+    "reason": "speculation about a teaser, rumor-style, no confirmed news",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498379",
+    "reason": "release date and song length only from aggregator, not confirmed by official source or 2 outlets; related news already posted",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498380",
+    "reason": "speculation about a teaser, rumor-style, no confirmed news",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498381",
+    "reason": "fan channel recruitment ad, not news",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498382",
+    "reason": "private property purchase and speculation about private use, unofficial (personal life / private places rule)",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMilgFBVV95cUxPSU1IbXJuaUgyUGpyY3g0N3RmU3dEWkNNRGNhd0tMT2xDVm5iZXY3NDR0SVlkaVFnUDlqU244WWRqNlgxLWFHU",
+    "reason": "Melon Album of the Year already posted on 15 Nov (rss-Google_News_EN CBMikw item)",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiiwFBVV95cUxMeGdMb2h4ZXpsNTBjNlRjYU52TFczMXR4NHNScFhoTjJNbHYxcnNKcy0tYlVzRWJrNF81QW1vNDE1eFFjeENva",
+    "reason": "MAMA Album of the Year: single RSS headline, no second outlet found in search; WebSearch did not confirm the win",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMixwFBVV95cUxNVjdOR0lBLXZ0WUZNZ1JlVllvdDgwOE1aTFFXaHN2Tld3SlJqdS16LVZDWF9TZDFib3M2VjNDblI3QmRfal9aM",
+    "reason": "compares a member's interactions with Jennie and other brand ambassadors: comparison with other artists, banned",
+    "run": "2026-11-28"
   }
 ]
