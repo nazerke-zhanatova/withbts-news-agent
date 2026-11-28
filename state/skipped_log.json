@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83668",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-23"
-  },
-  {
     "id": "tg-Crazy_Koreans_497694",
     "reason": "filter: same story already looked at",
     "run": "2026-11-24"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMixwFBVV95cUxNVjdOR0lBLXZ0WUZNZ1JlVllvdDgwOE1aTFFXaHN2Tld3SlJqdS16LVZDWF9TZDFib3M2VjNDblI3QmRfal9aM",
     "reason": "compares a member's interactions with Jennie and other brand ambassadors: comparison with other artists, banned",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498396",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-11-28"
   }
 ]
