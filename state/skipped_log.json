@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497694",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_497695",
     "reason": "filter: same story already looked at",
     "run": "2026-11-24"
@@ -2497,6 +2492,36 @@
   {
     "id": "tg-Crazy_Koreans_498396",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-koreaworld111_58034",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498386",
+    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; screenshot only, nothing factual beyond the photo; part of the 5-story group, skipped as one",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498388",
+    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498390",
+    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498392",
+    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
+    "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498394",
+    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
     "run": "2026-11-28"
   }
 ]
