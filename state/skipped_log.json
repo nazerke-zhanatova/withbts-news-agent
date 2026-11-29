@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497757",
-    "reason": "Weverse Go app and THE CITY Singapore launch: real (Korea JoongAng Daily, Business Today, official Weverse post), but no verifiable photo: the only image is an unlabelled 7-member group shoot with no caption or credit naming who is pictured, and the JoongAng photos name no members. Held for the photo rule (rule 5)",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_497762",
     "reason": "military service: anonymous eyewitness accounts and rumours about V's reserve training, no official statement (rules 3, 15)",
     "run": "2026-11-24"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMiswFBVV95cUxQSFA4TTB6Uks3OWNZbDB0RTgyOEhGaWF5NmxNUUlxY1pMY1ZwZkRFekV1V1dkcGtwd1I4RDZ2SVJmdVdFZ0FEQ",
     "reason": "Strawberry Red BTS Frappuccino (DANAMIC): WebSearch found no BTS Starbucks drink, only a different holiday menu; single source, not verified (rule 1)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498462",
+    "reason": "filter: not about BTS",
     "run": "2026-11-29"
   }
 ]
