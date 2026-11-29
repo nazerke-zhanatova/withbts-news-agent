@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497790",
-    "reason": "member liked and commented on a non-member's post about a baby (private family content, rule 3); not news",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497791",
     "reason": "fan-taken concert photos with fan commentary; no news event",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_498508",
     "reason": "filter: not about BTS",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-btsnewsru0_83862",
+    "reason": "filter: same story already looked at",
     "run": "2026-11-29"
   }
 ]
