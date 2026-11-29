@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_57875",
-    "reason": "member comment on a fan post about Thailand; minor, no verified member photo for the cover",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-koreaworld111_57876",
     "reason": "member comment on a fan post about Indian films; no news",
     "run": "2026-11-24"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_498438",
     "reason": "Jin Taiwan fan projects and Jin-set restaurant: single StarNews source, second outlet not found (rule 1); Bangkok Dec 3/5/6 dates only from non-official sites, concert dates need official source (rule 16)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498440",
+    "reason": "filter: not about BTS",
     "run": "2026-11-29"
   }
 ]
