@@ -2498,5 +2498,45 @@
     "id": "tg-btsnewsru0_83860",
     "reason": "filter: same story already looked at",
     "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498463",
+    "reason": "fan artwork by an artist (Chu Iran portraits), not BTS news; aggregator item with no official or trusted source",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498472",
+    "reason": "rule 3: speculation from a detail inside a member's private home (diffuser in a story photo)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498476",
+    "reason": "rule 8: Hublot Jung Kook campaign already posted (tg-koreaworld111_57977, 26 Nov); behind-the-scenes clip adds no new product, date or event",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498477",
+    "reason": "rule 8: same Hublot Jung Kook campaign as tg-koreaworld111_57977 (26 Nov); no new product, date or event",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-btsnewsru0_83849",
+    "reason": "rule 5: no member photo from a permitted source (media file shows food only); Weverse food remark not posted",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMikAFBVV95cUxPQm9qNTJHRGFRaHU2TEdLbnZVeEtvVWVUNWxsRWoxaEtDVVBvTFRJR0E3bjUzMXhrZ0xNZTVRbEdsUmxSMjJtU",
+    "reason": "rule 3: dating rumor about Jimin and another artist; rumors are never posted",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiogFBVV95cUxPV1BnNXYwVl9kS3dxZ3lpR3JwXzFKU2hBUnJLZmVkOWlLZEZXOHBHNVk3R1hhQmsyZXJOa2V4ZERJS0ZCLTNaN",
+    "reason": "rule 1: Jung Kook Love Is Blind / Code Kunst teaser not confirmed by a second outlet or the brand (WebSearch found no matching photos); not posted",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiO0FVX3lxTFBYMENWM0hCS09ZWlI0dHhMTF9YUm90dy1oU1FSVmEzWjZWWGd2Yl94ZVpGVEZya1ZHS0dN",
+    "reason": "rule 5: ARIRANG Bangkok concerts (3, 5, 6 Dec, Rajamangala) confirmed by Nation Thailand and Thairath, but no all-7 photo from a permitted source; ticket sale dates conflict (rule 16). Held, see notes_for_nazerke",
+    "run": "2026-11-29"
   }
 ]

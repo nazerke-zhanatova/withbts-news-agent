@@ -523,3 +523,16 @@ Held or skipped in this run:
 2. **Weekly schedule list (tg-Crazy_Koreans_498397).** Many dates and times in MSK from one fan channel, including tour dates in Bangkok, Kuala Lumpur, Singapore, Jakarta, Melbourne, Sydney and Hong Kong. No official notice was read, and the list mixes items already posted with new ones. Not posted as a digest (rule 16).
 3. **V Harper's Bazaar Korea and Taehyung remarks (tg-Crazy_Koreans_498398, 498399).** WebSearch confirmed the V December cover pictorial, which is already covered by earlier posts. No Taehyung Harper's Bazaar interview was found. The Calvin Klein reaction ranking compares Jung Kook with other celebrity partners (rule 3), so it is skipped.
 4. **Fan clips (tg-Crazy_Koreans_498402, 498403, 498405, 498406, 498407, 498408).** Six fan-shot videos with fan commentary. Not official or trusted videos (rules 5c and 12b), so not posted.
+
+## 2026-11-29 run (10 candidates, Crazy_Koreans / btsnewsru0 aggregator items and 3 Google News items): 1 post queued
+
+Queued: `queue/tg-Crazy_Koreans_498478.json`. LSOUL (Vietnamese fashion brand) official account posted a photo of V in Yeom Jeans at the ARIRANG soundcheck in Gaoxiong. Photo is the candidate's first frame (`media/tg-Crazy_Koreans_498478_0.jpg`), credited to LSOUL. V is named in the brand caption as relayed by the fan channel; please check the LSOUL post itself before approving. Carousel left empty, the other three frames are fashion model shots, not members.
+
+Held or skipped, for your information:
+1. **ARIRANG Bangkok concerts, 3, 5 and 6 Dec at Rajamangala National Stadium (Google News item, Howl.Link).** Two outlets confirm the dates (Nation Thailand, Thairath). No all-7 photo from a permitted source was found: the JoongAng photos are captioned only "BTS performs during a concert in Brazil", and the candidate photo is a stadium view. Ticket sale dates conflict (9 June vs 10/11 June), so no ticket info. A Bangkok concert post with an all-7 photo would be a new post; please supply one or approve a photo.
+2. **Taehyung Weverse food remark (tg-btsnewsru0_83849).** Only a food photo in the candidate; no member photo, so not posted. A Weverse screenshot with V or the Weverse photo itself would allow a post.
+3. **Hublot Jung Kook behind-the-scenes clips (tg-Crazy_Koreans_498476, 498477).** Same campaign as tg-koreaworld111_57977 (26 Nov). Not posted under rule 8.
+4. **Jung Kook «Love Is Blind» with Code Kunst photos (Google News item).** WebSearch found no Code Kunst link or new photos. Not posted.
+5. **Jimin and Jeongyeon rumor (Google News item).** Rumor, not posted.
+6. **Namjoon story diffuser (tg-Crazy_Koreans_498472).** Speculation from a detail in a private home. Not posted (rule 3).
+7. **Chu Iran fan art (tg-Crazy_Koreans_498463).** Fan artwork, not news. Not posted.
