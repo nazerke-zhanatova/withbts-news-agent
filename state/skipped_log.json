@@ -2498,5 +2498,50 @@
     "id": "tg-koreaworld111_58041",
     "reason": "filter: same story already looked at",
     "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498457",
+    "reason": "Namjoon story photo of a temple arch with no caption or member in frame; text is a fan write-up on the temple history, no official or news source for the place (rules 1, 5)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498459",
+    "reason": "fraud victim story (Ufa, REN TV): not BTS news, personal case of a private person (rule 3)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498460",
+    "reason": "channel promo (MAX messenger reminder), not news",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498461",
+    "reason": "TXT Weverse live about BigHit history: news is about TXT, not BTS; video link not from an official channel; no BTS member photo available (rules 5, 5c)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMigwFBVV95cUxPaERhczB4VzNxTzNRZ1JqWTc5OEwwa0hlV1k5RlNwYzJFSXp0enJJRHVxS1FHWWxnaFdBMzY2UDlRUGlvYTQ2c",
+    "reason": "Mashable 'how to watch in cinemas' headline only; cinema ticket and screening details need an official source (rule 16); no second outlet read",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMijwFBVV95cUxOclRJcnZkVEJKWlZ1T0RadU12NTZNMWdERm8zZldKVUNNd0VEMWZ6alN4LUZGRWJmNGdrRlh1NTRQOGZNT2FJd",
+    "reason": "Grammy non-submission: framed as snub/boycott (negativity risk), and the members' statement is from 29 July, not new; not posted",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiaEFVX3lxTE9jbWZDNk1ObV82ODF1b3dlVzdBa0dMY1liaDVPVDQwNnktYTJTNTRTZUgzeTFYc1RvRGpVZEl5ZmJBMTJudkp3U",
+    "reason": "GMA 'V shares snaps' from the tour: no GMA Bangkok story found in search, so the snaps and photo owner could not be verified; Bangkok dates not confirmed by an official notice in this run",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMizwFBVV95cUxPWHJNbGNYWS1tdGc1V2M3QmxUeUlyQ0F4UjB3NndYX1ZTblNhNXRRY1hvRUVTVkZLSk9wLUpOZVR6djAzQ1hiM",
+    "reason": "Straits Times infographic promo (newspaper tie-in), not BTS news",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiswFBVV95cUxQSFA4TTB6Uks3OWNZbDB0RTgyOEhGaWF5NmxNUUlxY1pMY1ZwZkRFekV1V1dkcGtwd1I4RDZ2SVJmdVdFZ0FEQ",
+    "reason": "Strawberry Red BTS Frappuccino (DANAMIC): WebSearch found no BTS Starbucks drink, only a different holiday menu; single source, not verified (rule 1)",
+    "run": "2026-11-29"
   }
 ]
