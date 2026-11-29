@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497670",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_497672",
     "reason": "filter: link already used in a post",
     "run": "2026-11-24"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-Crazy_Koreans_498446",
     "reason": "filter: same story already looked at",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-koreaworld111_58040",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498448",
+    "reason": "fan chit-chat about a Christmas tree decoration; no news",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-koreaworld111_58039",
+    "reason": "weekly fan playlist positions (Dr. Jin, Arirang, Rapline); chart/playlist claims not verified by 2 outlets or an official source",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498449",
+    "reason": "fan video clip of members discussing stage movement; fan video, not official or news media, no news event",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMisAFBVV95cUxPQXJ6YUJCX3liR1lWbG02VXZzVnpVb1BxTTZhVUNaejVqeWFCNXMxRGVYZHBDQWpXRGdnWGdMdTU1NHpTMjNaai1tN0Zxb0dGWXZwM2tnMC1mOUFsc0t0dklhSm93enlJNFN3YkY1QXNXVHZydlZlaHVsck1PdUk3bTdjRXZfOHhGd2JqTGdRY0NUTkZnSkVSeFVsWDFUdFFjb1A4SFFXbU1xUDhIb3BZQw?oc=5",
+    "reason": "Jin thanks Kaohsiung fans: only an allkpop headline; no member quote found in search and no second outlet (rule 1)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiywFBVV95cUxOc1NXR3Q0bDBxeGJrSVhBS05IdzhqVWxxdWotX3FRVTg2U2xDem5ES3o5Z3VsMGlqM1FpRC1ZdG51OXJLZzFtSHhRbWNOU0t6ZkVDNmd4cXRHTGl2WTlPMTQ3Wk9VOER0UlJKMi1nSDFjYzBOc3BjRzJDMTF2b1JMZ09GNGVIc2VDXzM4UGVNMy1LVmViRDFQTDdLaDhlaXFYSU43T3RjdHJub0hkZkdCcF9oS3BGb0JMT1FoQ015S1EwaHZYYnRvb1lyWQ?oc=5",
+    "reason": "Singapore THE CITY ARIRANG travel guide: promo/travel listicle, not new news; Singapore event already posted",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiugFBVV95cUxOamhQc3F1bVNITnRlZ0Y3RkJhTVhXT2VScU1EWW1RdVRFSFVfNVlmaHE0TkdGaERpUXNubFdQb3JhRnRwYmFYQlNFSHVuT0JRVnhJdUpSUTRiRjkwc19Pa1BjNDFQR1Bma05IcEhhVktEZ1FjZi0yb0lwTXlQM2hUS0NGQ3RCaXVRRVJtR0d5YW11VktJY2FwSjdCSE5RUFRsZUc3cEJUUkE0MGVBcW5iUTFqelc0UXBZc1E?oc=5",
+    "reason": "year-in-review piece on the BTS Comeback Live; not new news",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMidEFVX3lxTE5ZX1phR3BrOHFuTjhZRXNBRWNEQWdUZ1pnU2tRWnRFYUZ3UzBtSnRqT3E0cmNFbkpVRUlIZ3lJRS1YeFZwdFh5VlNGVEVSWjBwLWJMaTVGcHFUVUpMQi1oa29Uam11a3RaZVJyS0RpRElFVDBO?oc=5",
+    "reason": "MAMA top artist prize: already posted (tg-Crazy_Koreans_496509 and digest-tg-Crazy_Koreans_496463), rule 8",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiigFBVV95cUxOTXBzb0VSTnM1Qkg4WXdTSXZTdkdGZW9SUnhZdlBDeE9PWGQycS1BR0k0ZjFUa0pHdlFaMGpUdlRDaEFNQ05zT1RJaU1BRzEwSTRKR083V1ZuZExYQ3pMSFNTdUVpQWNPbGdqbk1sQlRidXBidmJrYm1BcThoWUVlMFRFZEVIYWpJeUE?oc=5",
+    "reason": "ARIRANG Album of the Year: already posted (Melon album of the year, rss item 15 Nov); analysis piece, not new news",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiZ0FVX3lxTE5PeWpmZDNkV21lY2dvQktIUEY2dXlLYjk5ZzBhVThPcDAtZC1xYXlNdXJQQml3cW82WFZCdzZ0ZDFpa0psMG1zWFlUTVBmUDhDbkZpdnpyNEluclZtTFRkcHZYa0Fiamc?oc=5",
+    "reason": "MAMA top artist prize: same story already posted (rule 8)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMieEFVX3lxTE9RelQyVlcwbWJScnY3eE4wSXRMME9xaWZlOWE0T1NONjRVT3hfUXdjMXh2VzM0VmZkUF9Vdy05OUxVZVFDa3ROQ01pQVc5d19wMGVGYlZCb1ZreDc4WHZvSVItMW9uSFBoR2xIMjY0MEQ2M281ZC14aw?oc=5",
+    "reason": "Kim Seok-jin set at a Kaohsiung restaurant: only a Korean headline; search found no second outlet or official source (rule 1)",
     "run": "2026-11-29"
   }
 ]
