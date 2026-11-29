@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497720",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_497721",
     "reason": "filter: same story already looked at",
     "run": "2026-11-24"
@@ -2498,5 +2493,10 @@
     "id": "tg-Crazy_Koreans_498408",
     "reason": "fan clip with fan commentary, not an official or trusted video (rules 5c, 12b)",
     "run": "2026-11-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498425",
+    "reason": "filter: not about BTS",
+    "run": "2026-11-29"
   }
 ]
