@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497718",
-    "reason": "daily aggregator digest: leaked magazine scans, political comment, unverified APEA/export/chart items; the only verifiable item (RM APEC) is from 2025, not new; no digest of 2+ verified items",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497719",
-    "reason": "repost of 497718 digest (pinned copy), duplicate",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497671",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497697",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497731",
-    "reason": "fan caption with Kaohsiung Day-3 concert photos from a fan channel; photos not from an official or news source, no news event",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497750",
-    "reason": "weekly Spotify chart positions from a fan channel; no current chart confirmation found in search, chart stats not verified by 2 outlets",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497751",
-    "reason": "empty repost: Jung Kook comment on a dancer's noodle post, no news",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497752",
-    "reason": "fan post about a fan's outfit and a member's reaction to it; not news, no official or news source",
-    "run": "2026-11-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497756",
-    "reason": "RRR film account reacting to an ARMY post about Naatu Naatu; single fan-channel source, not BTS news",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_497757",
     "reason": "Weverse Go app and THE CITY Singapore launch: real (Korea JoongAng Daily, Business Today, official Weverse post), but no verifiable photo: the only image is an unlabelled 7-member group shoot with no caption or credit naming who is pictured, and the JoongAng photos name no members. Held for the photo rule (rule 5)",
     "run": "2026-11-24"
