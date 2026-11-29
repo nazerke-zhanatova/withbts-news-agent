@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497811",
-    "reason": "promo for another channel (MAX app), no BTS news",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497812",
     "reason": "old 2016 KCON performance clip, not new news",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMivAFBVV95cUxOVEdQMFVGWTJRblR3WDlaTHE5X3NXUFZiR1ZkMUlrVko0MS1OajRGSjRfX1FjRy15ak1kZXVRWGFWY2RzYnl2VWpUVmxLcEQ0azFtTXp2YUdpa3ExNVhoakctWDV3RVJiZW9vaHVvYkdDV3VBRnZQWVpaMjJZQi1yOHhxVjZtOFNyZ2Q0WlEzUlh1T3NETnEtRUU3TDZFaU5ybnJmdVFLZXQyZ2ZiUkdzMzhDVzduN1VfM0d4SA",
     "reason": "rule 8: Arirang vinyl sales records (Korea Times, Outlook India confirm) are March-August news recapped in a year-review piece; no new detail",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498539",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-11-29"
   }
 ]
