@@ -2498,5 +2498,30 @@
     "id": "tg-btsnewsru0_83862",
     "reason": "filter: same story already looked at",
     "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498489",
+    "reason": "rule 3/rule 8: fansite archive recap of old Stanford tour clips; no new date, product or event",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498517",
+    "reason": "rule 8: fan archive recap of old Las Vegas concert videos; no new news",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498526",
+    "reason": "rule 8: fan-shot archive video recap (Dynamite bonus clip); no new news",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMinAFBVV95cUxNM2ZieFF5R1ZybExuRGUtbjRyS19ab3lmT0NfUHJPV1F5N0tfSFRROFVCZ01tUFR1RklCNkJyN1dUeWlrTGt4Z",
+    "reason": "rule 1/rule 5: V 'visuals at event' (Chosunbiz) names no event or fact; only Chosunbiz and Chosun Ilbo (same group) found, no second independent outlet and no photo",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMijgFBVV95cUxNSHl5OEtSWlptYWszSFBxUUNZU2kxenlPYXpiTEJIaEt3WVJPUXM5ZklESGk0Z1Z1MVp6Q2lPUmx2T1FTWVA5W",
+    "reason": "rule 1/rule 2: V 'luxurious visuals at event' (Chosun Ilbo) names no event or fact; same Chosun group as Chosunbiz, no second independent outlet",
+    "run": "2026-11-29"
   }
 ]
