@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497778",
-    "reason": "fan-filmed fancam clip of a concert performance; fan video, not official or news media",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497780",
-    "reason": "fashion item (PDF Channel hat) from a fan channel only; WebSearch found no coverage of Jimin or the hat; no brand post, needs 2 outlets",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497781",
-    "reason": "fan-taken Jimin concert photos with praise text; no news event, fan content",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497790",
     "reason": "member liked and commented on a non-member's post about a baby (private family content, rule 3); not news",
     "run": "2026-11-25"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_498487",
     "reason": "filter: same story already looked at",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-koreaworld111_58042",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498499",
+    "reason": "filter: not about BTS",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498508",
+    "reason": "filter: not about BTS",
     "run": "2026-11-29"
   }
 ]
