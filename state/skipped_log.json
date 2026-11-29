@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497662",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_497665",
     "reason": "filter: same story already looked at",
     "run": "2026-11-24"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_498420",
     "reason": "fan recollection of Jimin reading a letter at Japan concerts; old event, not new news, fan clip (rules 8, 12b)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498429",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-11-29"
   }
 ]
