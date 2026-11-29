@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497711",
-    "reason": "fan meme about video screen time, no news",
-    "run": "2026-11-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_497712",
     "reason": "fan meme about video screen time, no news",
     "run": "2026-11-24"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMieEFVX3lxTE9RelQyVlcwbWJScnY3eE4wSXRMME9xaWZlOWE0T1NONjRVT3hfUXdjMXh2VzM0VmZkUF9Vdy05OUxVZVFDa3ROQ01pQVc5d19wMGVGYlZCb1ZreDc4WHZvSVItMW9uSFBoR2xIMjY0MEQ2M281ZC14aw?oc=5",
     "reason": "Kim Seok-jin set at a Kaohsiung restaurant: only a Korean headline; search found no second outlet or official source (rule 1)",
+    "run": "2026-11-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498450",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-11-29"
   }
 ]
