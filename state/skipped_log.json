@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_57917",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-koreaworld111_57924",
     "reason": "filter: link already used in a post",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_498591",
     "reason": "duplicate of tg-Crazy_Koreans_498588",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-koreaworld111_58054",
+    "reason": "filter: not about BTS",
     "run": "2026-11-30"
   }
 ]
