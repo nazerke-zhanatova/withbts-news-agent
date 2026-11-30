@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497927",
-    "reason": "Singapore THE CITY ARIRANG already posted (tg-Crazy_Koreans_495512, Weverse notice); chart part unverified, see tg-koreaworld111_57934",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-koreaworld111_57939",
     "reason": "BreakTudo Awards 2026 winners not found in search; 2025 results name different winners",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_498640",
     "reason": "caption-only repost of the 498630 quote, no news or media",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-koreaworld111_58063",
+    "reason": "filter: not about BTS",
     "run": "2026-11-30"
   }
 ]
