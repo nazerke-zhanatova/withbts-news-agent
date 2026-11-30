@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497814",
-    "reason": "Calvin Klein holiday campaign with Jung Kook already posted (6 and 17 Nov); unwrap video not confirmed by any outlet",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497852",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMiWEFVX3lxTE9fc2JpbDBDUTBiekJmR1F3a25hOFZrZXl4Wm1tT09RUTNQcmZnOXR4bGhRX25xQjNmMk9KOVNJZXNmUFg1OTBQa",
     "reason": "Duplicate of the Goyang 480,000 story (same unsupported figure, second Korean outlet); see the skip for the first item (rules 1, 2, 8)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498542",
+    "reason": "filter: same story already looked at",
     "run": "2026-11-30"
   }
 ]
