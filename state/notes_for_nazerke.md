@@ -554,3 +554,10 @@ Queued: `queue/tg-Crazy_Koreans_498544.json`. Fan-project bus at the HYBE buildi
 Held or skipped, for your information:
 1. **Harper's Bazaar Thailand V pictorial with Cartier (tg-Crazy_Koreans_498553).** The repost names the Thai account but gives no link. One X post (VonTidal) claims it; no article or Thai edition was found. The Korean December Harper's Bazaar cover is already posted. If you find the Harper's Bazaar Thailand post link, a short post can go out.
 2. **Singapore extra tickets on 1 Dec (Straits Times and CNA, Google News items).** Both outlets report that Live Nation Singapore voided resale tickets on 30 Nov and releases voided passes plus a few extra seats via Ticketmaster Singapore at noon on 1 Dec (Singapore time, which is 09:00 Almaty time). Rule 16 needs an official source, and I found no BIGHIT MUSIC, Weverse or Ticketmaster notice, so no post. The sale is tomorrow, so if the Ticketmaster or Weverse notice is confirmed, a post could go out quickly. Photo would need an all-7 Arirang photo (none found in the library for this run).
+
+## 2026-11-30 run (10 candidates, batch 498617 to 498640): nothing queued
+
+No queue files this run. All 10 candidates were skipped (reasons are in state/skipped_log.json):
+1. **Harper's Bazaar Korea V "unpublished photos" and interview parts 1 and 2 (tg-Crazy_Koreans_498617, 498623).** The V December pictorial is already posted. WebSearch found no magazine release of unpublished photos or an interview part 1. If you find the Harper's Bazaar Korea link, a short update post could go out.
+2. **Jin birthday poster project in St Petersburg metro (tg-Crazy_Koreans_498638).** Fan project with a fundraising appeal for the V birthday project. No official source, so not posted.
+3. **Jimin hair-care Stories with a Lador guide (tg-Crazy_Koreans_498633, koreaworld111_58053).** Product promo; the Stories link cannot be viewed.
