@@ -1704,5 +1704,26 @@
       "instagram": "18080112311568017",
       "threads": "18113359121578529"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_498647",
+    "time": "2026-12-01T02:29+05:00",
+    "headline": "ARIRANG 2026 жылдың ең көп тыңдалған альбомы",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/498647",
+      "https://t.me/Crazy_Koreans/498650"
+    ],
+    "credits": [
+      "Deezer",
+      "SNEP",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19577",
+      "instagram": "17962973970271429",
+      "threads": "18134577895872528"
+    }
   }
 ]
