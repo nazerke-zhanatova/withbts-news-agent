@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_57907",
-    "reason": "Repost of the same Calvin Klein shoot as tg-koreaworld111_57890: duplicate (rule 8)",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-koreaworld111_57908",
-    "reason": "TikTok clips of the Calvin Klein x Jung Kook campaign via fan channel: same campaign, not new; TikTok links not verified as official",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497838",
     "reason": "Photographer's personal post of behind-the-scenes Jung Kook Calvin Klein shots: same campaign already posted; not an official or news-media source",
     "run": "2026-11-25"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_498544",
     "reason": "filter: link already used in a post",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498562",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498573",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-11-30"
   }
 ]
