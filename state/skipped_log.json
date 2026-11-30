@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497989",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497990",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-koreaworld111_57976",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497992",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497994",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497995",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497996",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-btsnewsru0_83680",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-koreaworld111_57951",
-    "reason": "duplicate: same j-hope Instagram post as tg-koreaworld111_57941, posted once",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-koreaworld111_57934",
-    "reason": "Billboard chart numbers conflict with found reports (Billboard 200 #63 and Global 200 #23 on the 18 Nov chart); candidate cites a 28 Nov chart not yet published; no member photo",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497927",
     "reason": "Singapore THE CITY ARIRANG already posted (tg-Crazy_Koreans_495512, Weverse notice); chart part unverified, see tg-koreaworld111_57934",
     "run": "2026-11-25"
