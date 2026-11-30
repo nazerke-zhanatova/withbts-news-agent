@@ -561,3 +561,11 @@ No queue files this run. All 10 candidates were skipped (reasons are in state/sk
 1. **Harper's Bazaar Korea V "unpublished photos" and interview parts 1 and 2 (tg-Crazy_Koreans_498617, 498623).** The V December pictorial is already posted. WebSearch found no magazine release of unpublished photos or an interview part 1. If you find the Harper's Bazaar Korea link, a short update post could go out.
 2. **Jin birthday poster project in St Petersburg metro (tg-Crazy_Koreans_498638).** Fan project with a fundraising appeal for the V birthday project. No official source, so not posted.
 3. **Jimin hair-care Stories with a Lador guide (tg-Crazy_Koreans_498633, koreaworld111_58053).** Product promo; the Stories link cannot be viewed.
+
+## 2026-11-30 run (10 candidates, Crazy_Koreans 498641 to 498650): 1 digest queued
+
+Queued: `queue/digest-tg-Crazy_Koreans_498647.json`. Two items: Deezer's 2026 year-end result (ARIRANG as the top album, from the candidate's Deezer graphic) and SNEP's France gold certification for Jimin's "Who" (15,000,000 equivalent streams, SNEP's own graphic). Both are the platforms' own announcements, so I treated them as confirmed without a second outlet. Please check two things before approving:
+1. **Cover photo.** The cover is Deezer's chart graphic, not a member photo: it shows album art only. Rule 5 asks for an all-7 photo for group news, and I found no official ARIRANG group photo with a usable credit. If you want a real member photo, swap the cover.
+2. **SNEP "Who" gold.** WebSearch found no SNEP or second-outlet record for France (only gold in Spain, NZ and the UK from fan lists). The certification rests on SNEP's graphic in the candidate.
+
+Skipped on purpose: Love Is Blind 3 Dec date (498648, already posted from the official notice in 498101); Spotify milestones (498644, fan-tracker figures, "66th song" not supported); concert revenue (498645, finance).
