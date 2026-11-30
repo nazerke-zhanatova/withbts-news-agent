@@ -2498,5 +2498,45 @@
     "id": "tg-Crazy_Koreans_498539",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-11-29"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiaEFVX3lxTE9OWk5vTzFXZXQ0T05FdS1JSlU2eDl2emVWbjNtd3BqTXpEV2R3dTQ1aHQ2TmprLTVXWnp2N21PbXpKaW5PbjdQW",
+    "reason": "V Instagram snaps (ARIRANG tour, Bangkok next): only one GMA report found, no V post or second outlet confirmed, no usable photos (rules 1, 5)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiV0FVX3lxTFBQSFBnbk5RcldVQ2dBZGx4V2xzT2w0R0V5SWdPc3JJQy1Zc2JkcXY4Z0Jub0JBZUtzN0VJdU1Ia1Q4OUI3Um9Kd",
+    "reason": "Fan clash story about edited 2015 clips targeting V: negativity and fan wars (rule 3)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMieEFVX3lxTE9uenpmd0w2VGZWX3k5YjF6cDRjTTdKczM1RmF0VjZreHJRSUlVal9zVmpNOV9UdDVWRzVaU2VKSzExSkUtQXFNO",
+    "reason": "Jin birthday fan-vote and Idol Pick chart result: single outlet (StarNews), no second reliable source found; fan vote, not official (rule 1)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMisgFBVV95cUxOMDNaY3QzTFdra3pmOVRfTmUzY3RFMDBZa21XUXMwSktZTl9vTWZYRWNuOXJMYXpzbXNEVlo0SnRGa0xXNlMxW",
+    "reason": "Straits Times opinion listicle 'Your BTS bias: RM': feature opinion, not news",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiZEFVX3lxTE1Hbm02YnpsREJHU0hSaE5haDRaNWxMeWtXQmVZSUYwYnQwUzVZOF9lNlFyWElEWUhEZTh5NEEwSXJRYnY0X0ZkR",
+    "reason": "Goyang '480,000' attendance figure not supported: official and city tallies for the Goyang shows are about 132,000 (rules 1, 2)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMid0FVX3lxTE5FR1NnSFJaRVNYV1BGNUZla1ZNUHJQbDNSRjVpZkN1a0hXQUR6YjAwU0JfMXFQSFhqbWJBbXJqWGlzRDZZVGtBO",
+    "reason": "Palmeiras and Jimin's team pick: sports trivia, not BTS news",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMixAFBVV95cUxPek85OHhyXzQ2b1FxZ2luNzgtTzl3bF9uQ2NsVG9VWGhQX0hlc09OTXlhdWREZ3d1ZjBQQmtrcWYtYnh2bURwX",
+    "reason": "Tourism boards and $5.3B tour revenue analysis: business and economic news, not member news (rule 9 spirit)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiWEFVX3lxTE9fc2JpbDBDUTBiekJmR1F3a25hOFZrZXl4Wm1tT09RUTNQcmZnOXR4bGhRX25xQjNmMk9KOVNJZXNmUFg1OTBQa",
+    "reason": "Duplicate of the Goyang 480,000 story (same unsupported figure, second Korean outlet); see the skip for the first item (rules 1, 2, 8)",
+    "run": "2026-11-30"
   }
 ]
