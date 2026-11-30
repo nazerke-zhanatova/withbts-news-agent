@@ -1,13 +1,5 @@
 [
   {
-    "path": "media/tg-Crazy_Koreans_498390_1.jpg",
-    "credit": "Crazy_Koreans",
-    "tier": "trusted_fanbase",
-    "source_url": "https://t.me/Crazy_Koreans/498390",
-    "text": "Тэхён | Stories\n@Crazy_Koreans\nMAX",
-    "timestamp": "2026-11-28T18:54:29+00:00"
-  },
-  {
     "path": "media/tg-Crazy_Koreans_498392_0.jpg",
     "credit": "Crazy_Koreans",
     "tier": "trusted_fanbase",
@@ -2398,5 +2390,13 @@
     "source_url": "https://t.me/koreaworld111/58060",
     "text": "Swim от BTS становится самой популярной песней в мире от k-pop группы в Billboard в 2026 году.",
     "timestamp": "2026-11-30T16:55:34+00:00"
+  },
+  {
+    "path": "media/tg-koreaworld111_58061_0.jpg",
+    "credit": "koreaworld111",
+    "tier": "trusted_fanbase",
+    "source_url": "https://t.me/koreaworld111/58061",
+    "text": "Альбом BTS ARIRANG назван одним из ЛУЧШИХ альбомов 2026 года по версии Associated Press (AP).",
+    "timestamp": "2026-11-30T16:59:01+00:00"
   }
 ]
