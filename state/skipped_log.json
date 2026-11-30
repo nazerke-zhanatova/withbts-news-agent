@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497955",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497962",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497963",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497964",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-koreaworld111_57969",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497965",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497966",
     "reason": "filter: not about BTS",
     "run": "2026-11-25"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_498576",
     "reason": "Jung Kook Hublot campaign already posted (tg-koreaworld111_57977); only a new photo, no new fact",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498553",
+    "reason": "filter: link already used in a post",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498565",
+    "reason": "filter: link already used in a post",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498578",
+    "reason": "filter: link already used in a post",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498579",
+    "reason": "filter: link already used in a post",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498580",
+    "reason": "filter: link already used in a post",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498581",
+    "reason": "filter: link already used in a post",
     "run": "2026-11-30"
   }
 ]
