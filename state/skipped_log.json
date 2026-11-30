@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_57906",
-    "reason": "YouTube campaign film link via fan channel: same Winter 2026 campaign as already posted items (rule 8); video owner not verified as official",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-koreaworld111_57907",
     "reason": "Repost of the same Calvin Klein shoot as tg-koreaworld111_57890: duplicate (rule 8)",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMitAFBVV95cUxQek5ObFJSZF90WFhjbUdJQk1icTN1N2NSdFBTWXhzSmtDREpiV0pTdjdSd01TZUR2bGFHVWVqeGZNdG9TX3V6U",
     "reason": "Same Singapore Dec 1 ticket story as the Straits Times item (CNA); no official notice found (rule 16)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498544",
+    "reason": "filter: link already used in a post",
     "run": "2026-11-30"
   }
 ]
