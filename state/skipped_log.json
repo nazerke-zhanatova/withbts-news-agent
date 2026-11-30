@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58054",
     "reason": "filter: not about BTS",
     "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498593",
+    "reason": "Archive VCR interview quote (Yoongi, HYYH On Stage: Epilogue series), old tour content recycled; not new news",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498595",
+    "reason": "Archive VCR interview quote (Hoseok, HYYH On Stage: Epilogue series), old tour content recycled; not new news",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498597",
+    "reason": "Archive VCR interview quote (Jimin, HYYH On Stage: Epilogue series), old tour content recycled; not new news",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498599",
+    "reason": "duplicate: Harper's Bazaar Korea x Cartier V shoot already posted (tg-Crazy_Koreans_497881 / ck-v-bazaar-cartier-1117 series); watch-focused repost, no new fact",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498601",
+    "reason": "Unnamed fan's personal anecdote of playing Pokemon GO with Jimin; private interaction, not an official or news source (rules 1, 3)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498606",
+    "reason": "Straits Times RM collector infographic (feature series, one outlet); facts are months old (RM National Museum ambassador June 2026, found in WebSearch); illustrated card, no RM-only permitted photo for rule 5",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498607",
+    "reason": "Straits Times RM infographic part 2 (museum ambassador, donations, SFMOMA show); SFMOMA show opened Oct 2026 and is old news; illustrated card, no member photo",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498608",
+    "reason": "ARIRANG by-the-numbers infographic (Straits Times, figures as of 16 Nov): sales figure confirmed by several outlets but the stats are old; group photo on card not verifiable as all 7; Singapore sold-out detail not confirmed by an official source (rule 16). Candidate for a future post if an all-7 permitted photo and official sold-out notice are found",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498609",
+    "reason": "duplicate: Straits Times RM collector poster, same series as 498606; illustrated card, no permitted member photo",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498616",
+    "reason": "channel promotion (MAX messenger reminder), not news",
+    "run": "2026-11-30"
   }
 ]

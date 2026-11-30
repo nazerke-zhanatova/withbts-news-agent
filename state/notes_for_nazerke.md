@@ -398,6 +398,16 @@ Queued: `queue/tg-Crazy_Koreans_496807.json`. SUGA's speech at the end of the se
 
 **Not posted (speeches of other members):** Hobi (496803), RM (496809), V (496811), Jung Kook (496813) and Jin (496814). Each is a fan-translated speech. Their photos were not verified, so they were skipped; they could form one digest if verified photos are found. The other items (496794, 496808, 496812) are fan clips or captions.
 
+## 2026-11-30 run (10 candidates, Crazy_Koreans 498593 to 498616): no posts queued
+
+Nothing worth posting. All 10 candidates were logged as skipped in `state/skipped_log.json`. Summary:
+1. **HYYH On Stage: Epilogue VCR quotes (498593, 498595, 498597).** Archive interview quotes from an old tour, not new news.
+2. **Harper's Bazaar x Cartier, V (498599).** Same shoot as the already posted V x Harper's Bazaar Korea post (`ck-v-bazaar-cartier-1117`).
+3. **Pokemon GO anecdote with Jimin (498601).** One unnamed fan's personal story. Not posted (rules 1 and 3).
+4. **Straits Times RM and ARIRANG infographics (498606 to 498609).** Feature series from one outlet. The facts are months old: the RM National Museum of Korea ambassador appointment (20 June 2026) and the SFMOMA show (opened 3 Oct 2026) were confirmed by WebSearch, and the ARIRANG first-day sales figure (3.98M) by several outlets. The cards are illustrations with no permitted all-7 or RM-only photo.
+5. **ARIRANG by the numbers, possible future post.** The Singapore detail (4 sold-out shows at the National Stadium on 17, 19, 20, 22 Dec; first 7-member Singapore concert in seven years) would need an official sold-out notice (rule 16) and an all-7 permitted photo. Not posted this run.
+6. **Channel promo (498616).** Not news.
+
 ## 2026-11-22 run (10 candidates, btsnewsru0 aggregator, Kaohsiung day 2): nothing queued
 
 No post this run. All 10 candidates are from one aggregator (btsnewsru0) and were logged as skipped in `state/skipped_log.json`. Reasons:
