@@ -536,3 +536,11 @@ Held or skipped, for your information:
 5. **Jimin and Jeongyeon rumor (Google News item).** Rumor, not posted.
 6. **Namjoon story diffuser (tg-Crazy_Koreans_498472).** Speculation from a detail in a private home. Not posted (rule 3).
 7. **Chu Iran fan art (tg-Crazy_Koreans_498463).** Fan artwork, not news. Not posted.
+
+## 2026-11-30 run (4 candidates): 1 post queued
+
+Queued: `queue/tg-Crazy_Koreans_498544.json`. Fan-project bus at the HYBE building for Jin's birthday (12.04), until 5 Dec. The candidate photos show the bus and Jin's printed portrait. Cover is the side view (`media/tg-Crazy_Koreans_498544_1.jpg`, photo_members Jin), carousel the front and back views. Credits are Crazy_Koreans plus the photo owners named in the repost (alittlebraver92, purpleheartru, valipa). No official source found for the bus (WebSearch found no 2026 HYBE notice), so please check it before approving. Precedent: the Bangkok billboard (497672) and Chongqing screen (498317) posts for Jin were fan projects too.
+
+Held or skipped, for your information:
+1. **Harper's Bazaar Thailand V pictorial with Cartier (tg-Crazy_Koreans_498553).** The repost names the Thai account but gives no link. One X post (VonTidal) claims it; no article or Thai edition was found. The Korean December Harper's Bazaar cover is already posted. If you find the Harper's Bazaar Thailand post link, a short post can go out.
+2. **Singapore extra tickets on 1 Dec (Straits Times and CNA, Google News items).** Both outlets report that Live Nation Singapore voided resale tickets on 30 Nov and releases voided passes plus a few extra seats via Ticketmaster Singapore at noon on 1 Dec (Singapore time, which is 09:00 Almaty time). Rule 16 needs an official source, and I found no BIGHIT MUSIC, Weverse or Ticketmaster notice, so no post. The sale is tomorrow, so if the Ticketmaster or Weverse notice is confirmed, a post could go out quickly. Photo would need an all-7 Arirang photo (none found in the library for this run).

@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497917",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497919",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497924",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497925",
     "reason": "filter: same story already looked at",
     "run": "2026-11-25"
@@ -2497,6 +2482,36 @@
   {
     "id": "tg-koreaworld111_58048",
     "reason": "filter: not about BTS",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498557",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498558",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498559",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498553",
+    "reason": "Harper's Bazaar Thailand V pictorial: aggregator repost with no link; only one unverified X post found, no Thai edition in news; Korean December issue already posted",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMizgFBVV95cUxOc3VDWDZDV1dBWU80eWtHcjY1OVpfdUhZbEc0bVFTdzFtQW43aXV4MWloaEdReW1fYlNYSnM2NWE1Z3JxdHo1N",
+    "reason": "Singapore Dec 1 ticket release: press reports only (Straits Times); no official BIGHIT, Weverse or Ticketmaster notice found (rule 16); story is about voided resale tickets",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMitAFBVV95cUxQek5ObFJSZF90WFhjbUdJQk1icTN1N2NSdFBTWXhzSmtDREpiV0pTdjdSd01TZUR2bGFHVWVqeGZNdG9TX3V6U",
+    "reason": "Same Singapore Dec 1 ticket story as the Straits Times item (CNA); no official notice found (rule 16)",
     "run": "2026-11-30"
   }
 ]
