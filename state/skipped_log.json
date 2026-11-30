@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58052",
     "reason": "filter: not about BTS",
     "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498560",
+    "reason": "personal life: a member's family pet health and family visit (rule 3)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498563",
+    "reason": "Singapore BTS THE CITY Stamp Rally programme: official Weverse notice 40721 found and read, but candidate media is only a Weverse logo card and no all-7 member photo could be verified (rule 5); not posted, needs a photo",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498564",
+    "reason": "Singapore Stamp Rally rewards: same programme as tg-Crazy_Koreans_498563, same missing all-7 photo (rule 5)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498576",
+    "reason": "Jung Kook Hublot photo: same news already posted (tg-koreaworld111_57977, 26 Nov), rule 8",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498584",
+    "reason": "bts.bighitofficial account update with video only and no caption; content not readable and could not be verified by search (rule 2)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498587",
+    "reason": "Singapore extra tickets on 1 Dec: only a fan repost; not on the Live Nation Singapore event page or in search results (rules 1, 16)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-koreaworld111_58051",
+    "reason": "bts.bighitofficial Instagram story link with video only; content not readable, not verifiable (rule 2)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498588",
+    "reason": "old DVD interview transcription recycled for an anniversary; not new news",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498589",
+    "reason": "crew arrival in Bangkok from crew personal accounts; members' arrival not confirmed, speculative (rule 3)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498591",
+    "reason": "duplicate of tg-Crazy_Koreans_498588",
+    "run": "2026-11-30"
   }
 ]
