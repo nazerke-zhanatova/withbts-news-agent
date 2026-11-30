@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497891",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497901",
     "reason": "filter: same story already looked at",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMirwFBVV95cUxPU3JCUlI3aTJVaTZOVGFQUEIwY1FPdUgyUWZwc2tKWU5hcjNmcjJLVzRRNW9pU2xpZzZKTVRWSkFpTi1yZlZCSHdETWkzVk1yQ1hjcVowU1M1dC0tQkhHVDZSd19zc1RMNlAwcXVTVkppWnUwVjV5SjFnSDlPckZVSHJrNjYxdV8tUGpGSDZMeDJ3aTlyRWNOOGdUby1SWEV2bEhjNUpjanVxNVVPVXdr",
     "reason": "Same RM Stanford Bicycle story from hellokpop: duplicate of the item above (rules 8, 11)",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498543",
+    "reason": "filter: same story already looked at",
     "run": "2026-11-30"
   }
 ]
