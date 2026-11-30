@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497986",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497987",
     "reason": "filter: not about BTS",
     "run": "2026-11-25"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_498616",
     "reason": "channel promotion (MAX messenger reminder), not news",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498651",
+    "reason": "filter: not about BTS",
     "run": "2026-11-30"
   }
 ]
