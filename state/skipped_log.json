@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497966",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497967",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497970",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-koreaworld111_57971",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497971",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497972",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497856",
-    "reason": "HYBE Merch Merry Go Round «Holiday» merch: fan repost only, WebSearch found no official listing; same as earlier skip of this merch (tg-koreaworld111_57833)",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_497863",
     "reason": "same HYBE Merch Merry Go Round «Holiday» merch (part 2 of 497856); not verified",
     "run": "2026-11-25"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_498581",
     "reason": "filter: link already used in a post",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498610",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498611",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498612",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498613",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498614",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498615",
+    "reason": "filter: same story already looked at",
+    "run": "2026-11-30"
+  },
+  {
+    "id": "tg-koreaworld111_58052",
+    "reason": "filter: not about BTS",
     "run": "2026-11-30"
   }
 ]
