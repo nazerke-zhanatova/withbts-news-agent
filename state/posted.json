@@ -1767,5 +1767,31 @@
       "instagram": "18134828755760316",
       "threads": "18119175926106425"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_498673",
+    "time": "2026-12-01T18:00+05:00",
+    "headline": "BTS Billboard 2026 жылдық чартында №1",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/498673",
+      "https://t.me/koreaworld111/58071",
+      "https://t.me/koreaworld111/58066",
+      "https://www.starnewskorea.com/en/music/2026/12/01/2026120113391480351",
+      "https://www.koreaherald.com/article/10954763"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "koreaworld111",
+      "STARNEWS",
+      "Korea Herald",
+      "Apple Music"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19582",
+      "instagram": "18108599114018596",
+      "threads": "17896733982684396"
+    }
   }
 ]
