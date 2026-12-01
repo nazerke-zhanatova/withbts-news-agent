@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498091",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-koreaworld111_57986",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498104",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498105",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498107",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498111",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-btsnewsru0_83700",
-    "reason": "repeat: V Cartier year-end event already posted (tg-Crazy_Koreans_497993)",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_498053",
     "reason": "RM Stories screenshot from fan archive account rkive, no readable text, not official",
     "run": "2026-11-26"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_498694",
     "reason": "unofficial giveaway with subscription conditions and a Russia-only prize from a fan channel (rule 17)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498683",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498684",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498685",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498686",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498689",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58073",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58074",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-01"
   }
 ]
