@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_57967",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_497944",
     "reason": "filter: same story already looked at",
     "run": "2026-11-26"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-koreaworld111_58069",
     "reason": "filter: not about BTS",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498674",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498661",
+    "reason": "Billboard year-end duo/group claim: fan text repost with no article link; WebSearch on 1 Dec finds no 2026 year-end list yet; no all-7 photo (rules 1, 5); held with Billboard chain, see notes_for_nazerke",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58062",
+    "reason": "weekly fan playlist positions (Dr. Jin, Arirang, Rapline); playlist claims not verified by 2 outlets or an official source",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498662",
+    "reason": "Billboard year-end digest (Global Excl. U.S. #1, SWIM #6, Global 200 entries): same held Billboard chain; no year-end list found in WebSearch and no all-7 photo (rules 1, 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58064",
+    "reason": "Apple Music Global #23 for SWIM: single fan-channel claim; Apple Music best-of list confirmed by a Korean outlet but the #23 position not verified by 2 outlets (rule 1)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498663",
+    "reason": "HYBE chairman prosecution and insider-trading case (KBS via fan repost): business and legal news about HYBE, not member news (rules 3, business ban)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498664",
+    "reason": "fan-compiled schedule digest: concert and event dates from an aggregator, not official sources; the Love Is Blind date is already posted from the official notice (rules 8, 16)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498665",
+    "reason": "aggregator roundup of 30 Nov news (rule 12): items already posted (Hublot, Weverse Go, Singapore), or unverified (Harper's Bazaar interview, chart stats, Jimin SNS update) with no new official fact",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498666",
+    "reason": "rule 12a/11: pinned duplicate of the 30 Nov roundup tg-Crazy_Koreans_498665",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498667",
+    "reason": "Spotify chart positions (album #3 Global, SWIM #28, music video chart spots) from one fan channel; not verified by 2 reliable outlets or Spotify (rule 1)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498669",
+    "reason": "fan good-morning message with a fan-compiled RUN BTS compilation video; fan content, no official or news source (rules 1, 12b)",
     "run": "2026-12-01"
   }
 ]

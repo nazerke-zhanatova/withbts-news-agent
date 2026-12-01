@@ -583,3 +583,10 @@ Skipped on purpose: Love Is Blind 3 Dec date (498648, already posted from the of
 2. **AP best-albums list (tg-Crazy_Koreans_498660, tg-koreaworld111_58061).** One outlet (AP), no second reliable source found, no all-7 photo. Not posted.
 3. **Haegeum streaming push (tg-Crazy_Koreans_498654).** Fan campaign, not news. Not posted.
 4. **Fan recap of tour numbers (tg-Crazy_Koreans_498652) and Deezer #1 (tg-koreaworld111_58055).** Recap has unsourced totals and speculation about future cities. Deezer item is already posted as digest-tg-Crazy_Koreans_498647.
+
+## 2026-12-01 third run (Crazy_Koreans_498661 to 498669, koreaworld111_58062 and 58064): no posts queued
+
+1. **Billboard year-end chain, still held.** Fan reposts (tg-Crazy_Koreans_498661, 498662) describe a Billboard year-end article (BTS as Top Artists Duo/Group for a third time, Global Excl. U.S. #1, SWIM #6, six Global 200 entries). WebSearch on 1 Dec again found no 2026 year-end list from Billboard, and the candidates carry no article link. No all-7 photo on a permitted domain either. Once Billboard publishes the list, a digest with an all-7 photo can go out (the same chain as tg-koreaworld111_58057 and related items above).
+2. **Apple Music #23 SWIM (tg-koreaworld111_58064).** Apple Music's Best Songs of 2026 list is confirmed by Korea Khan, but the #23 position is not checked by a second outlet. Not posted.
+3. **HYBE chairman prosecution (tg-Crazy_Koreans_498663).** Legal and financial case about HYBE's listing. Business news, not posted (rule 3).
+4. **Schedule digest (tg-Crazy_Koreans_498664).** Dates come from a fan aggregator. Official dates, such as the Love Is Blind release, are already posted. Future tour dates need official notices before posting (rule 16).
