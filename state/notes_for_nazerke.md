@@ -569,3 +569,10 @@ Queued: `queue/digest-tg-Crazy_Koreans_498647.json`. Two items: Deezer's 2026 ye
 2. **SNEP "Who" gold.** WebSearch found no SNEP or second-outlet record for France (only gold in Spain, NZ and the UK from fan lists). The certification rests on SNEP's graphic in the candidate.
 
 Skipped on purpose: Love Is Blind 3 Dec date (498648, already posted from the official notice in 498101); Spotify milestones (498644, fan-tracker figures, "66th song" not supported); concert revenue (498645, finance).
+
+## 2026-12-01 run (10 candidates, Crazy_Koreans and koreaworld111 items 498641 to 498653): no posts queued
+
+1. **Billboard 2026 year-end chart, ARIRANG at #9 on the Billboard 200 (tg-koreaworld111_58057, tg-Crazy_Koreans_498653). Held.** The source is Billboard Charts' own account (reposted by Crazy_Koreans), so it counts as confirmed under rule 1. The only candidate image is the year-end chart graphic, which shows no members. Rule 5 needs a photo of all seven, and I found none on a permitted domain (the ARIRANG album-cover search gave no clean credited group photo). A post can go out once an all-7 photo is supplied, ideally before the next chart update. WebSearch also found no year-end article yet.
+2. **Jung Kook "Love Is Blind" release date, 3 Dec 12:00 MSK (tg-Crazy_Koreans_498648).** Only from a producer's story repost. The release itself is official (posted 27 Nov), so no new post.
+3. **Concert box-office totals, BTS top-10 grossing groups (tg-Crazy_Koreans_498645).** Finance, not posted (same as the 30 Nov note).
+4. **Unsourced quote clip (tg-Crazy_Koreans_498643).** A member's words about ARMY with no named origin (no Weverse, concert or interview source), so not posted.
