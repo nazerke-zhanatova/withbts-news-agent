@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497928",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-koreaworld111_57965",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497942",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497969",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497991",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497997",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_498021",
     "reason": "filter: same story already looked at",
     "run": "2026-11-25"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_498653",
     "reason": "held: same Billboard year-end item as koreaworld111_58057; chart graphic only, no all-7 photo; see notes_for_nazerke",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498641",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498642",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498643",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498645",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498648",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498649",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-01"
   }
 ]
