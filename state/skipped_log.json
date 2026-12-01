@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83700",
-    "reason": "repeat: V Cartier 2026 End of Year Party already posted (tg-Crazy_Koreans_497993)",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498002",
-    "reason": "repeat: same Cartier party already posted; fansite photos not from a permitted source",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498007",
-    "reason": "repeat: same Cartier party already posted",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498023",
-    "reason": "repeat: Cartier party outfit details only; fansite photos, no new news",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498030",
-    "reason": "repeat: Vogue Korea December photos already covered (jk-vogue-korea-graff-tokyo, tg-koreaworld111_57530)",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_498008",
     "reason": "Bangkok decorations and Colgate ad only; pop-up already posted; no member photo from permitted source",
     "run": "2026-11-26"
@@ -2497,6 +2472,31 @@
   {
     "id": "tg-Crazy_Koreans_498682",
     "reason": "over max_posts_per_run (3), lower priority; Apple Music Replay K-pop ranking is a single platform post, no second source checked (rule 1)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498670",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58068",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498671",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498681",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498699",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-01"
   }
 ]
