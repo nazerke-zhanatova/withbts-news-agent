@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497937",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-koreaworld111_57967",
     "reason": "filter: same story already looked at",
     "run": "2026-11-26"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-koreaworld111_58061",
     "reason": "same AP best-albums item as tg-Crazy_Koreans_498660; one outlet, no second source, no all-7 photo (rules 1, 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58069",
+    "reason": "filter: not about BTS",
     "run": "2026-12-01"
   }
 ]
