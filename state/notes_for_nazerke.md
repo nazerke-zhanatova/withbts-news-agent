@@ -576,3 +576,10 @@ Skipped on purpose: Love Is Blind 3 Dec date (498648, already posted from the of
 2. **Jung Kook "Love Is Blind" release date, 3 Dec 12:00 MSK (tg-Crazy_Koreans_498648).** Only from a producer's story repost. The release itself is official (posted 27 Nov), so no new post.
 3. **Concert box-office totals, BTS top-10 grossing groups (tg-Crazy_Koreans_498645).** Finance, not posted (same as the 30 Nov note).
 4. **Unsourced quote clip (tg-Crazy_Koreans_498643).** A member's words about ARMY with no named origin (no Weverse, concert or interview source), so not posted.
+
+## 2026-12-01 second run (same batch: koreaworld111_58055 to 58061, Crazy_Koreans_498652 to 498660): no posts queued
+
+1. **Billboard year-end chain (tg-koreaworld111_58057, tg-Crazy_Koreans_498653, 58058, 498655, 58060). Still held.** A WebSearch on 1 Dec found no year-end Billboard 200 or Global Excl. U.S. ranking for ARIRANG or SWIM; the only ARIRANG #9 result is a weekly placement from late July. The "Billboard Charts" post is only a text repost with no link. The candidate photo is a chart graphic with no members, and the all-7 photo options found (ARIRANG cover, Netflix show photo credited "AFP / BIGHIT MUSIC / NETFLIX" via WION) are not on photo_domains. Re-check once Billboard publishes its year-end list; a digest with an all-7 photo can go out then.
+2. **AP best-albums list (tg-Crazy_Koreans_498660, tg-koreaworld111_58061).** One outlet (AP), no second reliable source found, no all-7 photo. Not posted.
+3. **Haegeum streaming push (tg-Crazy_Koreans_498654).** Fan campaign, not news. Not posted.
+4. **Fan recap of tour numbers (tg-Crazy_Koreans_498652) and Deezer #1 (tg-koreaworld111_58055).** Recap has unsourced totals and speculation about future cities. Deezer item is already posted as digest-tg-Crazy_Koreans_498647.

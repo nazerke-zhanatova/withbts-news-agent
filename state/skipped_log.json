@@ -2498,5 +2498,35 @@
     "id": "tg-koreaworld111_58065",
     "reason": "filter: same story already looked at",
     "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498654",
+    "reason": "fan streaming campaign (Haegeum / playlist push, stream counts), not BTS news; promo for listening",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58058",
+    "reason": "Billboard year-end duo/group ranking claim: no year-end list found in WebSearch (not yet published as of 1 Dec); chart graphic shows no members, no all-7 photo on a permitted domain (rule 5); held with Billboard chain, see notes_for_nazerke",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498655",
+    "reason": "SWIM Billboard Global Excl. U.S. year-end #6: no year-end list found in WebSearch; chart graphic only, no all-7 photo (rule 5); held with Billboard chain, see notes_for_nazerke",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58060",
+    "reason": "SWIM most-popular k-pop song on Billboard 2026: same Billboard year-end claim as 498655, not confirmed; no all-7 photo (rule 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498660",
+    "reason": "AP best-albums list (ARIRANG in top 10): one outlet only, no second reliable outlet found (rule 1); no all-7 photo (rule 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58061",
+    "reason": "same AP best-albums item as tg-Crazy_Koreans_498660; one outlet, no second source, no all-7 photo (rules 1, 5)",
+    "run": "2026-12-01"
   }
 ]
