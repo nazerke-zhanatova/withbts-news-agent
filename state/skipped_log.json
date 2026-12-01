@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498023",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498030",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498040",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498046",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498078",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498081",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_498082",
     "reason": "filter: same story already looked at",
     "run": "2026-11-26"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_498686",
     "reason": "Weverse London bonus clips (Body to Body, Dionysus, Life Goes On): official content, but the stills show a stadium stage with small figures; no identifiable member for the cover (rule 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58066",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58071",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58072",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498672",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498673",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498682",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-01"
   }
 ]
