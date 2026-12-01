@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498122",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498129",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-koreaworld111_58000",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-11-26"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_498701",
     "reason": "extra V photo from the same Cartier party already covered by posted tg-Crazy_Koreans_497993; photo-only, no new news (rule 8)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498729",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498732",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-01"
   }
 ]
