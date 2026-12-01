@@ -590,3 +590,14 @@ Skipped on purpose: Love Is Blind 3 Dec date (498648, already posted from the of
 2. **Apple Music #23 SWIM (tg-koreaworld111_58064).** Apple Music's Best Songs of 2026 list is confirmed by Korea Khan, but the #23 position is not checked by a second outlet. Not posted.
 3. **HYBE chairman prosecution (tg-Crazy_Koreans_498663).** Legal and financial case about HYBE's listing. Business news, not posted (rule 3).
 4. **Schedule digest (tg-Crazy_Koreans_498664).** Dates come from a fan aggregator. Official dates, such as the Love Is Blind release, are already posted. Future tour dates need official notices before posting (rule 16).
+
+## 2026-12-01 fourth run (candidates koreaworld111_58066, 58071, 58072, Crazy_Koreans_498672 to 498686): 1 post queued
+
+Queued: `queue/tg-Crazy_Koreans_498673.json`. The Billboard 2026 year-end chain that was held in the earlier 1 Dec runs is now confirmed: Star News (1 Dec, "[Official] BTS and Stray Kids both top 2026 Billboard Year-End charts") and Korea Herald (1 Dec, Yonhap copy) both give BTS No.1 Top Artists Duo/Group (third time), No.1 Global Excl. US Artists, Vinyl Albums and Top Album Sales, No.18 Top Artists, and ARIRANG No.9 on Billboard 200. The 58066, 58071 and 498673 candidates are merged into this one post.
+
+Please check before approving:
+1. **Cover photo is an Apple Music promo, not a Billboard or BIGHIT photo.** It is the Apple Music Replay '26 K-pop card with all seven members in black and white (candidate media, tg-Crazy_Koreans_498682_0.jpg, eyes open, faces in frame). I used it under the rule 5e fallback because no all-7 photo from a permitted domain could be checked. The Star News photo is credited "Big Hit Music", but its caption does not name who is in it and I could not open the file to see it (image downloads are blocked in this run). If you want a BIGHIT photo instead, swap the cover. The Replay post itself is held as a result (tg-Crazy_Koreans_498682): its only all-7 photo is now used here.
+2. **Sources.** Star News and Korea Herald were both read in full. The chart ranks come from those two. The Billboard site itself was not reachable in search.
+3. **Held earlier chain.** The other 1 Dec "Billboard chain" items (58057, 498653, 58058, 498655, 58060, 498661, 498662) are the same story and are now covered by this post. They are not reposted.
+
+Skipped in this run (reasons are in state/skipped_log.json): Jimin "Who" SNEP gold (58072, no second outlet, blurred cover photo), solo Billboard ranks with uncaptioned photos (498685), London Weverse bonus clips (498683, 498684, 498686, no identifiable member in stills), and a fan hotel etiquette appeal (498672).

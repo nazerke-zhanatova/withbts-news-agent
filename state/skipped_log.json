@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_498708",
     "reason": "filter: not about BTS",
     "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58066",
+    "reason": "merged into queue/tg-Crazy_Koreans_498673 (Billboard 2026 year-end: ARIRANG vinyl and top album sales #1)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58071",
+    "reason": "merged into queue/tg-Crazy_Koreans_498673 (Billboard 2026 year-end, Top Artists Duo/Group #1)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58072",
+    "reason": "Jimin 'Who' SNEP gold: only the SNEP graphic (via fan repost); no second outlet found; the graphic's Jimin photo is motion-blurred so eyes cannot be checked for the cover (rules 1, 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498672",
+    "reason": "fan etiquette appeal about hotels and members' private movements in Bangkok; not news, touches private places (rule 3)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498682",
+    "reason": "Apple Music Replay 2026 K-pop top artist: real and posted by the brand, but its only all-7 photo is used for the Billboard year-end post (no other permitted photo); held for a later run with a new photo",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498683",
+    "reason": "Weverse London 'Direct Cam' bonus videos: official content, but the still frame shows a stage with no identifiable member (rule 5); full London video already posted (tg-Crazy_Koreans_498670)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498684",
+    "reason": "Weverse London 'City Interview' bonus video with outside experts: not member news; still frame has no identifiable member (rule 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498685",
+    "reason": "solo Billboard year-end ranks from a fan translation; the 4-photo grid has no captions, so members in the photos cannot be identified (rule 5); ranks not checked on Billboard",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498686",
+    "reason": "Weverse London bonus clips (Body to Body, Dionysus, Life Goes On): official content, but the stills show a stadium stage with small figures; no identifiable member for the cover (rule 5)",
+    "run": "2026-12-01"
   }
 ]
