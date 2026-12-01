@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498017",
-    "reason": "unconfirmed rumor from a listening-session visitor, no official or news confirmation",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_498001",
     "reason": "Epiphany in K-POP: The Debut trailer covered by several outlets, but only one names Jin's song in it, and the candidate photo has no caption naming Jin",
     "run": "2026-11-26"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-koreaworld111_58075",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498708",
     "reason": "filter: not about BTS",
     "run": "2026-12-01"
   }
