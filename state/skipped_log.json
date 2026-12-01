@@ -2498,5 +2498,30 @@
     "id": "tg-Crazy_Koreans_498682",
     "reason": "filter: same story already looked at",
     "run": "2026-12-01"
+  },
+  {
+    "id": "tg-koreaworld111_58073",
+    "reason": "J-HOPE Weverse post shown only as a photo and the word \"envy\"; post content not described, so no fact can be checked (rule 2)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498690",
+    "reason": "j-hope Weverse post described only as an envious reaction; post content unknown, so no facts can be written (rule 2)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498692",
+    "reason": "Jin reply to a j-hope Weverse post whose content is unknown; a reply alone is not news (rule 2)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498693",
+    "reason": "RM changed his profile photo; trivial, no official source or caption, and the new photo cannot be checked for faces (rule 5)",
+    "run": "2026-12-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498694",
+    "reason": "unofficial giveaway with subscription conditions and a Russia-only prize from a fan channel (rule 17)",
+    "run": "2026-12-01"
   }
 ]
