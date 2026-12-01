@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_497982",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_497993",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-btsnewsru0_83690",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-btsnewsru0_83701",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498072",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-btsnewsru0_83721",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-btsnewsru0_83740",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-26"
-  },
-  {
     "id": "tg-btsnewsru0_83700",
     "reason": "repeat: V Cartier 2026 End of Year Party already posted (tg-Crazy_Koreans_497993)",
     "run": "2026-11-26"

@@ -1725,5 +1725,47 @@
       "instagram": "17962973970271429",
       "threads": "18134577895872528"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_498670",
+    "time": "2026-12-01T15:00+05:00",
+    "headline": "ARIRANG IN LONDON: толық видео Weverse-те",
+    "category": "news",
+    "source_urls": [
+      "https://weverse.io/bts/notice/41443",
+      "https://t.me/Crazy_Koreans/498670",
+      "https://t.me/Crazy_Koreans/498681"
+    ],
+    "credits": [
+      "Weverse",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19579",
+      "instagram": "18086871047384041",
+      "threads": "18121385929812864"
+    }
+  },
+  {
+    "id": "tg-koreaworld111_58068",
+    "time": "2026-12-01T15:02+05:00",
+    "headline": "j-hope сахнаға шығар алдындағы ритуалы",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/koreaworld111/58068",
+      "https://t.me/Crazy_Koreans/498671"
+    ],
+    "credits": [
+      "Colgate",
+      "koreaworld111",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19581",
+      "instagram": "18134828755760316",
+      "threads": "18119175926106425"
+    }
   }
 ]
