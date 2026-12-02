@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83784",
-    "reason": "Jin Weverse remark with a photo of unclear identity; no caption or source link to verify the post",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-btsnewsru0_83785",
-    "reason": "RM Instagram stories: candidate gives no caption or content; 9 photos not identified, so no fact-based text",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-btsnewsru0_83805",
-    "reason": "Jin Instagram update: candidate gives no caption; concert photo member not identifiable with certainty",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-btsnewsru0_83817",
-    "reason": "BigHit Kaohsiung concert photos: same news as already posted official Kaohsiung photo posts (kaohsiung-day1-official-photos-1120 and others); no new detail",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-btsnewsru0_83821",
-    "reason": "Code Kunst album and Jung Kook guest vocal: only a user-edited wiki gives the album date; no official or second-outlet confirmation; story screenshot has no usable face photo",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498229",
     "reason": "Fan-run schedule: concert and release dates (Bangkok 3/5/6 Dec etc.) only confirmed by secondary outlets, not official BIGHIT, Weverse or ticket site (rule 16)",
     "run": "2026-11-27"
@@ -2497,6 +2472,31 @@
   {
     "id": "tg-Crazy_Koreans_498946",
     "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498948",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498949",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498967",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498993",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499017",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-02"
   }
 ]
