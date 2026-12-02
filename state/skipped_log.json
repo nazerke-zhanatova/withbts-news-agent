@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498177",
-    "reason": "Jungkook fire-rescue kits: only a Korean outlet via aggregator; WebSearch found only the 2025 donation coverage, no second reliable outlet for the 2026 news",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498178",
     "reason": "Bangkok stage prep: no new official info; sold-out claim is not from an official ticket source (rule 16); concert dates not new",
     "run": "2026-11-27"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-koreaworld111_58081",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498811",
+    "reason": "filter: not about BTS",
     "run": "2026-12-02"
   }
 ]
