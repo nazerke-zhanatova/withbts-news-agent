@@ -601,3 +601,9 @@ Please check before approving:
 3. **Held earlier chain.** The other 1 Dec "Billboard chain" items (58057, 498653, 58058, 498655, 58060, 498661, 498662) are the same story and are now covered by this post. They are not reposted.
 
 Skipped in this run (reasons are in state/skipped_log.json): Jimin "Who" SNEP gold (58072, no second outlet, blurred cover photo), solo Billboard ranks with uncaptioned photos (498685), London Weverse bonus clips (498683, 498684, 498686, no identifiable member in stills), and a fan hotel etiquette appeal (498672).
+
+## 2026-12-02 run (candidates koreaworld111_58077, Crazy_Koreans_498747 to 498755): no posts queued
+
+1. **Love Is Blind (tg-koreaworld111_58077).** Same news as the posted Jung Kook release (tg-Crazy_Koreans_498689, 3 Dec). The candidate adds a time, "12:00 (мск)" (= 14:00 Almaty), and an official X link (bts_bighit). I could not open the X post or confirm the time, and the candidate photo is the Prankstar album cover (no member), so no update post. If the official time is confirmed, an update post can go out with a member photo.
+2. **Crazy_Koreans_498747 to 498754.** Candid rehearsal, banter, birthday and food clips translated from fan channels. Not news, not posted.
+3. **Crazy_Koreans_498755.** Quote about a second North American leg ending. It conflicts with the known tour schedule (NA leg ended earlier in 2026), so not posted.
