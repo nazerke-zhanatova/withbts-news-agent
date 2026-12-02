@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498178",
-    "reason": "Bangkok stage prep: no new official info; sold-out claim is not from an official ticket source (rule 16); concert dates not new",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498191",
-    "reason": "same young n sang Harper's Bazaar post as queue tg-Crazy_Koreans_498179; video and photos not separately needed; rest of photos non-member or unclear",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498195",
-    "reason": "same young n sang Harper's Bazaar post as queue tg-Crazy_Koreans_498179; photo set includes a non-member reference card, rest merged into the one post",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498187",
     "reason": "same young n sang Harper's Bazaar post as queue tg-Crazy_Koreans_498179 (part 2 merged)",
     "run": "2026-11-27"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_498811",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498812",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498817",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498830",
     "reason": "filter: not about BTS",
     "run": "2026-12-02"
   }
