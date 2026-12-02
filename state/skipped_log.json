@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498229",
-    "reason": "Fan-run schedule: concert and release dates (Bangkok 3/5/6 Dec etc.) only confirmed by secondary outlets, not official BIGHIT, Weverse or ticket site (rule 16)",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498230",
-    "reason": "Digest of 26 Nov news: items already posted or not verifiable (D'FESTA video message for Tokyo not found in sources)",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498231",
     "reason": "Pinned repost of tg-Crazy_Koreans_498230; duplicate",
     "run": "2026-11-27"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_499017",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-koreaworld111_58090",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499029",
+    "reason": "filter: not about BTS",
     "run": "2026-12-02"
   }
 ]
