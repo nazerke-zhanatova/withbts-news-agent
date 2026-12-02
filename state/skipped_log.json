@@ -2498,5 +2498,55 @@
     "id": "tg-btsnewsru0_83902",
     "reason": "filter: not about BTS",
     "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498757",
+    "reason": "not news: candid banter clip about shopping plans (personal), fan translation, no official source",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498758",
+    "reason": "not news: candid banter clip (fan translation), no official source",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498759",
+    "reason": "not news: rehearsal/stage chat clip about rain and floor (fan translation), no announcement",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498760",
+    "reason": "not news: candid food and travel-plans banter clip (personal), fan translation",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498761",
+    "reason": "not news: candid banter clip (fan translation), no official source",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498762",
+    "reason": "not news: candid banter clip (fan translation), no official source",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498764",
+    "reason": "not news: profile picture change is a trivial account action with no photo or announcement",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498765",
+    "reason": "not news: behind-the-scenes stage positioning chat (fan translation), no official announcement",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498766",
+    "reason": "not news: rehearsal wrap-up chat (fan translation), no announcement",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498767",
+    "reason": "not news: promotion of a Bangkok fan cafe with cardboard cutouts (fan post), not BTS news",
+    "run": "2026-12-02"
   }
 ]
