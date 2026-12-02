@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_57999",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498133",
-    "reason": "filter: link already used in a post",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498135",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498142",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498225",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498228",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-btsnewsru0_83772",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498112",
-    "reason": "Melon chart statistics repost; 59-day and 143-day figures and 'only BTS' claims not verified in search; comparison with other artists",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498118",
-    "reason": "Bangkok ARIRANG dates confirmed by search, but no permitted photo of all 7 (candidate video is a stadium aerial, not a member photo); see notes",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498120",
-    "reason": "private encounter at a restaurant reported by a former editor's stories; personal life (rule 3)",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498130",
     "reason": "paid advertisement by an unofficial merch shop (#Реклама); rule 17",
     "run": "2026-11-27"
