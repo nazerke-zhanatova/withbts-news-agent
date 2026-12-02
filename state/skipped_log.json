@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_499055",
     "reason": "filter: same story already looked at",
     "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498937",
+    "reason": "Straits Times feature recap of SUGA and BTS sound history: evergreen feature, not new news (rule 8)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498940",
+    "reason": "Official account check-in tag at Changi Airport for THE CITY Singapore: promo with no new fact beyond the Singapore project already posted (rule 8)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498947",
+    "reason": "Fan speculation about a future Love Is Blind challenge with Jung Kook, plus a fan video: no official news (rules 2, 3)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498958",
+    "reason": "Fan airport photos of SUGA only: destination and purpose of the trip not stated in the candidate, not all 7 members pictured, fashion commentary (rules 2, 3, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498962",
+    "reason": "Fan airport photos of j-hope only: destination and purpose not stated, not all 7 members, fashion commentary (rules 2, 3, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498977",
+    "reason": "Fan airport photos of V only: destination and purpose not stated, not all 7 members, no official tour departure notice (rules 2, 3, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498985",
+    "reason": "Fan airport photos of Jimin only: destination and purpose not stated, not all 7 members, no official notice (rules 2, 3, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498994",
+    "reason": "Fan/media airport photos of Jin only: destination and purpose not stated, not all 7 members, no official notice (rules 2, 3, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498998",
+    "reason": "Fan airport photos of V and Jung Kook pre-flight: destination and purpose not stated, not all 7 members; private travel (rules 2, 3)",
+    "run": "2026-12-02"
   }
 ]
