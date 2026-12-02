@@ -2498,5 +2498,50 @@
     "id": "tg-koreaworld111_58098",
     "reason": "filter: not about BTS",
     "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499003",
+    "reason": "Code Kunst PRANKSTAR countdown story: artist's own story, single source, not official BTS news; Jung Kook song Love Is Blind already posted (rule 8)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499010",
+    "reason": "Part 2 of the Bangkok tuk-tuk fan project: covered by the post for tg-Crazy_Koreans_499004 (rule 12, same news)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499018",
+    "reason": "Jack Harlow on Capital XTRA about Jung Kook: fan translation only, interview not found in search, no second outlet (rule 1)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499019",
+    "reason": "Vague fan-side Bangkok welcome text with no verifiable details or identified source (rules 1, 2)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499025",
+    "reason": "V Stories screenshot greeting: original account and caption not identified in candidate, ephemeral story; cannot verify (rules 1, 4)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499027",
+    "reason": "V Stories screenshots with no caption or text: original account not identified (rules 1, 4)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499030",
+    "reason": "Airport reporter thanks Jung Kook: single fan-translated video, no second outlet found in search (rule 1)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499031",
+    "reason": "Live Nation Tero official Bangkok event guide (venue, schedule, paper tickets): useful, but candidate images are graphics with no BTS member, no all-7 photo found in library or web (rule 5); draft held in notes_for_nazerke.md",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499037",
+    "reason": "Update of the Live Nation Tero Bangkok guide: same news as tg-Crazy_Koreans_499031 (held); bag-limit wording unclear (rule 2)",
+    "run": "2026-12-02"
   }
 ]
