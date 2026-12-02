@@ -1814,5 +1814,25 @@
       "instagram": "18119162174133048",
       "threads": "18467605789190975"
     }
+  },
+  {
+    "id": "tg-btsnewsru0_83870",
+    "time": "2026-12-02T15:01+05:00",
+    "headline": "j-hope ARIRANG LP-ін бөлісті: жеті қолтаңба",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/btsnewsru0/83870",
+      "https://t.me/btsnewsru0/83873"
+    ],
+    "credits": [
+      "btsnewsru0",
+      "j-hope Weverse"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19584",
+      "instagram": "18115691024175291",
+      "threads": "18133109428890284"
+    }
   }
 ]
