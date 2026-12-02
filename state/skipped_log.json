@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_499029",
     "reason": "filter: not about BTS",
     "run": "2026-12-02"
+  },
+  {
+    "id": "tg-koreaworld111_58080",
+    "reason": "Bangkok departure live-stream report, fan channels only; WebSearch found no departure report from a second outlet (rule 1). Duplicate of 58083",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-koreaworld111_58083",
+    "reason": "Bangkok departure, fan channels only; no second outlet found (rule 1); photo set not confirmed as all 7 members",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83925",
+    "reason": "Bangkok departure with 9 photos and 3 clips, fan channels only; no second outlet found in WebSearch (rule 1); not all 7 members confirmed in photos",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498876",
+    "reason": "Incheon airport photos with fashion commentary, only Jimin in the caption; not all-7 news and no second outlet (rules 1, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498878",
+    "reason": "Incheon airport photos with fashion commentary about SUGA; not all-7 news, no second outlet (rules 1, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498882",
+    "reason": "Incheon airport photos with aesthetic commentary about Jimin; not all-7 news, no second outlet (rules 1, 5)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498927",
+    "reason": "Morning greeting post with photos for fans (banking holiday remark); no news",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498933",
+    "reason": "Billboard chart positions relayed by a fan channel; WebSearch found no matching Billboard chart for the week of 5 Dec, not verified by 2 outlets (rule 1)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498935",
+    "reason": "D'FESTA THE ORIGIN Tokyo (8 Jan to 28 Mar 2027) confirmed, but BTS taking part in Tokyo is not confirmed by an official source; still frame shows a crown, no member; no member photo from a permitted source (rule 5). Recheck if an official photo appears",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498936",
+    "reason": "Straits Times SUGA bio infographic: feature recap, not new news (rule 8)",
+    "run": "2026-12-02"
   }
 ]
