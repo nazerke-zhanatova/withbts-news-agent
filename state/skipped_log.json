@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498290",
-    "reason": "channel promo (MAX messenger), not news",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498291",
     "reason": "Merry Go Round holiday merch via Eyes Magazine repost: magazine is not the brand, no official Weverse Shop notice found, HIP is the only outlet (rules 1, 16); WebSearch in English and Korean found nothing",
     "run": "2026-11-27"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_499051",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499076",
+    "reason": "filter: not about BTS",
     "run": "2026-12-02"
   }
 ]
