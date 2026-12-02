@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498201",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498203",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498249",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498253",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498205",
-    "reason": "Code Kunst profile feature reposted from genius.korea; background article, not news; Love Is Blind release already posted",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498211",
-    "reason": "fansite photo dump from Kaohsiung Day-3, no news; photos from fan accounts, not official or news source",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498214",
-    "reason": "fansite photo dump from Kaohsiung Day-3, no news; photos from fan accounts, not official or news source",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498217",
-    "reason": "Love Is Blind spoiler speculation from a fan channel; rule 3 (speculation, leaks)",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498218",
     "reason": "recruitment ad for fan-channel admin team, not news",
     "run": "2026-11-27"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-btsnewsru0_83907",
     "reason": "Hublot Jung Kook watch already posted (tg-koreaworld111_57977)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498866",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498884",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498893",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498902",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498911",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498919",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498932",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83915",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-02"
   }
 ]
