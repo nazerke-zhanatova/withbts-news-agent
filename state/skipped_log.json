@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498268",
-    "reason": "Hublot campaign images via Halcyon Magazine: same Jung Kook Hublot campaign already posted (tg-koreaworld111_57977), no new product, date or event",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498271",
-    "reason": "Starbucks Singapore teaser: no product name, price or details beyond a date; the still frame shows no BTS member or usable photo, and the Starbucks tie-in is not confirmed by search",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498246",
     "reason": "filter: same story already looked at",
     "run": "2026-11-27"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_498998",
     "reason": "Fan airport photos of V and Jung Kook pre-flight: destination and purpose not stated, not all 7 members; private travel (rules 2, 3)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499070",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-koreaworld111_58098",
+    "reason": "filter: not about BTS",
     "run": "2026-12-02"
   }
 ]
