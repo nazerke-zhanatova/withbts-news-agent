@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498218",
-    "reason": "recruitment ad for fan-channel admin team, not news",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498219",
-    "reason": "SFMOMA Thanksgiving post about RM x SFMOMA exhibition (open since Oct 2026); no new news, 'RM liked the post' is not news, candidate photos are gallery shots with no member (rule 5)",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498267",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498272",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498227",
-    "reason": "Vogue Korea interview fragments only in one fan translation; no Vogue Korea post or second outlet found (WebSearch); cover post already waiting for approval",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-btsnewsru0_83782",
-    "reason": "Vogue Korea Chanel Bleu de Chanel photos already covered by posted tg-Crazy_Koreans_498123; only an extra quote, not a new fact",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-btsnewsru0_83784",
     "reason": "Jin Weverse remark with a photo of unclear identity; no caption or source link to verify the post",
     "run": "2026-11-27"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-btsnewsru0_83915",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498938",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498939",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498942",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498944",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498945",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_498946",
+    "reason": "filter: not about BTS",
     "run": "2026-12-02"
   }
 ]
