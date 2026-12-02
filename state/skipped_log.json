@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_498830",
     "reason": "filter: not about BTS",
     "run": "2026-12-02"
+  },
+  {
+    "id": "tg-koreaworld111_58078",
+    "reason": "same news as posted tg-Crazy_Koreans_498689 (Love Is Blind, Prankstar, 3 Dec); preview repost",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-koreaworld111_58079",
+    "reason": "same news as posted tg-Crazy_Koreans_498689 (Love Is Blind, Prankstar, 3 Dec); preview repost",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83868",
+    "reason": "same news as posted tg-Crazy_Koreans_498689 (Love Is Blind teaser, 3 Dec)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83873",
+    "reason": "merged into queue/tg-btsnewsru0_83870 (same j-hope LP post, Jin comment)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83874",
+    "reason": "Jimin Stories hair-care routine, product-style content with no verifiable photo; low news value",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83876",
+    "reason": "Jin and Namjoon profile photo update; trivial, cannot confirm which member is in each photo",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83892",
+    "reason": "Harper's Bazaar December interview with V already covered in posted digest-tg-Crazy_Koreans_498553",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83903",
+    "reason": "Cartier year-end party with V already posted (tg-Crazy_Koreans_497993)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83907",
+    "reason": "Hublot Jung Kook watch already posted (tg-koreaworld111_57977)",
+    "run": "2026-12-02"
   }
 ]
