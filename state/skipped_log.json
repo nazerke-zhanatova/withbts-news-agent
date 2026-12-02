@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498130",
-    "reason": "paid advertisement by an unofficial merch shop (#Реклама); rule 17",
-    "run": "2026-11-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498159",
-    "reason": "Code Kunst Prankstar album detail from one outlet (Hankook Ilbo) plus fan channel; not confirmed in search; core Love Is Blind news already posted (498101)",
-    "run": "2026-11-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_498160",
     "reason": "same Prankstar / Love Is Blind story as 498159; single outlet, not confirmed; album date and tracklist not verified",
     "run": "2026-11-27"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_498755",
     "reason": "unverified: 'second part of North American leg almost over' conflicts with known tour schedule (NA leg ended earlier in 2026); no official source, no second outlet",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83882",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-02"
+  },
+  {
+    "id": "tg-btsnewsru0_83902",
+    "reason": "filter: not about BTS",
     "run": "2026-12-02"
   }
 ]
