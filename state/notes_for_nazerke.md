@@ -650,3 +650,11 @@ Every candidate came from fan-channel aggregators (Crazy_Koreans, koreaworld111)
 3. **Jung Kook story (koreaworld111_58115).** Shares the Prankstar Spotify card with "축하드려요 형!" ("Congratulations, hyung!"). No member photo, so not posted alone.
 4. **Crazy_Koreans_499202 and 499224.** Fan-filmed clips of members (Jimin hair, member sightings). Not official or trusted media, so skipped.
 5. **Crazy_Koreans_499211.** Daily roundup repeating other items. Skipped.
+
+## 2026-12-03 run (candidates Crazy_Koreans_499517 to 499538, koreaworld111_58120): no posts queued
+
+Every candidate came from fan-channel aggregators (Crazy_Koreans, koreaworld111). Most are fan comments or photos with no news.
+
+1. **Bangkok Day 1 surprise songs (Crazy_Koreans_499524).** "Love is Not Over" and "Boyz with Fun" as surprise songs at the 3 Dec Bangkok show. WebSearch found no confirmation. Held. It is group news, so it needs an all-7 photo, and none of Bangkok Day 1 was found. Post by hand if confirmed.
+2. **Jin Day 1 photos (Crazy_Koreans_499525).** Seven concert photos of Jin, watermark "ALB.". Not posted: no news fact beyond the photos, and the photographer is unknown. Post by hand if you want them.
+3. **V and SUGA speeches at Bangkok (Crazy_Koreans_499537, 499538).** Fan translations only. No second source found. Not copied.
