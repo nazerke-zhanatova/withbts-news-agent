@@ -1,50 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMiXEFVX3lxTE1DTGd2LUpJRXJtcVc2ajM1TzN0QTVXajBUcTZkVWh0cVlpcFJjMnhFa1VlYmJXZ3h0WVM0MTVPblNXVU9feWVrc",
-    "reason": "Weverse community post headline only, no text, photo or member statement; fan community post, not verifiable (rules 1, 2)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMi9AFBVV95cUxOVUI4SGtvTUNZYnVvWEd6MldTZzBMR2pFTlZialcwQ083YlFzZ2lNQTd2NmZxTDRIRHpNejlnQjBfQVVyUV9ZS",
-    "reason": "casting speculation (Kim Yoo-jung in Love Is Blind) based on sightings; rumour (rule 3)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiXEFVX3lxTE54d1Fvbnk2R2JwWmJRdWRUcXlpZElxdGlVSXdyZ3hCTFlJN1djZVJlZnJadVhfaWVXTXh6YlFycVBfTnNrWnFqM",
-    "reason": "Weverse community post headline only, no content or photo; not verifiable (rules 1, 2)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiggFBVV95cUxOOHdvZkVSbkdVd3RIWHdTbmhxaXRaNDNCVzh5b0gxTE85R1dTeG5HQUdndWRGa19UTUd4OGdCOXE0VmNRT0tUN",
-    "reason": "Singapore concert-food promo roundup: commercial promotion, not BTS news (rule 3 / brand promo)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMinAFBVV95cUxQZ2lsREktMkdmWWZkSFU2aDVqM0wtSm82UGVLa1FacjBkVFluSXNVWWZGVHFNSlA4MEd1M1FMMG9YQS11VWlse",
-    "reason": "same Starbucks Singapore BTS THE CITY drink set as tg-Crazy_Koreans_498271, already in state/posted.json waiting for approval (rule 8)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498333",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498338",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498339",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498340",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498344",
     "reason": "filter: same story already looked at",
     "run": "2026-11-28"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_499072",
     "reason": "BTS THE CITY ARIRANG light show at Jewel Changi: already posted in digest-tg-Crazy_Koreans_498553 (1-26 Dec showings); no new detail beyond a fan photo",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58096",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499068",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58097",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499069",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499071",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499073",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58099",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499074",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499075",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-03"
   }
 ]
