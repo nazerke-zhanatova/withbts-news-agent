@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58033",
-    "reason": "casual food remark from a member, no news value",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498378",
-    "reason": "speculation about a teaser, rumor-style, no confirmed news",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498379",
-    "reason": "release date and song length only from aggregator, not confirmed by official source or 2 outlets; related news already posted",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498380",
-    "reason": "speculation about a teaser, rumor-style, no confirmed news",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498381",
-    "reason": "fan channel recruitment ad, not news",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498382",
-    "reason": "private property purchase and speculation about private use, unofficial (personal life / private places rule)",
-    "run": "2026-11-28"
-  },
-  {
     "id": "rss-Google_News_EN-CBMilgFBVV95cUxPSU1IbXJuaUgyUGpyY3g0N3RmU3dEWkNNRGNhd0tMT2xDVm5iZXY3NDR0SVlkaVFnUDlqU244WWRqNlgxLWFHU",
     "reason": "Melon Album of the Year already posted on 15 Nov (rss-Google_News_EN CBMikw item)",
     "run": "2026-11-28"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-koreaworld111_58111",
     "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58113",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499174",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499176",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499178",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499180",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499185",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-03"
   }
 ]
