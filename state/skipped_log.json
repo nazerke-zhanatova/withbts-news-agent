@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498352",
-    "reason": "Jung Kook reposted a camera-brand promo video; trivial, no news value",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498359",
     "reason": "Jung Kook reposted an AI face-swap video of another actress; AI content, not news",
     "run": "2026-11-28"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-koreaworld111_58100",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499132",
+    "reason": "filter: not about BTS",
     "run": "2026-12-03"
   }
 ]
