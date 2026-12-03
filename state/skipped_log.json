@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498343",
-    "reason": "Bangkok MRT LED tribute video attributed to BMN Media: no BMN post or second outlet found in search; fan-channel relay only (rules 1, 5c)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-koreaworld111_58030",
-    "reason": "RM Instagram stories link with no caption; the candidate photo shows a hand with a glass turtle and no identifiable member; photo rule not met (rule 5)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiV0FVX3lxTE9BejQxdFNsYV9LSjI0cUowUjhEZXNRSEpoWDFWRVo0OTFfWlJ4Qng5a2JEcFJvSGp2RUJ3dDBIYWhNS09rRWIyMjJjSUtyWG9RMi1sZ0pmWQ",
-    "reason": "K-pop taste comparison across BTS, aespa and Rescene (Korea Herald headline): comparison with other artists (rule 3)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiiAFBVV95cUxNdjNQd1VPeWk3YlU5MWY2czMwVlZWX1FtNkx0YWwzUGxDZlpURGNaSHJnTDExM0Q1dmtRNkVNWGZsVFlJQ04ySzFhRjhDMGoyc3V6NnNkVzBvTmJOcEI5Yy1GX29DM1F4TTFTa0V3YjlqU2xKaldLSEpkd3ZScW1WSWVjamllNkpR",
-    "reason": "Celebrity comparison: a non-BTS actor celebrating being compared to Jin (Chosunbiz headline); not BTS news, comparison (rule 3)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiZ0FVX3lxTE5UMDBwTHZzSHZhVjB1dUY4YmltSXhXb3UwTHBnekxHd2tJY1VaejFtbFJTTzJZUENBUG00ci1vRGQzbHU0WjJHcnNQSE1XVkFxR0FiQldIRE9JN2ZtU29aOEYtNF9mVlE",
-    "reason": "SUGA Kaohsiung photos (Complex headline only): no SUGA-specific photos or second outlet found in search; no verifiable photo (rules 1, 5)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMijgFBVV95cUxQSXEyWjRMU1YtelVNZjVUY0dNQWk3SjZXeEJSVHJqQ080cW9wUzBFcEJKb2hmYzk3QTlJd2hBU0lHdzI1eHBSQlUxT000THE3WFYtMU9JV2ltQ2JWeEw5Vm1EcS1GU3lCeTJvMm5Jd1JjZjUweWpGdGhCQlo3aDk1Tno4RHZsaEFXR1BMS1pn",
-    "reason": "Duplicate celebrity-comparison story (same Hong Hye-gul item, Korean outlet copy): not BTS news (rule 3)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-koreaworld111_58031",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498354",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498361",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498348",
-    "reason": "trend explainer (Lucky Turtle keychains) built around a member's story; no BTS news",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498350",
     "reason": "Jin Taiwan concert recap: Weverse photo and Taiwan coverage already posted (koreaworld111_57999, bts-kaohsiung-arrival-1118); rest is restaurant and night-market trivia",
     "run": "2026-11-28"
