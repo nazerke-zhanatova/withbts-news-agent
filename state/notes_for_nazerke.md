@@ -621,3 +621,8 @@ Every candidate came from fan-channel aggregators (Crazy_Koreans, koreaworld111)
 1. **Bangkok concerts 3, 5 and 6 Dec (Rajamangala National Stadium):** WebSearch confirms these dates (Thairath, Nation Thailand). Still held: there is no all-7 photo from a permitted source for this tour news. If you find an official BIGHIT MUSIC or HYBE photo of all 7 for Bangkok, send it and I will write the post. The shows are on 3 Dec, so this is time-sensitive.
 2. **j-hope Thailand story (koreaworld111_58092):** a member's own story clip, which is news. Not posted because the still is a blurred selfie in sunglasses with the face at the frame edge, and I cannot confirm who is pictured with certainty. If you approve, you can post the clip with `tg_video_from` https://t.me/koreaworld111/58092 and choose a cover still.
 3. **centralWorld welcome (Crazy_Koreans_499054):** the mall's own post about BTS in Bangkok. Not posted: group news with only a tree photo (no members), and no second outlet found.
+
+## 2026-12-03 run (candidates Crazy_Koreans_499056, 499057, 499067, koreaworld111_58095): no posts queued
+
+1. **Purple Jakarta (499056, 499057).** Governor's lighting plan for 26 to 29 Dec concerts, relayed by a fan channel. Only renderings and city photos, no member photo. Same decision as the earlier Jakarta decorations item.
+2. **Spotify Wrapped 2026 (499067) and Spotify SWIM/ARIRANG (58095).** WebSearch found no 2026 Wrapped results, and the "5th most-streamed artist" claim is unsupported. ARIRANG as the most-streamed 2026 album on Spotify is confirmed by BIGHIT and Korean outlets (October figure), but no source for SWIM's ranking. Not posted. If Spotify publishes its 2026 Wrapped, a digest could follow with an all-7 photo.
