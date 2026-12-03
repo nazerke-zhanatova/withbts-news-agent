@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498341",
-    "reason": "V Harper's Bazaar Korea December interview excerpts: the feature exists (harpersbazaar.co.kr/article/1913033, 12 Nov) but the candidate photo does not name V, and no captioned V photo from a permitted source for this interview was found (rule 5)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498342",
-    "reason": "Second part of the same V Harper's Bazaar Korea interview; photo rule not met (rule 5), see 498341",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498343",
     "reason": "Bangkok MRT LED tribute video attributed to BMN Media: no BMN post or second outlet found in search; fan-channel relay only (rules 1, 5c)",
     "run": "2026-11-28"
@@ -2497,6 +2487,66 @@
   {
     "id": "tg-koreaworld111_58101",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499125",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499126",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499084",
+    "reason": "Billboard Boxscore October figures (852,000 tickets, $169.5M) not found in Billboard or any other outlet; fan repost only, held",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499085",
+    "reason": "same Billboard Boxscore story as 499084, held with it",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499087",
+    "reason": "Rolling Stone #26 year-end ranking not found; only the midyear list is confirmed, fan repost only",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499086",
+    "reason": "Code Kunst broadcast comment on Jung Kook's physique: unofficial, no second outlet, personal body talk",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499088",
+    "reason": "airport fashion spotting (Jimin necklace), fan account only, not news",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499091",
+    "reason": "airport fashion spotting (Jung Kook outfit), fan account only, not news",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499092",
+    "reason": "Spotify Wrapped 2026 already posted in digest-tg-koreaworld111_58096 (2026-12-03)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499093",
+    "reason": "Spotify Wrapped 2026 video and song details, same story as posted digest-tg-koreaworld111_58096",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499072",
+    "reason": "Changi light show already covered in digest-tg-Crazy_Koreans_498553",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58100",
+    "reason": "weekly playlist list, not news",
     "run": "2026-12-03"
   }
 ]

@@ -632,3 +632,13 @@ Every candidate came from fan-channel aggregators (Crazy_Koreans, koreaworld111)
 1. **Queued: Spotify Wrapped 2026 digest (digest-tg-koreaworld111_58096).** Five items: BTS as the most-streamed group and Asian artist of 2026 on five platforms, nine years in the top three, ARIRANG second among 2026 albums worldwide and SWIM fifth among songs, Jimin's "Who" first and Jin's "Don't Say You Love Me" second in South Korea, and Code Kunst's Love Is Blind preview. Sources are two fan channels (koreaworld111, Crazy_Koreans) that agree on the figures. WebSearch still finds no Spotify 2026 Wrapped page, so this rests on those channels. This reverses the 499067 decision above: the same claim is now reported by two channels with consistent detail. Please check the figures against Spotify's page before approval if you prefer.
 2. **Cover photo:** `media/tg-koreaworld111_58097_0.jpg`, a studio group photo of all 7 with the faces clear and eyes open. The photo has no visible photographer credit, so `image_credit` is koreaworld111 (the reposting channel). If you know the owner, tell me and I will correct the credit on the next post. The carousel adds the group photo with the platform logos (koreaworld111_58096).
 3. **Skipped: Jewel Changi light show (499072).** Already covered in digest-tg-Crazy_Koreans_498553 (1-26 Dec showings).
+
+## 2026-12-03 run (candidates Crazy_Koreans_499072, 499084 to 499093, koreaworld111_58100): no posts queued
+
+Every candidate came from fan-channel aggregators (Crazy_Koreans, koreaworld111). Nothing could be verified enough to post, so no queue files.
+
+1. **Billboard Boxscore October (499084, 499085).** The fan repost gives October figures (852,000 tickets, $169.5M, a new career attendance record). WebSearch found Billboard's August figures (801,000 tickets, $171.7M) but no October Boxscore in Billboard or any other outlet I could reach. Held. If you can open Billboard's October 2026 Boxscore, send the link and I will write the post with the stage photo from 499084 (all 7 on stage, credit Crazy_Koreans).
+2. **Rolling Stone ARIRANG #26 (499087).** The graphic reads "26 BTS, Arirang", but I found only Rolling Stone's midyear list ("Best Albums of 2026 So Far", June), not a year-end list. The graphic has no member, so it could not be a cover either. Not posted.
+3. **Spotify Wrapped (499092, 499093).** Already covered by the Spotify Wrapped digest posted today (digest-tg-koreaworld111_58096). Not reposted.
+4. **Jewel Changi light show (499072).** Same decision as the 3 Dec run above: already covered in digest-tg-Crazy_Koreans_498553.
+5. **Code Kunst on Jung Kook's physique (499086), airport fashion (499088, 499091).** Personal body and fashion comments from fan channels, not news. Not posted.
