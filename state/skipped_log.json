@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498410",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498417",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498397",
-    "reason": "aggregator schedule list: many dates and times (MSK) not checked against official notices; no official source read (rule 16); no digest",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498398",
-    "reason": "aggregator recap of 28 Nov: Calvin Klein reaction ranking compares celebrity partners (rule 3); Taehyung Harper's Bazaar remark not found in search; other lines unverified",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498399",
-    "reason": "repeat of the 28 Nov recap (tg-Crazy_Koreans_498398), same unverified items",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498400",
-    "reason": "Lemino broadcast of ARIRANG IN JAPAN: only one source found, and dates conflict (Tokyo Dome 17 vs 18 Apr 2026); needs 2 outlets (rule 1). Photo is a Lemino promo banner",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498402",
-    "reason": "fan-shot clip with fan commentary, not an official or trusted video (rules 5c, 12b)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498403",
-    "reason": "fan clip with fan commentary, not an official or trusted video (rules 5c, 12b)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498405",
-    "reason": "fan clip with fan commentary, not an official or trusted video (rules 5c, 12b)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498406",
-    "reason": "fan clip with fan commentary, not an official or trusted video (rules 5c, 12b)",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498407",
     "reason": "fan clip with fan commentary, not an official or trusted video (rules 5c, 12b)",
     "run": "2026-11-28"
