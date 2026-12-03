@@ -1877,5 +1877,32 @@
       "instagram": "18116526647617919",
       "threads": "18123626134952975"
     }
+  },
+  {
+    "id": "digest-tg-koreaworld111_58096",
+    "time": "2026-12-03T09:03+05:00",
+    "headline": "BTS — Spotify Wrapped 2026-да ең көп тыңдалған топ",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/koreaworld111/58096",
+      "https://t.me/Crazy_Koreans/499071",
+      "https://t.me/koreaworld111/58097",
+      "https://t.me/Crazy_Koreans/499075",
+      "https://t.me/koreaworld111/58099",
+      "https://t.me/Crazy_Koreans/499068",
+      "https://t.me/Crazy_Koreans/499073",
+      "https://t.me/Crazy_Koreans/499069",
+      "https://t.me/Crazy_Koreans/499074"
+    ],
+    "credits": [
+      "koreaworld111",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19590",
+      "instagram": "17999538651021866",
+      "threads": "17897589735437518"
+    }
   }
 ]
