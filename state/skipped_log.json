@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498359",
-    "reason": "Jung Kook reposted an AI face-swap video of another actress; AI content, not news",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMikAFBVV95cUxQX1dDSTVIOFF6VnZySGZXc2xpelVlMjJ4Y1Z5S19SYlJTV2kwdFkyMGJmdlpIbllKNkU0VmM1NzRIaU1CdGtOS",
-    "reason": "Singapore attraction promo with SWIM; single outlet, no BTS tie-in confirmed by search",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiZ0FVX3lxTE5SeXdWaGhIaFVCZmJUdEpPZEM2WVhVOWRtVk96MEFnZ0lhWXB0SVJHaHNldkNkcTljZDJxUXdQeTFTZGRqVFlOa",
-    "reason": "Jung Kook Hublot photos: same news as already posted watch post (tg-koreaworld111_57977)",
-    "run": "2026-11-28"
-  },
-  {
     "id": "rss-Google_News_EN-CBMijwJBVV95cUxNbzAwZ1kxVlNQU0VndDUtTVhfZkZfOUJGU3RxNzhIaEpQQ3JvM1lIbDJhcmkxM1N4TzJjZTN4M2I3Zk1fRENQV",
     "reason": "claimed Los Angeles show with Taehyung on 27 Nov contradicts the tour (LA shows were in September); NewsBreak, unverified",
     "run": "2026-11-28"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_499132",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499142",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499145",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499146",
     "reason": "filter: not about BTS",
     "run": "2026-12-03"
   }
