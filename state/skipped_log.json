@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498346",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498332",
-    "reason": "Calvin Klein engagement analysis (Allkpop-sourced): compares Jung Kook with 33 other celebrities (rule 3); same campaign already posted (rule 8)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-koreaworld111_58028",
-    "reason": "Same Calvin Klein engagement comparison with other celebrities (rule 3); repeat (rule 8)",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498341",
     "reason": "V Harper's Bazaar Korea December interview excerpts: the feature exists (harpersbazaar.co.kr/article/1913033, 12 Nov) but the candidate photo does not name V, and no captioned V photo from a permitted source for this interview was found (rule 5)",
     "run": "2026-11-28"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_499112",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499113",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499115",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58101",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-03"
   }
 ]
