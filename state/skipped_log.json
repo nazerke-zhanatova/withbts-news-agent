@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83850",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83851",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83860",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498463",
-    "reason": "fan artwork by an artist (Chu Iran portraits), not BTS news; aggregator item with no official or trusted source",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498472",
-    "reason": "rule 3: speculation from a detail inside a member's private home (diffuser in a story photo)",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498476",
-    "reason": "rule 8: Hublot Jung Kook campaign already posted (tg-koreaworld111_57977, 26 Nov); behind-the-scenes clip adds no new product, date or event",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498477",
-    "reason": "rule 8: same Hublot Jung Kook campaign as tg-koreaworld111_57977 (26 Nov); no new product, date or event",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83849",
-    "reason": "rule 5: no member photo from a permitted source (media file shows food only); Weverse food remark not posted",
-    "run": "2026-11-29"
-  },
-  {
     "id": "rss-Google_News_EN-CBMikAFBVV95cUxPQm9qNTJHRGFRaHU2TEdLbnZVeEtvVWVUNWxsRWoxaEtDVVBvTFRJR0E3bjUzMXhrZ0xNZTVRbEdsUmxSMjJtU",
     "reason": "rule 3: dating rumor about Jimin and another artist; rumors are never posted",
     "run": "2026-11-29"
@@ -2497,6 +2457,96 @@
   {
     "id": "tg-Crazy_Koreans_499431",
     "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499435",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499436",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499438",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499439",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499440",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499441",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499442",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499446",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58118",
+    "reason": "caption 'Namjoon stories inst' not verifiable: Instagram share link returns 429, the attached image is a Spotify card for Love Is Blind (no member shown), no outlet confirms an RM story; no all-member-safe photo (rules 2, 5)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58119",
+    "reason": "Love Is Blind recording behind-the-scenes YouTube link from a fan repost; uploader not verifiable, no outlet confirms it; release already posted (rules 1, 8)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499401",
+    "reason": "fan reaction text about Taehyung and Jungkook, no news; fan-filmed clip (rule 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499404",
+    "reason": "fan meme/reaction caption about Jin, no news (rule 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499405",
+    "reason": "fan reaction caption about Jimin with fan clip, no news (rule 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499406",
+    "reason": "fan photo of Jin's outfit from Bangkok Day-1 with fan comment; fan photo and opinion, no official news (rules 5d, 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499409",
+    "reason": "fan reaction caption about Jung Kook with fan clip, no news (rule 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499410",
+    "reason": "fan reaction caption about Taehyung's outfit and speech with fan clip, no news (rule 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499411",
+    "reason": "fan opinion text about Taehyung with fan clip, no news (rule 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499414",
+    "reason": "fan meme caption about Jin, no news (rule 12b)",
     "run": "2026-12-03"
   }
 ]
