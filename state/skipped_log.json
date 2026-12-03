@@ -1,15 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMijwJBVV95cUxNbzAwZ1kxVlNQU0VndDUtTVhfZkZfOUJGU3RxNzhIaEpQQ3JvM1lIbDJhcmkxM1N4TzJjZTN4M2I3Zk1fRENQV",
-    "reason": "claimed Los Angeles show with Taehyung on 27 Nov contradicts the tour (LA shows were in September); NewsBreak, unverified",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiYkFVX3lxTE9maUlWdTI1cy1IY1dwOGRtNWxSNXFtVklnenpkTU5COFhnM1pjeWtRN0l3RURQM2EzeG95SlJ6enN4Z29BaERGc",
-    "reason": "travel-booking market data (Agoda), not BTS news",
-    "run": "2026-11-28"
-  },
-  {
     "id": "rss-Google_News_EN-CBMif0FVX3lxTFA5WnEwWmowX2NFSzVNclhzY21PN0ZBNTlveVlCUnRIeW9sRHRuLVF2WlQ5M3E1cV9JWXdBSExzM0tMdXkySC1PSmpaUkhnZUhHUTRCZWoxUTYxcEZxbWpudU02bWFzSnZWbVg4U2VncFFFYjRvOUcyemJ0MnRzY00",
     "reason": "comparison meme (Hong Hye-gul likened to Jin); comparisons are not allowed news",
     "run": "2026-11-28"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_499146",
     "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499149",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499150",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-03"
   }
 ]
