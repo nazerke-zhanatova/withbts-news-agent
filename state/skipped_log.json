@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498323",
-    "reason": "fan-compiled schedule digest: concert dates not confirmed by an official source (rule 16); WebSearch found conflicting Bangkok dates (3 vs 5-6 Dec); Love Is Blind release already posted",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498324",
     "reason": "vague aggregator roundup: fashion photo items and an unspecified Suga post with no concrete facts; BT21 x RHINOSHIELD collab not found in WebSearch (rules 2, 12)",
     "run": "2026-11-28"
@@ -2497,6 +2492,11 @@
   {
     "id": "koreaworld111_58095",
     "reason": "ARIRANG and SWIM as most-streamed 2026 album and song on Spotify (fan repost): ARIRANG's Spotify record is confirmed by Korea Times/Khan/BIGHIT (Oct snapshot), but SWIM's stream rank found nowhere; no all-7 photo (rules 1, 5)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499098",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-03"
   }
 ]
