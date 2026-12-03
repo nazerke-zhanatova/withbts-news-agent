@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498576",
-    "reason": "Jung Kook Hublot photo: same news already posted (tg-koreaworld111_57977, 26 Nov), rule 8",
-    "run": "2026-11-30"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498584",
-    "reason": "bts.bighitofficial account update with video only and no caption; content not readable and could not be verified by search (rule 2)",
-    "run": "2026-11-30"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498587",
-    "reason": "Singapore extra tickets on 1 Dec: only a fan repost; not on the Live Nation Singapore event page or in search results (rules 1, 16)",
-    "run": "2026-11-30"
-  },
-  {
-    "id": "tg-koreaworld111_58051",
-    "reason": "bts.bighitofficial Instagram story link with video only; content not readable, not verifiable (rule 2)",
-    "run": "2026-11-30"
-  },
-  {
     "id": "tg-Crazy_Koreans_498588",
     "reason": "old DVD interview transcription recycled for an anniversary; not new news",
     "run": "2026-11-30"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_499538",
     "reason": "SUGA concert speech from fan translation; no official or second source found; long translation not allowed to copy",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499537",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499538",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499539",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499545",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-03"
   }
 ]
