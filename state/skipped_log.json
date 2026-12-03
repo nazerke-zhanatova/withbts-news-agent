@@ -1,65 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83862",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498489",
-    "reason": "rule 3/rule 8: fansite archive recap of old Stanford tour clips; no new date, product or event",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498517",
-    "reason": "rule 8: fan archive recap of old Las Vegas concert videos; no new news",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498526",
-    "reason": "rule 8: fan-shot archive video recap (Dynamite bonus clip); no new news",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMinAFBVV95cUxNM2ZieFF5R1ZybExuRGUtbjRyS19ab3lmT0NfUHJPV1F5N0tfSFRROFVCZ01tUFR1RklCNkJyN1dUeWlrTGt4Z",
-    "reason": "rule 1/rule 5: V 'visuals at event' (Chosunbiz) names no event or fact; only Chosunbiz and Chosun Ilbo (same group) found, no second independent outlet and no photo",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMijgFBVV95cUxNSHl5OEtSWlptYWszSFBxUUNZU2kxenlPYXpiTEJIaEt3WVJPUXM5ZklESGk0Z1Z1MVp6Q2lPUmx2T1FTWVA5W",
-    "reason": "rule 1/rule 2: V 'luxurious visuals at event' (Chosun Ilbo) names no event or fact; same Chosun group as Chosunbiz, no second independent outlet",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498527",
-    "reason": "rule 1/rule 3: Jung Kook repost of an anime account's post; fan-channel story, no official news, mentions Love Is Blind (already posted)",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498536",
-    "reason": "aggregator schedule (rule 12/16): tour and award dates only from an aggregator, not verified by official sources; Bangkok concert already waiting on photo approval (notes); AAA 2026 BTS attendance unconfirmed",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498537",
-    "reason": "aggregator digest (rule 12): Japan backstage footage not found in any source (only TBS TV airing of Tokyo Dome show); Jin Taiwan fan projects are fan-made; member SNS update has no details; Hublot campaign already posted",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498538",
-    "reason": "rule 12a: repeat of tg-Crazy_Koreans_498537 (pinned copy of the same digest)",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiogFBVV95cUxPV1BnNXYwVl9kS3dxZ3lpR3JwXzFKU2hBUnJLZmVkOWlLZEZXOHBHNVk3R1hhQmsyZXJOa2V4ZERJS0ZCLTNaN",
-    "reason": "rule 8/rule 1: Code Kunst teaser for Love Is Blind; release already posted, no Code Kunst source found, no new fact",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMimwFBVV95cUxNSU1RSkhyUDQtbWN1SmI4RXZQRGxlV0hVSlhINXJScmRfbllHSTYyMnpueDZGN2w2R1dSSk5lUnlLTU45OGpMcEtpcmVFQk5Mbks3SHBYRmlBZGh5TnJKR2JaQ3ZvMEFEVEJjOU9lZTUzQ1dVajhxTUo3YXVGM1lmdmR6SEtzY2NMUV9oUE94a1JoTF9OcGJ6anA5SQ",
-    "reason": "rule 3/rule 2: V and Jennie 'Lovestagram' viral post controversy; negativity and gossip-style story, no official source",
-    "run": "2026-11-29"
-  },
-  {
     "id": "rss-Google_News_EN-CBMivAFBVV95cUxOVEdQMFVGWTJRblR3WDlaTHE5X3NXUFZiR1ZkMUlrVko0MS1OajRGSjRfX1FjRy15ak1kZXVRWGFWY2RzYnl2VWpUVmxLcEQ0azFtTXp2YUdpa3ExNVhoakctWDV3RVJiZW9vaHVvYkdDV3VBRnZQWVpaMjJZQi1yOHhxVjZtOFNyZ2Q0WlEzUlh1T3NETnEtRUU3TDZFaU5ybnJmdVFLZXQyZ2ZiUkdzMzhDVzduN1VfM0d4SA",
     "reason": "rule 8: Arirang vinyl sales records (Korea Times, Outlook India confirm) are March-August news recapped in a year-review piece; no new detail",
     "run": "2026-11-29"
@@ -2497,6 +2437,66 @@
   {
     "id": "tg-Crazy_Koreans_499414",
     "reason": "fan meme caption about Jin, no news (rule 12b)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499448",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499449",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499452",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499453",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499454",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499456",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499458",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499459",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499460",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499461",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499463",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499464",
+    "reason": "filter: not about BTS",
     "run": "2026-12-03"
   }
 ]
