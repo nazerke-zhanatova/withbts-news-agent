@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498373",
-    "reason": "casual food remark from a member, no news value",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-koreaworld111_58033",
     "reason": "casual food remark from a member, no news value",
     "run": "2026-11-28"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-koreaworld111_58104",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58111",
+    "reason": "filter: not about BTS",
     "run": "2026-12-03"
   }
 ]
