@@ -642,3 +642,11 @@ Every candidate came from fan-channel aggregators (Crazy_Koreans, koreaworld111)
 3. **Spotify Wrapped (499092, 499093).** Already covered by the Spotify Wrapped digest posted today (digest-tg-koreaworld111_58096). Not reposted.
 4. **Jewel Changi light show (499072).** Same decision as the 3 Dec run above: already covered in digest-tg-Crazy_Koreans_498553.
 5. **Code Kunst on Jung Kook's physique (499086), airport fashion (499088, 499091).** Personal body and fashion comments from fan channels, not news. Not posted.
+
+## 2026-12-03 run (candidates koreaworld111_58102, 58103, 58115, Crazy_Koreans_499202 to 499224): no posts queued
+
+1. **Love Is Blind release (koreaworld111_58103, Crazy_Koreans_499208, 499209, 499210, 499220).** Real update: Prankstar (Code Kunst) is out 3 Dec, 6 p.m. KST (14:00 Almaty), with Jung Kook featured on "Love Is Blind". Confirmed by WebSearch (StarNews 26 Nov, DUOBER announcement). Chart facts (Melon 5-minute #1, 17,637+ likes, X US trends, Bugs 5 / Melon 20 / Genie 78 debut) are from fan channels only. Held: no Jung Kook photo could be found. The only images were album art (no person) and DUOBER press photos (not identified as Jung Kook). If you send a BIGHIT MUSIC or Jung Kook photo with its credit, I will write the post. Or write it by hand.
+2. **Jin birthday story by RM (koreaworld111_58102).** The story photo (Jin with cake, "HAPPY BIRTHDAY" banner, tagged @jin) is low-resolution, and Jin's eyes look downcast. The cover rule (open eyes) cannot be confirmed, so not posted. Option: post it by hand, or send a sharper photo.
+3. **Jung Kook story (koreaworld111_58115).** Shares the Prankstar Spotify card with "축하드려요 형!" ("Congratulations, hyung!"). No member photo, so not posted alone.
+4. **Crazy_Koreans_499202 and 499224.** Fan-filmed clips of members (Jimin hair, member sightings). Not official or trusted media, so skipped.
+5. **Crazy_Koreans_499211.** Daily roundup repeating other items. Skipped.

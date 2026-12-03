@@ -1,60 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMilgFBVV95cUxPSU1IbXJuaUgyUGpyY3g0N3RmU3dEWkNNRGNhd0tMT2xDVm5iZXY3NDR0SVlkaVFnUDlqU244WWRqNlgxLWFHU",
-    "reason": "Melon Album of the Year already posted on 15 Nov (rss-Google_News_EN CBMikw item)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiiwFBVV95cUxMeGdMb2h4ZXpsNTBjNlRjYU52TFczMXR4NHNScFhoTjJNbHYxcnNKcy0tYlVzRWJrNF81QW1vNDE1eFFjeENva",
-    "reason": "MAMA Album of the Year: single RSS headline, no second outlet found in search; WebSearch did not confirm the win",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMixwFBVV95cUxNVjdOR0lBLXZ0WUZNZ1JlVllvdDgwOE1aTFFXaHN2Tld3SlJqdS16LVZDWF9TZDFib3M2VjNDblI3QmRfal9aM",
-    "reason": "compares a member's interactions with Jennie and other brand ambassadors: comparison with other artists, banned",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498396",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-koreaworld111_58034",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498386",
-    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; screenshot only, nothing factual beyond the photo; part of the 5-story group, skipped as one",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498388",
-    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498390",
-    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498392",
-    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498394",
-    "reason": "aggregator item (rule 12b): V Instagram story photo, no caption, no event or date; part of the 5-story group, skipped as one",
-    "run": "2026-11-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498404",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_498410",
     "reason": "filter: not about BTS",
     "run": "2026-11-28"
@@ -2497,6 +2442,111 @@
   {
     "id": "tg-Crazy_Koreans_499185",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58116",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499200",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499201",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499221",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499229",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499232",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499240",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499244",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58117",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499247",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499250",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58102",
+    "reason": "RM story with Jin birthday cake: no safe cover (low-res, Jin's eyes not clearly open), held",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58103",
+    "reason": "Love Is Blind release: no Jung Kook photo found (only album art, DUOBER press photos not usable), held",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58115",
+    "reason": "Jung Kook story is a Spotify card only, no member photo; covered in held Love Is Blind item",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499202",
+    "reason": "fan-filmed member clips and photos from fan channels, not official or trusted media",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499208",
+    "reason": "Love Is Blind Melon 5-minute chart: same release as held item, no Jung Kook photo",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499209",
+    "reason": "Love Is Blind like count: same release as held item, no Jung Kook photo",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499210",
+    "reason": "Love Is Blind X trends: same release as held item, no Jung Kook photo",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499211",
+    "reason": "daily roundup repeating other items, no new specific news",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499220",
+    "reason": "Love Is Blind debut chart positions: same release as held item, no Jung Kook photo",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499224",
+    "reason": "Jimin hair color from fan-filmed clips, not official or trusted video",
     "run": "2026-12-03"
   }
 ]
