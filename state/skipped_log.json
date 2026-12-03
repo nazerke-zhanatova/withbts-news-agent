@@ -1,40 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMiswFBVV95cUxQSFA4TTB6Uks3OWNZbDB0RTgyOEhGaWF5NmxNUUlxY1pMY1ZwZkRFekV1V1dkcGtwd1I4RDZ2SVJmdVdFZ0FEQ",
-    "reason": "Strawberry Red BTS Frappuccino (DANAMIC): WebSearch found no BTS Starbucks drink, only a different holiday menu; single source, not verified (rule 1)",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498462",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83823",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83833",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83835",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83845",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-29"
-  },
-  {
-    "id": "tg-btsnewsru0_83846",
-    "reason": "filter: same story already looked at",
-    "run": "2026-11-29"
-  },
-  {
     "id": "tg-btsnewsru0_83850",
     "reason": "filter: same story already looked at",
     "run": "2026-11-29"
@@ -2496,6 +2461,41 @@
   },
   {
     "id": "tg-Crazy_Koreans_499419",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499421",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499422",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499423",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499427",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499428",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499429",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-03"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499431",
     "reason": "filter: not about BTS",
     "run": "2026-12-03"
   }
