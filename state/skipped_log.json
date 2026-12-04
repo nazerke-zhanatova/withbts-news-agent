@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498675",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498681",
     "reason": "merged into queue/tg-Crazy_Koreans_498670.json (same London VOD release on Weverse, member versions listed)",
     "run": "2026-12-01"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_499857",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499858",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
