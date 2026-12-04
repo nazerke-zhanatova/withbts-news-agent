@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498656",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-11-30"
-  },
-  {
-    "id": "tg-koreaworld111_58059",
-    "reason": "filter: not about BTS",
-    "run": "2026-11-30"
-  },
-  {
     "id": "tg-Crazy_Koreans_498617",
     "reason": "V Harper's Bazaar Korea Dec pictorial already posted (ck-v-bazaar-cartier-1117, digest 2026-11-09); WebSearch found no official 'unpublished photos' release or interview part 1, so the new-detail claim is unverified (rules 2, 8)",
     "run": "2026-11-30"
@@ -2497,6 +2487,56 @@
   {
     "id": "tg-koreaworld111_58140",
     "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-koreaworld111_58141",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499635",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-koreaworld111_58121",
+    "reason": "hashtag list for birthday tweets only, no news fact",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-koreaworld111_58123",
+    "reason": "Weverse profile birthday update; profile link does not name the member; covered by digest-free birthday post tg-koreaworld111_58122",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-koreaworld111_58126",
+    "reason": "Jin's Weverse birthday message; covered by post tg-koreaworld111_58122",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-koreaworld111_58130",
+    "reason": "Jin's Instagram birthday post; photos used in post tg-koreaworld111_58122",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499568",
+    "reason": "repost of Jin's Instagram birthday post (same as 58130); covered by post tg-koreaworld111_58122",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499575",
+    "reason": "Marie Claire Taiwan birthday greeting; not about the magazine's own work and no second outlet found (rule 1)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499576",
+    "reason": "repost of the official BTS Bangkok ARIRANG post; covered by post tg-koreaworld111_58135",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499580",
+    "reason": "fan essay praising Jin, opinion without news facts",
     "run": "2026-12-04"
   }
 ]
