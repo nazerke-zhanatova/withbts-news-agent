@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58071",
-    "reason": "merged into queue/tg-Crazy_Koreans_498673 (Billboard 2026 year-end, Top Artists Duo/Group #1)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-koreaworld111_58072",
-    "reason": "Jimin 'Who' SNEP gold: only the SNEP graphic (via fan repost); no second outlet found; the graphic's Jimin photo is motion-blurred so eyes cannot be checked for the cover (rules 1, 5)",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498672",
     "reason": "fan etiquette appeal about hotels and members' private movements in Bangkok; not news, touches private places (rule 3)",
     "run": "2026-12-01"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_499868",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499871",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499875",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
