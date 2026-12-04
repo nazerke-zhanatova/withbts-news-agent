@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498683",
-    "reason": "Weverse London 'Direct Cam' bonus videos: official content, but the still frame shows a stage with no identifiable member (rule 5); full London video already posted (tg-Crazy_Koreans_498670)",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498684",
     "reason": "Weverse London 'City Interview' bonus video with outside experts: not member news; still frame has no identifiable member (rule 5)",
     "run": "2026-12-01"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_499877",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499879",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
