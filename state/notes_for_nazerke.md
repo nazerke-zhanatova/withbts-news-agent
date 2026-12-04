@@ -668,3 +668,14 @@ Queued: `queue/digest-tg-Crazy_Koreans_499712.json` (ДАЙДЖЕСТ, two items
 Photo: the candidate's group photo `media/tg-Crazy_Koreans_499753_0.jpg` (all seven, opened with Read, eyes open). The candidate does not name its owner, so it is credited to Crazy_Koreans as the aggregator (rule 12e). If you know the photographer or agency, change `image_credit` before approving.
 
 Skipped in this run (logged): cafe visit (499716), HYBE pop-up exchange rules (499732), fan birthday photos (499733), crown joke (499741), 12 MSK broadcast greeting (499747).
+
+## 2026-12-04 run (candidates Crazy_Koreans_499809 to 499831): 0 posts queued
+
+Every candidate came from one fan-channel aggregator (Crazy_Koreans). Nothing was new and verifiable enough to post, so no queue files. Skips are logged in state/skipped_log.json.
+
+1. **Chart achievements list (499819).** Two claims do not match what WebSearch found. The SWIM "258 days" figure is contradicted: outlets date SWIM's 1 billion Spotify streams to 24 Oct, about 218 days after the 20 March release. The Love Is Blind "50 countries on iTunes" claim was not found in any outlet, and the Bugs/Melon/Genie positions differ from the earlier fan-channel figures. SWIM's 1 billion streams is already posted (ck-spotify-swim-1b-1117), and Billboard Japan's year-end #1 is already in digest-tg-Crazy_Koreans_499712. Not posted.
+2. **Bangkok Day-1 fan photos (499809, 499810, 499827).** Fan-taken concert photos. The same concert is already covered by the official photo post (tg-koreaworld111_58135, 4 Dec). No new news, so not reposted.
+3. **Jin birthday fan items (499816, 499823).** Already covered by the Jin Day post (tg-koreaworld111_58122).
+4. **Jimin fan photos (499820).** Fan photos with no news event.
+5. **Straits Times features (499830 Jimin profile, 499831 "BTS beyond music").** Background summaries with no new dated event. Arih (Paldo and hy) launched in April 2026 and expanded in August, so it is not new, and the candidate has no member photo.
+6. **499818:** text fragment, no news.
