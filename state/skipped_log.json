@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_499545",
     "reason": "filter: same story already looked at",
     "run": "2026-12-03"
+  },
+  {
+    "id": "tg-koreaworld111_58120",
+    "reason": "fan-style text with hearts, no clear news fact; source unclear",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499517",
+    "reason": "fan comment on Namjoon's smile, no news",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499519",
+    "reason": "fan photo with a question about a drink, no news fact",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499521",
+    "reason": "fan comment on Jung Kook's voice, no news",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499524",
+    "reason": "Bangkok 3 Dec surprise songs from fan channel; WebSearch found no second outlet or setlist confirmation (rule 1)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499525",
+    "reason": "Jin concert photos only, no news fact; photographer unknown; already held 2026-12-03",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499534",
+    "reason": "fan comment on Jung Kook's smile, no news",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499536",
+    "reason": "fan clip of fans during a song, no news",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499540",
+    "reason": "Jin Bangkok speech from fan translation; WebSearch found no official or second source; full translation not allowed",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499541",
+    "reason": "fan comment on Yoongi's smile, no news",
+    "run": "2026-12-04"
   }
 ]
