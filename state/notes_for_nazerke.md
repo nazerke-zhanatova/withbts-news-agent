@@ -658,3 +658,13 @@ Every candidate came from fan-channel aggregators (Crazy_Koreans, koreaworld111)
 1. **Bangkok Day 1 surprise songs (Crazy_Koreans_499524).** "Love is Not Over" and "Boyz with Fun" as surprise songs at the 3 Dec Bangkok show. WebSearch found no confirmation. Held. It is group news, so it needs an all-7 photo, and none of Bangkok Day 1 was found. Post by hand if confirmed.
 2. **Jin Day 1 photos (Crazy_Koreans_499525).** Seven concert photos of Jin, watermark "ALB.". Not posted: no news fact beyond the photos, and the photographer is unknown. Post by hand if you want them.
 3. **V and SUGA speeches at Bangkok (Crazy_Koreans_499537, 499538).** Fan translations only. No second source found. Not copied.
+
+## 2026-12-04 run (10 candidates, all Crazy_Koreans aggregator items): 1 digest queued
+
+Queued: `queue/digest-tg-Crazy_Koreans_499712.json` (ДАЙДЖЕСТ, two items, most important first):
+1. **ARIRANG #1 on Billboard Japan's 2026 year-end Hot Albums chart (candidate 499753).** Checked by WebSearch: a Billboard article on the 2026 Billboard Japan year-end charts (announced 4 Dec) and K-VIBE / Topstar News report the same. The candidate's StarNews link was not opened.
+2. **Jin's birthday donations to hospitals (candidates 499712, 499713, 499714, 499754).** Checked by WebSearch: Korea Times and Korea Daily reports, and a StarNews headline. The sources conflict on the amount: StarNews's headline says 200 million won and IBTimes names two hospitals, while most others say 300 million won in three hospitals (Asan Medical Center, Korea University Anam Hospital, Soonchunhyang University Seoul Hospital). The post leaves out the amount and the hospital count. Check the hospitals' notices if you want the figure.
+
+Photo: the candidate's group photo `media/tg-Crazy_Koreans_499753_0.jpg` (all seven, opened with Read, eyes open). The candidate does not name its owner, so it is credited to Crazy_Koreans as the aggregator (rule 12e). If you know the photographer or agency, change `image_credit` before approving.
+
+Skipped in this run (logged): cafe visit (499716), HYBE pop-up exchange rules (499732), fan birthday photos (499733), crown joke (499741), 12 MSK broadcast greeting (499747).
