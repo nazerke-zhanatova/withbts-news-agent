@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58058",
-    "reason": "Billboard year-end duo/group ranking claim: no year-end list found in WebSearch (not yet published as of 1 Dec); chart graphic shows no members, no all-7 photo on a permitted domain (rule 5); held with Billboard chain, see notes_for_nazerke",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498655",
     "reason": "SWIM Billboard Global Excl. U.S. year-end #6: no year-end list found in WebSearch; chart graphic only, no all-7 photo (rule 5); held with Billboard chain, see notes_for_nazerke",
     "run": "2026-12-01"
@@ -2497,6 +2492,56 @@
   {
     "id": "tg-koreaworld111_58155",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499841",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499768",
+    "reason": "not news: fan advice on Bangkok concert heat, water and logistics; no official source or member news",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499769",
+    "reason": "fan-taken concert photos by anonymous fan accounts (army_bts_hobiii, valipa); not official or trusted media (rule 5); official Bangkok photos already posted (tg-koreaworld111_58135)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499779",
+    "reason": "fan-taken concert photos by anonymous fan accounts, same set as 499769; not official or trusted media (rule 5)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499789",
+    "reason": "fan-taken concert photos by anonymous fan accounts (6north_v, valipa); not official or trusted media, no news event (rule 5)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499794",
+    "reason": "fan-taken Taehyung stage photos with a style comment; anonymous fan credits, no news event (rules 5, 12b)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499800",
+    "reason": "fan-edited/special-effect photo of Jung Kook with fan commentary; fan edit, no news (rules 5, 12b)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499801",
+    "reason": "fan-taken photos of Jin with crown and fan commentary from an anonymous account; no official source or news event (rules 5, 12b)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499804",
+    "reason": "fan-taken family-style photos with a fan quote; anonymous credits, no news event (rules 3, 5, 12b)",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499808",
+    "reason": "fan-taken stage photo with fan description of j-hope and Taehyung; anonymous credit, no news event (rules 5, 12b)",
     "run": "2026-12-04"
   }
 ]
