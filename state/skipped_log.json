@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498667",
-    "reason": "Spotify chart positions (album #3 Global, SWIM #28, music video chart spots) from one fan channel; not verified by 2 reliable outlets or Spotify (rule 1)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498669",
-    "reason": "fan good-morning message with a fan-compiled RUN BTS compilation video; fan content, no official or news source (rules 1, 12b)",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498675",
     "reason": "filter: not about BTS",
     "run": "2026-12-01"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_499851",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499854",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499857",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
