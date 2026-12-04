@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498607",
-    "reason": "Straits Times RM infographic part 2 (museum ambassador, donations, SFMOMA show); SFMOMA show opened Oct 2026 and is old news; illustrated card, no member photo",
-    "run": "2026-11-30"
-  },
-  {
     "id": "tg-Crazy_Koreans_498608",
     "reason": "ARIRANG by-the-numbers infographic (Straits Times, figures as of 16 Nov): sales figure confirmed by several outlets but the stats are old; group photo on card not verifiable as all 7; Singapore sold-out detail not confirmed by an official source (rule 16). Candidate for a future post if an all-7 permitted photo and official sold-out notice are found",
     "run": "2026-11-30"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_499541",
     "reason": "fan comment on Yoongi's smile, no news",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499573",
+    "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
 ]
