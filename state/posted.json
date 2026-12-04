@@ -1904,5 +1904,52 @@
       "instagram": "17999538651021866",
       "threads": "17897589735437518"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58122",
+    "time": "2026-12-04T10:07+05:00",
+    "headline": "Happy Jin Day! Jin 34 жасқа толды",
+    "category": "birthday",
+    "source_urls": [
+      "https://x.com/bts_bighit/status/2128504531202060496",
+      "https://t.me/koreaworld111/58122",
+      "https://t.me/koreaworld111/58126",
+      "https://weverse.io/bts/artist/2-181924641",
+      "https://t.me/koreaworld111/58130"
+    ],
+    "credits": [
+      "bts_bighit",
+      "Jin Weverse",
+      "Jin Instagram",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19592",
+      "instagram": "18121146971087964",
+      "threads": "17917607547560011"
+    }
+  },
+  {
+    "id": "tg-koreaworld111_58135",
+    "time": "2026-12-04T10:09+05:00",
+    "headline": "ARIRANG Бангкок: ресми фотолар",
+    "category": "concert",
+    "source_urls": [
+      "https://x.com/bts_bighit/status/2128525683265777730",
+      "https://t.me/koreaworld111/58135",
+      "https://t.me/Crazy_Koreans/499576"
+    ],
+    "credits": [
+      "bts_bighit",
+      "koreaworld111",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19596",
+      "instagram": "18011168444789310",
+      "threads": "18163365382508258"
+    }
   }
 ]
