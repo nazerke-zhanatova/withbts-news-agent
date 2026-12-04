@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498672",
-    "reason": "fan etiquette appeal about hotels and members' private movements in Bangkok; not news, touches private places (rule 3)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498682",
-    "reason": "Apple Music Replay 2026 K-pop top artist: real and posted by the brand, but its only all-7 photo is used for the Billboard year-end post (no other permitted photo); held for a later run with a new photo",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498683",
     "reason": "Weverse London 'Direct Cam' bonus videos: official content, but the still frame shows a stage with no identifiable member (rule 5); full London video already posted (tg-Crazy_Koreans_498670)",
     "run": "2026-12-01"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_499875",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499876",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499877",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
