@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498654",
-    "reason": "fan streaming campaign (Haegeum / playlist push, stream counts), not BTS news; promo for listening",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-koreaworld111_58058",
     "reason": "Billboard year-end duo/group ranking claim: no year-end list found in WebSearch (not yet published as of 1 Dec); chart graphic shows no members, no all-7 photo on a permitted domain (rule 5); held with Billboard chain, see notes_for_nazerke",
     "run": "2026-12-01"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_499747",
     "reason": "fan birthday greeting; 12 MSK broadcast time not confirmed by an official source (rule 16); birthday post already published",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-koreaworld111_58155",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-04"
   }
 ]
