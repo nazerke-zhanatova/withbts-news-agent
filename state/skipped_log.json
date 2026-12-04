@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498684",
-    "reason": "Weverse London 'City Interview' bonus video with outside experts: not member news; still frame has no identifiable member (rule 5)",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498685",
     "reason": "solo Billboard year-end ranks from a fan translation; the 4-photo grid has no captions, so members in the photos cannot be identified (rule 5); ranks not checked on Billboard",
     "run": "2026-12-01"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_499879",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499880",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
