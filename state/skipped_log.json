@@ -1,56 +1,6 @@
 [
   {
     "id": "tg-Crazy_Koreans_498681",
-    "reason": "merged into queue/tg-Crazy_Koreans_498670.json (same London VOD release on Weverse, member versions listed)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-koreaworld111_58071",
-    "reason": "merged into queue/tg-koreaworld111_58066.json (same Billboard 2026 year-end story, Hypebeast repost)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498673",
-    "reason": "merged into queue/tg-koreaworld111_58066.json (same Billboard 2026 year-end story; Sports Kyunghyang and Korea JoongAng Daily checked by WebSearch)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498671",
-    "reason": "merged into queue/tg-koreaworld111_58068.json (same Colgate j-hope video; Russian translation of the same caption)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498672",
-    "reason": "fan etiquette appeal about hotels and members' private movements in Bangkok; not news (rule 3)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-koreaworld111_58072",
-    "reason": "over max_posts_per_run (3), lower priority; Jimin 'Who' gold certification (SNEP) not verified with a second source this run",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498682",
-    "reason": "over max_posts_per_run (3), lower priority; Apple Music Replay K-pop ranking is a single platform post, no second source checked (rule 1)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498670",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-koreaworld111_58068",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498671",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498681",
     "reason": "filter: link already used in a post",
     "run": "2026-12-01"
   },
