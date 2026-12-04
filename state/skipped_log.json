@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498608",
-    "reason": "ARIRANG by-the-numbers infographic (Straits Times, figures as of 16 Nov): sales figure confirmed by several outlets but the stats are old; group photo on card not verifiable as all 7; Singapore sold-out detail not confirmed by an official source (rule 16). Candidate for a future post if an all-7 permitted photo and official sold-out notice are found",
-    "run": "2026-11-30"
-  },
-  {
     "id": "tg-Crazy_Koreans_498609",
     "reason": "duplicate: Straits Times RM collector poster, same series as 498606; illustrated card, no permitted member photo",
     "run": "2026-11-30"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_499573",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499585",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
   }
