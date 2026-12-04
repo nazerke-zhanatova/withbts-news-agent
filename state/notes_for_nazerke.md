@@ -679,3 +679,12 @@ Every candidate came from one fan-channel aggregator (Crazy_Koreans). Nothing wa
 4. **Jimin fan photos (499820).** Fan photos with no news event.
 5. **Straits Times features (499830 Jimin profile, 499831 "BTS beyond music").** Background summaries with no new dated event. Arih (Paldo and hy) launched in April 2026 and expanded in August, so it is not new, and the candidate has no member photo.
 6. **499818:** text fragment, no news.
+
+## 2026-12-04 run (candidates Crazy_Koreans_499832 to 499843, koreaworld111_58154): 1 post queued
+
+Queued: `queue/tg-Crazy_Koreans_499835.json`. Vogue Taiwan (brand account, rule 1) birthday video for Jin, from the fan-channel repost. Photo: still frame with an on-screen "Jin" name caption; `photo_members` Jin. Please check the frame before approval, since it is small.
+
+1. **Jin Bangkok birthday TikTok (bts.bighitofficial, reposted as 499837 and koreaworld111_58154). Held.** Official account, and the speech translation is in the candidate. But the only still frame (dark curtain, one person at the edge) cannot be identified as Jin, and WebSearch found no official Jin photo for this moment. Needs an official BIGHIT MUSIC or HYBE photo of Jin, or a clear captioned frame. Then it can be posted by hand or sent back to me.
+2. **CODE KUNST Prankstar, Love Is Blind iTunes #1 and Melon claims (499834).** WebSearch found no outlet reporting the iTunes or Melon result. Not posted. The release itself is posted (tg-Crazy_Koreans_498689).
+3. **Vogue India kitchen video (499836).** The frame shows three people with no name caption, so no member photo. Not posted.
+4. **Straits Times Jimin poster series (499832, 499833).** Background stats and a collectible poster. No new event and no member photo. Not posted.
