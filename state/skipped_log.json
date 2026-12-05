@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498994",
-    "reason": "Fan/media airport photos of Jin only: destination and purpose not stated, not all 7 members, no official notice (rules 2, 3, 5)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498998",
-    "reason": "Fan airport photos of V and Jung Kook pre-flight: destination and purpose not stated, not all 7 members; private travel (rules 2, 3)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499070",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-koreaworld111_58098",
     "reason": "filter: not about BTS",
     "run": "2026-12-02"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_500324",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500326",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500330",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500334",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
   }
