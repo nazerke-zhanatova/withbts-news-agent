@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498876",
-    "reason": "Incheon airport photos with fashion commentary, only Jimin in the caption; not all-7 news and no second outlet (rules 1, 5)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498878",
-    "reason": "Incheon airport photos with fashion commentary about SUGA; not all-7 news, no second outlet (rules 1, 5)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498882",
-    "reason": "Incheon airport photos with aesthetic commentary about Jimin; not all-7 news, no second outlet (rules 1, 5)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498927",
-    "reason": "Morning greeting post with photos for fans (banking holiday remark); no news",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498933",
-    "reason": "Billboard chart positions relayed by a fan channel; WebSearch found no matching Billboard chart for the week of 5 Dec, not verified by 2 outlets (rule 1)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498935",
-    "reason": "D'FESTA THE ORIGIN Tokyo (8 Jan to 28 Mar 2027) confirmed, but BTS taking part in Tokyo is not confirmed by an official source; still frame shows a crown, no member; no member photo from a permitted source (rule 5). Recheck if an official photo appears",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498936",
-    "reason": "Straits Times SUGA bio infographic: feature recap, not new news (rule 8)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499048",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-koreaworld111_58093",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-koreaworld111_58094",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_499055",
     "reason": "filter: same story already looked at",
     "run": "2026-12-02"
@@ -2497,6 +2447,56 @@
   {
     "id": "tg-btsnewsru0_83999",
     "reason": "duplicate: BigHit Jin birthday photos, same news as posted tg-koreaworld111_58122 (Happy Jin Day)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500296",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500297",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500299",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500300",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500301",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500305",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500306",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500307",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500308",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500309",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-05"
   }
 ]
