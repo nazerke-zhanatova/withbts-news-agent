@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58077",
-    "reason": "duplicate: Love Is Blind (Jung Kook, CODE KUNST, 3 Dec) already posted as tg-Crazy_Koreans_498689; time claim (12:00 MSK) not verifiable, and the candidate photo is a Prankstar album cover with no member",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_498747",
     "reason": "not news: candid rehearsal clip (fan translation), no official source",
     "run": "2026-12-02"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_499958",
     "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83958",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-05"
   }
 ]
