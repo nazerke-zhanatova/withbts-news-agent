@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498703",
-    "reason": "BANGTANTV sketch part 2: no link or video in candidate and no official listing found in search (unverified)",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498705",
-    "reason": "nostalgic recap of past North America shows, no new news",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498706",
-    "reason": "candid fan-channel clip, no official source, not news",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-koreaworld111_58076",
-    "reason": "Jin profile photo change reported only by fan channel, no official or second outlet, trivial",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498707",
     "reason": "aggregator candid behind-the-scenes banter clip, no official source, not news",
     "run": "2026-12-01"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_499865",
     "reason": "fan-comment banter about a member's looks, not news (rules 3, 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58161",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58166",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499922",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58167",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-05"
   }
 ]
