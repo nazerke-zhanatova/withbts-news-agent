@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499029",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-koreaworld111_58080",
-    "reason": "Bangkok departure live-stream report, fan channels only; WebSearch found no departure report from a second outlet (rule 1). Duplicate of 58083",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-koreaworld111_58083",
-    "reason": "Bangkok departure, fan channels only; no second outlet found (rule 1); photo set not confirmed as all 7 members",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-btsnewsru0_83925",
-    "reason": "Bangkok departure with 9 photos and 3 clips, fan channels only; no second outlet found in WebSearch (rule 1); not all 7 members confirmed in photos",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_498876",
     "reason": "Incheon airport photos with fashion commentary, only Jimin in the caption; not all-7 news and no second outlet (rules 1, 5)",
     "run": "2026-12-02"
