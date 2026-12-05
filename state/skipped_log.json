@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498763",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498778",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498779",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498780",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498782",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498783",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-koreaworld111_58077",
     "reason": "duplicate: Love Is Blind (Jung Kook, CODE KUNST, 3 Dec) already posted as tg-Crazy_Koreans_498689; time claim (12:00 MSK) not verifiable, and the candidate photo is a Prankstar album cover with no member",
     "run": "2026-12-02"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-koreaworld111_58158",
     "reason": "same Jung Kook story as Crazy_Koreans_499902 (same video); not posted for the same reasons (rules 5, 1)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499920",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58169",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58172",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58173",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499949",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499958",
+    "reason": "filter: not about BTS",
     "run": "2026-12-05"
   }
 ]
