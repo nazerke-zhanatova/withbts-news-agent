@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499076",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499003",
-    "reason": "Code Kunst PRANKSTAR countdown from an artist story repost; WebSearch found no Code Kunst album with a Jung Kook 'Love Is Blind' feature, no second outlet (rules 1, 2)",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_499018",
     "reason": "Jack Harlow Capital XTRA quote about Jung Kook: only translation-account reposts, no Capital XTRA page or second outlet found in WebSearch (rule 1)",
     "run": "2026-12-02"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_500354",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500359",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500362",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
   }
