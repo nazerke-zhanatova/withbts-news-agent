@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499018",
-    "reason": "Jack Harlow on Capital XTRA about Jung Kook: fan translation only, interview not found in search, no second outlet (rule 1)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499019",
-    "reason": "Vague fan-side Bangkok welcome text with no verifiable details or identified source (rules 1, 2)",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_499025",
     "reason": "V Stories screenshot greeting: original account and caption not identified in candidate, ephemeral story; cannot verify (rules 1, 4)",
     "run": "2026-12-02"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_500338",
     "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500340",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500341",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-05"
   }
 ]
