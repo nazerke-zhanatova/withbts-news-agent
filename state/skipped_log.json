@@ -2498,5 +2498,20 @@
     "id": "tg-Crazy_Koreans_499885",
     "reason": "filter: same story already looked at",
     "run": "2026-12-04"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499844",
+    "reason": "Jin birthday Weverse live quotes; same news as posted Jin Day post (tg-koreaworld111_58122); part of the quote mentions military service (rule 15, sensitive)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499845",
+    "reason": "Jin birthday Weverse live thanks; same news as posted Jin Day post (tg-koreaworld111_58122); no new event",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499846",
+    "reason": "Jin birthday live remark about media rumours; criticism of media, not news about a concert, release or event",
+    "run": "2026-12-05"
   }
 ]

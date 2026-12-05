@@ -688,3 +688,9 @@ Queued: `queue/tg-Crazy_Koreans_499835.json`. Vogue Taiwan (brand account, rule 
 2. **CODE KUNST Prankstar, Love Is Blind iTunes #1 and Melon claims (499834).** WebSearch found no outlet reporting the iTunes or Melon result. Not posted. The release itself is posted (tg-Crazy_Koreans_498689).
 3. **Vogue India kitchen video (499836).** The frame shows three people with no name caption, so no member photo. Not posted.
 4. **Straits Times Jimin poster series (499832, 499833).** Background stats and a collectible poster. No new event and no member photo. Not posted.
+
+## 2026-12-05 run (candidates Crazy_Koreans_499832 to 499846, koreaworld111_58154): 0 posts queued
+
+Most of these were already judged in the 4 Dec run (see above). Re-checked:
+- **CODE KUNST Prankstar, Love Is Blind iTunes #1 (499834).** Second WebSearch on 5 Dec still finds no outlet reporting the chart result (only the album announcement and listening-party reports). Still not posted. The Dispatch photo in the candidate shows a non-member beside Jung Kook, so it cannot be used as a cover either.
+- **Jin birthday Weverse live (499838, 499843 to 499846).** Same news as the posted Jin Day post (tg-koreaworld111_58122). One quote touches on military service (rule 15), one is a remark about media rumours. Not posted.
