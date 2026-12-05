@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498757",
-    "reason": "not news: candid banter clip about shopping plans (personal), fan translation, no official source",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498758",
-    "reason": "not news: candid banter clip (fan translation), no official source",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498759",
-    "reason": "not news: rehearsal/stage chat clip about rain and floor (fan translation), no announcement",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_498760",
     "reason": "not news: candid food and travel-plans banter clip (personal), fan translation",
     "run": "2026-12-02"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-btsnewsru0_83951",
     "reason": "V story share: screenshot shows a story posted 31 days earlier, not the Dec 4 share; cannot verify",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83950",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83951",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83983",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-05"
   }
 ]
