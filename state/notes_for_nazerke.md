@@ -714,3 +714,10 @@ Skipped: 499870, 499872, 499873 (banter with unverified weights and jokes), 4998
 - **V and j-hope story shares of the song (83950, 83951).** The screenshots are of other accounts: uarmyhope (fan) and thv (V's handle, but the story is shown as 31 days old, not the 4 Dec share). Not used.
 - **Jin birthday items (83935, 83942).** Same news as the posted Happy Jin Day post. The RM story photo shows only Jin and the news involves two members. Not posted.
 - **Lyrics items (83945, 83949) and iTunes push (koreaworld111_58160).** Lyrics are not news, and the iTunes item is a request for fans to buy the track in named countries (a chart campaign). Not posted.
+
+## 2026-12-05 run (candidates btsnewsru0_83968 to 84028): 1 digest queued
+
+Queued: `queue/digest-tg-btsnewsru0_84012.json` (ДАЙДЖЕСТ, Jin birthday and the Bangkok concert). All six items come from btsnewsru0 (Russian aggregator, trusted_fanbase). Covered: the Bangkok stage surprise for Jin (84012), Jin's Instagram birthday post (84028), his Weverse letter and photo (84022), his live broadcast (84027), and the "Love is Not Over" and "Boyz With Fun" performances (84005, 84009). The cover is Jin's own Instagram photo (84028_1, eyes open). The photo owner is not named in the candidate, so `image_credit` is the reposting channel, btsnewsru0. Please check the original Instagram account before approving.
+- The Bangkok concert date conflicts across candidates: 84012 says "вчера" (3 Dec) and the 84005 and 84009 items say "сегодня" (4 Dec). The post names no concert date, only the birthday (4 Dec).
+- Jin's live-broadcast time in 84027 is contradictory ("today" and "tomorrow at 4pm Thai time"), so no time is written.
+- Skipped: 83968 (sound check), 83978 (story with no text), 83994 (recording stills, digest full), 83999 (duplicate of the posted Happy Jin Day).
