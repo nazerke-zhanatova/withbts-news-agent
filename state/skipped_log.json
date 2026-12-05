@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58098",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499003",
-    "reason": "Code Kunst PRANKSTAR countdown story: artist's own story, single source, not official BTS news; Jung Kook song Love Is Blind already posted (rule 8)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499010",
-    "reason": "Part 2 of the Bangkok tuk-tuk fan project: covered by the post for tg-Crazy_Koreans_499004 (rule 12, same news)",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_499018",
     "reason": "Jack Harlow on Capital XTRA about Jung Kook: fan translation only, interview not found in search, no second outlet (rule 1)",
     "run": "2026-12-02"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_500334",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500336",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500337",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500338",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
   }
