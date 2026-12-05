@@ -1989,5 +1989,54 @@
       "instagram": "ERROR: reel processing error: {'id': '18121130834096261', 'status': 'Error: Media upload has failed with error code 2207085', 'status_code': 'ERROR'}",
       "threads": "17923665966549784"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_499869",
+    "time": "2026-12-05T11:07+05:00",
+    "headline": "Jin: Alo тапочкалары және басқа жаңалықтар",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/499869",
+      "https://t.me/Crazy_Koreans/499874",
+      "https://t.me/Crazy_Koreans/499886"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "alkznn",
+      "btsdiary613",
+      "valipa",
+      "ran__min",
+      "thankyoubusan",
+      "lolikfgfc",
+      "Weverse"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19609",
+      "instagram": "18124918091013209",
+      "threads": "17968067811226359"
+    }
+  },
+  {
+    "id": "tg-koreaworld111_58157",
+    "time": "2026-12-05T11:10+05:00",
+    "headline": "Vogue Korea: Jin Gucci-дің жаңа әлемінде",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/koreaworld111/58157",
+      "https://www.instagram.com/share/_kBDoNcSm",
+      "https://www.starnewskorea.com/en/star/2026/08/27/2026082707180535976"
+    ],
+    "credits": [
+      "VogueKorea",
+      "koreaworld111",
+      "StarNews"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19610",
+      "instagram": "18032543447920198",
+      "threads": "18100774886666650"
+    }
   }
 ]
