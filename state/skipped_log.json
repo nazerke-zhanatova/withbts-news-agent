@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_498902",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498911",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498919",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498932",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-btsnewsru0_83915",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498938",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498939",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_498942",
     "reason": "filter: same story already looked at",
     "run": "2026-12-02"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_500257",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500266",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500268",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500271",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500272",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500274",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500275",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500276",
+    "reason": "filter: not about BTS",
     "run": "2026-12-05"
   }
 ]
