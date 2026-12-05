@@ -702,3 +702,8 @@ Queued:
 2. **Digest about Jin's talk (digest-tg-Crazy_Koreans_499869, queue/digest-tg-Crazy_Koreans_499869.json).** Three items from one Crazy_Koreans translation: the Alo slippers story (499869), hair colour (499874) and Jin on Jung Kook's Love is Blind backstage (499886). Only the fan channel reports it, which is enough for a trusted_fanbase source (rule 1). WebSearch did not find the Alo slippers story: the closest result was a July 2026 StarNews item about "Kianzang" slippers, which is a different brand. Cover is the Jin frame from media/tg-Crazy_Koreans_499869_0.jpg, credited Weverse (watermark). Please check that the frame is from Jin's own Weverse broadcast before approving.
 
 Skipped: 499870, 499872, 499873 (banter with unverified weights and jokes), 499878 (vague opinion), 499881 (empty reaction), 499889 (channel promo).
+
+## 2026-12-05 run (candidates Crazy_Koreans_499890, 499900, 499902, koreaworld111_58158): 0 posts queued
+
+- **Jimin and Jung Kook Stories wishing Jin happy birthday (499900, 499902, koreaworld111_58158).** Jin's birthday is already covered by the posted tg-koreaworld111_58122. The Stories frames show a face seen through a wine glass, and I could not be sure which member is pictured, so no cover photo (rule 5). One WebSearch found no outlet reporting these stories. Not posted.
+- **Marie Claire Taiwan birthday recap (499890).** Already logged as skipped earlier today (birthday covered, recap of quotes).
