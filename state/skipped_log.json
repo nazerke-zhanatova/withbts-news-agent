@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499025",
-    "reason": "V Stories screenshot greeting: original account and caption not identified in candidate, ephemeral story; cannot verify (rules 1, 4)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499027",
-    "reason": "V Stories screenshots with no caption or text: original account not identified (rules 1, 4)",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_499030",
     "reason": "Airport reporter thanks Jung Kook: single fan-translated video, no second outlet found in search (rule 1)",
     "run": "2026-12-02"
@@ -2497,6 +2487,41 @@
   {
     "id": "tg-Crazy_Koreans_500341",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500343",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500344",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83978",
+    "reason": "Aggregator item: Hoseok Instagram story with no text, no concrete news",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83994",
+    "reason": "Aggregator item: making-of stills of the already released Love Is Blind recording; not new news, no member-only photo of the release (rule 8, rule 5)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83999",
+    "reason": "Duplicate: BIGHIT birthday photos already covered by posted Happy Jin Day post (tg-koreaworld111_58122)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_84022",
+    "reason": "Jin Weverse birthday letter and photo already covered by posted Happy Jin Day post (credits Jin Weverse) (rule 8)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_84028",
+    "reason": "Jin Instagram birthday post already covered by posted Happy Jin Day post (credits Jin Instagram) (rule 8); its photo 84028_1 was already used",
     "run": "2026-12-05"
   }
 ]

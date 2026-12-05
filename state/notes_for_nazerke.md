@@ -721,3 +721,10 @@ Queued: `queue/digest-tg-btsnewsru0_84012.json` (ДАЙДЖЕСТ, Jin birthday 
 - The Bangkok concert date conflicts across candidates: 84012 says "вчера" (3 Dec) and the 84005 and 84009 items say "сегодня" (4 Dec). The post names no concert date, only the birthday (4 Dec).
 - Jin's live-broadcast time in 84027 is contradictory ("today" and "tomorrow at 4pm Thai time"), so no time is written.
 - Skipped: 83968 (sound check), 83978 (story with no text), 83994 (recording stills, digest full), 83999 (duplicate of the posted Happy Jin Day).
+
+## 2026-12-05 re-run (same candidates 83968 to 84028): 1 digest queued
+
+The earlier digest (state/rejected/digest-tg-btsnewsru0_84012.json) was rejected because its cover, 84028_1, was already used in post tg-koreaworld111_58122. This run replaces it: `queue/digest-tg-btsnewsru0_84012.json`, cover = `media/tg-btsnewsru0_84012_0.jpg` (Jin alone, crown, eyes open; never used). The carousel adds `84012_3` (Jin alone). Image credit is the reposting channel, btsnewsru0, because the candidate names no photographer. Please check the original owner before approving.
+- Covered: the Bangkok concert birthday surprise for Jin (84012), "Love is Not Over" performed for the first time (84005), "Boyz With Fun" performed again (84009), and Jin's live broadcast (84027).
+- Dates are left out: 84012 says the surprise was "yesterday" and 84005 says "today", so the concert day is unclear. The live broadcast time is also contradictory in 84027, so no time is written.
+- Not reposted, because Happy Jin Day (tg-koreaworld111_58122) already covers them: the Weverse letter and photo (84022), the Instagram post (84028), and the birthday photos (83999).
