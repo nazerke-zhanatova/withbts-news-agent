@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58074",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498690",
-    "reason": "j-hope Weverse reaction with no content or link (only 'Завидно, правда!'), no news",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498692",
-    "reason": "Jin one-word reply to a Weverse post ('Wow'), no news value",
-    "run": "2026-12-01"
-  },
-  {
-    "id": "tg-Crazy_Koreans_498693",
-    "reason": "RM profile picture change: trivial, no source link; the candidate photo is a fan archive screenshot (rkive) with a black avatar, no member photo (rules 5, 12b)",
-    "run": "2026-12-01"
-  },
-  {
     "id": "tg-Crazy_Koreans_498694",
     "reason": "unofficial giveaway of a light stick tied to channel subscriptions (rule 17)",
     "run": "2026-12-01"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_499846",
     "reason": "Jin birthday live remark about media rumours; criticism of media, not news about a concert, release or event",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499887",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499888",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499904",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499906",
+    "reason": "filter: not about BTS",
     "run": "2026-12-05"
   }
 ]
