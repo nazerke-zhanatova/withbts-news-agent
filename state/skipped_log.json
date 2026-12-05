@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_499906",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499850",
+    "reason": "personal chat quote from a member (age comparison with members), not news (rules 3, 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499852",
+    "reason": "personal memory about birthdays and private family photos at home, personal life (rule 3)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499853",
+    "reason": "personal diet and body-shape chat, not news (rules 3, 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499855",
+    "reason": "stage anecdote from a single fan relay (sketchbook and a thrown item during a concert), no official or second outlet, personal anecdote about a company-owned item (rules 1, 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499856",
+    "reason": "member wish to give gifts to ARMY, a sentiment quote with no news event (rule 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499859",
+    "reason": "live-stream banter and a joke about kissing a member, not news (rules 3, 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499860",
+    "reason": "personal meal chat, not news (rules 3, 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499861",
+    "reason": "Jung Kook and Code Kunst song: same news as the already posted Love Is Blind (Prankstar, Jung Kook feature, tg-Crazy_Koreans_498689); this is a fan relay of a member's comment, no new fact (rule 8)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499863",
+    "reason": "personal game-playing anecdote, not news (rules 3, 12b)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-Crazy_Koreans_499865",
+    "reason": "fan-comment banter about a member's looks, not news (rules 3, 12b)",
+    "run": "2026-12-05"
   }
 ]
