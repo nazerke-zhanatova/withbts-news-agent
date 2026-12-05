@@ -2038,5 +2038,26 @@
       "instagram": "18032543447920198",
       "threads": "18100774886666650"
     }
+  },
+  {
+    "id": "digest-tg-btsnewsru0_84012",
+    "time": "2026-12-06T02:38+05:00",
+    "headline": "Jin-нің туған күнінде: сюрприз, алғашқы ән, эфир",
+    "category": "birthday",
+    "source_urls": [
+      "https://t.me/btsnewsru0/84012",
+      "https://t.me/btsnewsru0/84005",
+      "https://t.me/btsnewsru0/84009",
+      "https://t.me/btsnewsru0/84027"
+    ],
+    "credits": [
+      "btsnewsru0"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19611",
+      "instagram": "18118321850337254",
+      "threads": "17959024749324590"
+    }
   }
 ]
