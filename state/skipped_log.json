@@ -2498,5 +2498,55 @@
     "id": "tg-btsnewsru0_83984",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58159",
+    "reason": "Jimin story birthday wish: text garbled, addressee unclear, birthday already covered by posted Jin Day post",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58160",
+    "reason": "fan iTunes purchase push with requests to ARMY in named countries: chart campaign, not news",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-koreaworld111_58171",
+    "reason": "Love Is Blind Spotify debut: held with release item, no verified Jung Kook photo for the post (see notes_for_nazerke)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83935",
+    "reason": "Jin birthday photo dump: already covered by posted tg-koreaworld111_58122 (Happy Jin Day)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83942",
+    "reason": "RM Jin birthday story: birthday already covered; photo shows only Jin while news involves two members",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83944",
+    "reason": "Love Is Blind release: held, no member photo; teaser clip shows no member (see notes_for_nazerke)",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83945",
+    "reason": "lyrics translation, not news",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83949",
+    "reason": "lyrics text plus unverified claim about songwriting, not news",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83950",
+    "reason": "j-hope story share: screenshot is from fan account uarmyhope, not j-hope's own post; cannot verify",
+    "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_83951",
+    "reason": "V story share: screenshot shows a story posted 31 days earlier, not the Dec 4 share; cannot verify",
+    "run": "2026-12-05"
   }
 ]
