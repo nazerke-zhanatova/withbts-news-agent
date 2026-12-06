@@ -1,15 +1,5 @@
 [
   {
-    "id": "koreaworld111_58095",
-    "reason": "ARIRANG and SWIM as most-streamed 2026 album and song on Spotify (fan repost): ARIRANG's Spotify record is confirmed by Korea Times/Khan/BIGHIT (Oct snapshot), but SWIM's stream rank found nowhere; no all-7 photo (rules 1, 5)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499098",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499099",
     "reason": "filter: same story already looked at",
     "run": "2026-12-03"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_500382",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500383",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500385",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
   }
