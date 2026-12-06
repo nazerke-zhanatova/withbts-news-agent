@@ -732,3 +732,7 @@ The earlier digest (state/rejected/digest-tg-btsnewsru0_84012.json) was rejected
 ## 2026-12-06 run (candidates tg-Crazy_Koreans_500552 to 500569): no posts queued
 
 All 10 candidates come from the @Crazy_Koreans aggregator. Most are fan opinion, fan admiration or personal accounts with no news fact. The one possible news item was the Thai-language greeting to Thai ARMY at the Bangkok concert (500559). WebSearch confirmed the Bangkok concert dates but found no second source for the greeting, so it was skipped under rule 1. The V soundcheck clip (500560) and the RM and Jimin clip (500561) are fan-shot, so they were skipped under rule 5c. Skip reasons are in state/skipped_log.json.
+
+## 2026-12-06 run (candidates tg-Crazy_Koreans_500842 to 500875): no posts queued
+
+All 10 candidates come from the @Crazy_Koreans aggregator (trusted_fanbase). They are fan-shot concert clips (Thailand stadium) with fan commentary, a meme, or fan opinions about Jimin, Jung Kook and j-hope. None has a news fact that an official source or a second outlet confirms. The closest candidate is 500846 (Jung Kook chatting with ARMY during a break). It is a fan-shot clip, and its quote is longer than 15 words, so I did not post it. If you want a concert-moments digest from these, tell me and I will write one from a source with a second outlet. Skip reasons are in state/skipped_log.json.

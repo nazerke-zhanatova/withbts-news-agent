@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499522",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499523",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499532",
     "reason": "filter: not about BTS",
     "run": "2026-12-03"
@@ -2497,6 +2487,66 @@
   {
     "id": "tg-Crazy_Koreans_500934",
     "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500935",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500937",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500842",
+    "reason": "fan-shot concert clip with fan reaction only, no news fact (rule 5c)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500843",
+    "reason": "fan opinion praising Jimin's dance, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500846",
+    "reason": "break chat with ARMY from a fan-shot clip; quote over 15 words, no second source",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500849",
+    "reason": "meme-style fan reaction, not news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500850",
+    "reason": "fan-shot concert clip of a stage moment, no news fact (rule 5c)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500857",
+    "reason": "fan-shot stadium clip with fan commentary only, no news fact (rule 5c)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500858",
+    "reason": "fan-shot member-passage clips with fan commentary, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500861",
+    "reason": "fancam with fan opinion, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500863",
+    "reason": "fan chant and fancam caption, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500875",
+    "reason": "fan impression of Thai audience, no quotable news fact",
     "run": "2026-12-06"
   }
 ]
