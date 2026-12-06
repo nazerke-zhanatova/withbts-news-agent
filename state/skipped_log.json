@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499446",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-koreaworld111_58118",
-    "reason": "caption 'Namjoon stories inst' not verifiable: Instagram share link returns 429, the attached image is a Spotify card for Love Is Blind (no member shown), no outlet confirms an RM story; no all-member-safe photo (rules 2, 5)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-koreaworld111_58119",
-    "reason": "Love Is Blind recording behind-the-scenes YouTube link from a fan repost; uploader not verifiable, no outlet confirms it; release already posted (rules 1, 8)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499401",
-    "reason": "fan reaction text about Taehyung and Jungkook, no news; fan-filmed clip (rule 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499404",
-    "reason": "fan meme/reaction caption about Jin, no news (rule 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499405",
-    "reason": "fan reaction caption about Jimin with fan clip, no news (rule 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499406",
-    "reason": "fan photo of Jin's outfit from Bangkok Day-1 with fan comment; fan photo and opinion, no official news (rules 5d, 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499409",
-    "reason": "fan reaction caption about Jung Kook with fan clip, no news (rule 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499410",
-    "reason": "fan reaction caption about Taehyung's outfit and speech with fan clip, no news (rule 12b)",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499411",
     "reason": "fan opinion text about Taehyung with fan clip, no news (rule 12b)",
     "run": "2026-12-03"
@@ -2497,6 +2452,101 @@
   {
     "id": "tg-Crazy_Koreans_500831",
     "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500836",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500837",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500844",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500845",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500847",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500852",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500853",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500854",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500855",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-koreaworld111_58205",
+    "reason": "aggregator: weekly playlist post, fan content, not news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-koreaworld111_58213",
+    "reason": "aggregator: j-hope Instagram story repost with no caption text; content not verifiable from candidate, member not identifiable in photo, no second source",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500796",
+    "reason": "aggregator: fan moment (air kiss) with fan commentary, not news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500797",
+    "reason": "aggregator: fan video commentary (Fake Love with ARMY), not news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500802",
+    "reason": "aggregator: empty repost/opinion, no news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500803",
+    "reason": "aggregator: fan video moment (dance to Not Today), not news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500804",
+    "reason": "aggregator: fan joke post, not news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500811",
+    "reason": "aggregator: fan commentary on Jimin energy, no verifiable news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500812",
+    "reason": "aggregator: meme/empty fan post, not news",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500816",
+    "reason": "aggregator: fan commentary with video, not news",
     "run": "2026-12-06"
   }
 ]
