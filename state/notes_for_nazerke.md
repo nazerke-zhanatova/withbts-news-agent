@@ -728,3 +728,7 @@ The earlier digest (state/rejected/digest-tg-btsnewsru0_84012.json) was rejected
 - Covered: the Bangkok concert birthday surprise for Jin (84012), "Love is Not Over" performed for the first time (84005), "Boyz With Fun" performed again (84009), and Jin's live broadcast (84027).
 - Dates are left out: 84012 says the surprise was "yesterday" and 84005 says "today", so the concert day is unclear. The live broadcast time is also contradictory in 84027, so no time is written.
 - Not reposted, because Happy Jin Day (tg-koreaworld111_58122) already covers them: the Weverse letter and photo (84022), the Instagram post (84028), and the birthday photos (83999).
+
+## 2026-12-06 run (candidates tg-Crazy_Koreans_500552 to 500569): no posts queued
+
+All 10 candidates come from the @Crazy_Koreans aggregator. Most are fan opinion, fan admiration or personal accounts with no news fact. The one possible news item was the Thai-language greeting to Thai ARMY at the Bangkok concert (500559). WebSearch confirmed the Bangkok concert dates but found no second source for the greeting, so it was skipped under rule 1. The V soundcheck clip (500560) and the RM and Jimin clip (500561) are fan-shot, so they were skipped under rule 5c. Skip reasons are in state/skipped_log.json.
