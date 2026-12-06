@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499151",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499152",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499084",
-    "reason": "Billboard Boxscore October: concert box-office and ticket revenue figures are finance/business news (rule 3); digest not posted",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499085",
-    "reason": "same Billboard Boxscore box-office figures (finance, rule 3); duplicate of 499084",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499086",
-    "reason": "Code Kunst livestream remark on a member's physique: personal appearance comment, single fan relay, not confirmed news (rules 1, 3)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499087",
-    "reason": "claimed Rolling Stone year-end #26 ranking contradicted by search: Rolling Stone's ARIRANG praise found is a June 2026 midyear list; no year-end list confirmed (rules 1, 2)",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499088",
     "reason": "airport fashion spotting (Jimin Chrome Hearts chain): single fan relay, no official or outlet source; appearance-focused (rules 1, 3)",
     "run": "2026-12-03"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_500369",
     "reason": "unverified milestone (5M YouTube views) from a fan graphic; no official or news source found; photo is a fan-made graphic (fan edit)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500357",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500358",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500360",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500363",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500364",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500369",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-06"
   }
 ]
