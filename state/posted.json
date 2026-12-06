@@ -2079,5 +2079,32 @@
       "instagram": "18130717750920929",
       "threads": "18122145023092898"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_500442",
+    "time": "2026-12-06T14:40+05:00",
+    "headline": "ARIRANG Бангкок: 2-күннің сахнасы",
+    "category": "concert",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/500442",
+      "https://t.me/Crazy_Koreans/500446",
+      "https://t.me/Crazy_Koreans/500455",
+      "https://t.me/Crazy_Koreans/500459",
+      "https://t.me/Crazy_Koreans/500463"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "myloverjimin",
+      "hopefruitonmoon",
+      "alittlebraver92",
+      "yaki_jk_1997",
+      "starlinethv"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19614",
+      "instagram": "18130416928915840",
+      "threads": "18098676989179899"
+    }
   }
 ]
