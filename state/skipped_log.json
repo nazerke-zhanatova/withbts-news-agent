@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499532",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499533",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499462",
-    "reason": "fan reaction caption over a V clip; no news event, no official or news source (rules 1, 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499465",
-    "reason": "fan-captured fragment of Yoongi's Butter verse with no event, date or source; fan content (rules 1, 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499466",
-    "reason": "fan-filmed photo of a poster reading 'ARMY is the best gift'; location, date and poster owner unknown, no official source (rules 1, 2, 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499468",
-    "reason": "fan opinion about V with no news content (rule 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499469",
-    "reason": "duplicate of tg-Crazy_Koreans_499466 (same poster, same fan text)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499470",
-    "reason": "fan birthday greeting ('Happy Jin Day') with fan photos; no official birthday message or news in candidate (rules 1, 2, 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499473",
-    "reason": "fan-filmed clip with fan caption about a Jung Kook prank; no announcement, no official source (rules 1, 12b)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499476",
-    "reason": "fan birthday greeting for Jin with a fan caption; no official birthday message in candidate (rules 1, 2, 12b). Recheck if BIGHIT MUSIC or Weverse posts an official birthday message",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499481",
     "reason": "fan birthday greeting for Jin with six fan photos; photos unverified and no official birthday source (rules 1, 5, 12b)",
     "run": "2026-12-03"
