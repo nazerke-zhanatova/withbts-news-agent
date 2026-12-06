@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499056",
-    "reason": "Purple Jakarta city lighting (governor announcement via fan repost of Indonesian media): decorations only, no all-7 or member photo (visualizations only), no official BIGHIT source (rules 1, 5)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499057",
-    "reason": "Purple Jakarta lighting schedule and renderings via fan repost of JKT.SPOT: no member photo, renderings only (rule 5), same story as 499056",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499067",
-    "reason": "Spotify Wrapped 2026 'BTS 5th most-streamed artist' from fan repost: WebSearch found no 2026 Wrapped results published yet, so the claim is unverified (rule 1); no all-7 photo",
-    "run": "2026-12-03"
-  },
-  {
     "id": "koreaworld111_58095",
     "reason": "ARIRANG and SWIM as most-streamed 2026 album and song on Spotify (fan repost): ARIRANG's Spotify record is confirmed by Korea Times/Khan/BIGHIT (Oct snapshot), but SWIM's stream rank found nowhere; no all-7 photo (rules 1, 5)",
     "run": "2026-12-03"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_500378",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500379",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500381",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500382",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
   }
