@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_500362",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
+  },
+  {
+    "id": "tg-btsnewsru0_84034",
+    "reason": "BigHit Bangkok day-1 concert photos: same news as official post tg-koreaworld111_58135 (ARIRANG Бангкок: ресми фотолар, posted 2026-12-04); no new detail (rule 8)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-btsnewsru0_84039",
+    "reason": "V Instagram story saying the food was tasty: personal, trivial, no news (rules 3, 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-btsnewsru0_84048",
+    "reason": "Jin's birthday Weverse live: same birthday news already covered by posted digest-tg-btsnewsru0_84012 (broadcast item); no new detail (rule 8)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-btsnewsru0_84050",
+    "reason": "Jimin's Instagram story (j.m) with a private home birthday cake photo: private party scene with friends, face shows closed eyes so no safe cover, subject of the photo not confirmed as Jin (rules 3, 5, 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-btsnewsru0_84052",
+    "reason": "j-hope Instagram story with only an exclamation, empty repost (rule 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-btsnewsru0_84054",
+    "reason": "RM Instagram stories with no text or facts, only images: no news content (rule 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-koreaworld111_58182",
+    "reason": "fan TikTok 'POV' clip from Bangkok day 1 via fan channel: fan-shot video, not official or trusted video (rules 1, 5c, 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500317",
+    "reason": "fan-filmed Jin clip with fan comment and tagged fan accounts: fan content, no news (rules 1, 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500320",
+    "reason": "fan-filmed Jimin performance clips with fan commentary: fan content, no news (rules 1, 5c, 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500322",
+    "reason": "fan-filmed Jung Kook clip with fan caption: fan content, no news (rules 1, 12b)",
+    "run": "2026-12-06"
   }
 ]
