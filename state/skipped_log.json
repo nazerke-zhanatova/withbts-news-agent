@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499018",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499019",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499030",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499094",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-02"
-  },
-  {
     "id": "tg-Crazy_Koreans_499056",
     "reason": "Purple Jakarta city lighting (governor announcement via fan repost of Indonesian media): decorations only, no all-7 or member photo (visualizations only), no official BIGHIT source (rules 1, 5)",
     "run": "2026-12-03"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_500322",
     "reason": "fan-filmed Jung Kook clip with fan caption: fan content, no news (rules 1, 12b)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-koreaworld111_58192",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500374",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500375",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500378",
+    "reason": "filter: not about BTS",
     "run": "2026-12-06"
   }
 ]
