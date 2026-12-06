@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499487",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499490",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499494",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499496",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499497",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499499",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499500",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499501",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499502",
     "reason": "filter: not about BTS",
     "run": "2026-12-03"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_500890",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500891",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500892",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500893",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500896",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500898",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500899",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500900",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500901",
+    "reason": "filter: not about BTS",
     "run": "2026-12-06"
   }
 ]
