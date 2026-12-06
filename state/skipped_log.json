@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58100",
-    "reason": "weekly playlist list, not news",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499072",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-koreaworld111_58100",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499132",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499142",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499145",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499146",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499149",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499150",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499151",
     "reason": "filter: not about BTS",
     "run": "2026-12-03"

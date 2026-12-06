@@ -2059,5 +2059,25 @@
       "instagram": "18118321850337254",
       "threads": "17959024749324590"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_500360",
+    "time": "2026-12-06T11:39+05:00",
+    "headline": "V Cartier-дің жаңа науқанында",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/500360"
+    ],
+    "credits": [
+      "thv",
+      "cartier",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19613",
+      "instagram": "18130717750920929",
+      "threads": "18122145023092898"
+    }
   }
 ]
