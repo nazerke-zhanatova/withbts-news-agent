@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499536",
-    "reason": "fan clip of fans during a song, no news",
-    "run": "2026-12-03"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499537",
-    "reason": "V concert speech from fan translation; no official or second source found; long translation not allowed to copy",
-    "run": "2026-12-03"
-  },
-  {
     "id": "tg-Crazy_Koreans_499538",
     "reason": "SUGA concert speech from fan translation; no official or second source found; long translation not allowed to copy",
     "run": "2026-12-03"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_500913",
     "reason": "fan-shot fluff clip (kiss gesture), no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-koreaworld111_58217",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500960",
+    "reason": "filter: not about BTS",
     "run": "2026-12-06"
   }
 ]
