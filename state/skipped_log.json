@@ -1,56 +1,6 @@
 [
   {
     "id": "tg-Crazy_Koreans_499018",
-    "reason": "Jack Harlow Capital XTRA quote about Jung Kook: only translation-account reposts, no Capital XTRA page or second outlet found in WebSearch (rule 1)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499019",
-    "reason": "Bangkok welcome and 'concert tomorrow' from a fan channel with city photos, no official source or all-7 photo for group arrival news (rules 1, 5, 16); concert dates 3/5/6 Dec confirmed by search only via non-official sites",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499030",
-    "reason": "airport moment with one member (Jung Kook and a reporter): personal interaction, no second outlet found, no all-7 departure photo (rules 1, 5, 3)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499044",
-    "reason": "Kuala Lumpur stage construction from a fan repost of an individual account's photos: unverified, no official or outlet source, no member photo (rules 1, 5)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499046",
-    "reason": "Taehyung visit to a public ceramics sale: personal outing, not BTS news; fan repost only (rule 3)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499050",
-    "reason": "channel promo for the MAX messenger, not news",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-koreaworld111_58092",
-    "reason": "j-hope Thailand story (member's own story via fan channel): the still is a blurred selfie in sunglasses with the face at the frame edge, so no cover photo could be confirmed as j-hope with certainty (rules 3, 5, 5c); no outlet confirmation of the arrival found",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499053",
-    "reason": "Brandstars Hallyu brand ranking for 2026: WebSearch found no 2026 BRANDSTARS list (only the 2024 one); single fan-channel source, not verified (rule 1)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499054",
-    "reason": "centralWorld welcome post reposted by a fan channel: group arrival news needs an all-7 photo, and the only photo is a tree with no member; no 2026 coverage of the tree found in WebSearch (rules 1, 5)",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499003",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-02"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499018",
     "reason": "filter: same story already looked at",
     "run": "2026-12-02"
   },
