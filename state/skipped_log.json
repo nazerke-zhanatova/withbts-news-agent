@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58214",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500877",
+    "reason": "filter: not about BTS (Blackpink member)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500888",
+    "reason": "fan joke about a dance move, speculation, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500889",
+    "reason": "fan opinion about Jin's stage presence, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500894",
+    "reason": "fan-reported T-shirt message in Bangkok; WebSearch found no outlet confirming it (rule 1)",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500895",
+    "reason": "fan reaction to a performance of 24/7 = heaven, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500897",
+    "reason": "fan opinion about Yoongi on stage in Thailand, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500905",
+    "reason": "fan opinion about V on stage, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500906",
+    "reason": "fan-shot reaction clip with no quotable news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500907",
+    "reason": "fan admiration post about Yoongi's cat photo, no news fact",
+    "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500913",
+    "reason": "fan-shot fluff clip (kiss gesture), no news fact",
+    "run": "2026-12-06"
   }
 ]
