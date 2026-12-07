@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_500965",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500917",
+    "reason": "fan joke text with a repost, no concrete news fact (rule 12b)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500918",
+    "reason": "fan description of Jin and Jung Kook water play at a concert; fan-shot content, no news fact, same as skipped 499660 (rules 1, 12b)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500924",
+    "reason": "fan opinion praising Taehyung's dance with a fan clip, no news (rule 12b)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500925",
+    "reason": "fan edits (fancams) of Jung Kook with fan commentary, no news (rules 1, 12b)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500927",
+    "reason": "fan opinion about V's voice, no news event (rule 12b)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500928",
+    "reason": "fan-shot Dynamite performance clips with fan commentary; concert already covered by official Bangkok posts; no new verified fact, no official source (rules 1, 5c, 8, 12b)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500932",
+    "reason": "fan-filmed Come Over clip from a concert in Thailand with a fan caption; WebSearch found no official or second-outlet report of a 'final' Bangkok show, so the claim is unverified (rules 1, 5c, 8)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500936",
+    "reason": "duplicate of tg-Crazy_Koreans_500928 (same fan text and clips) (rules 11, 12a)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500938",
+    "reason": "fan admins' thank-you message to ARMY after a broadcast; no news fact (rule 12b)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500939",
+    "reason": "Jin's closing speech from Bangkok, fan-channel translation only; WebSearch found no official transcript or second outlet; full translation not allowed (rules 1, 6). Same story as skipped 499540 and 500342",
+    "run": "2026-12-07"
   }
 ]
