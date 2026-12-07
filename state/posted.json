@@ -2106,5 +2106,32 @@
       "instagram": "18130416928915840",
       "threads": "18098676989179899"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_500961",
+    "time": "2026-12-07T11:41+05:00",
+    "headline": "BTS Малайзияға оралады: 12 және 13 желтоқсан",
+    "category": "concert",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/500961",
+      "https://t.me/Crazy_Koreans/500962",
+      "https://t.me/Crazy_Koreans/501000",
+      "https://www.livenation.my/bts-world-tour-arirang-in-kuala-lumpur-kuala-lumpur-edp1675786"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "btsdaily77",
+      "mniani",
+      "kyaputen",
+      "valipa",
+      "BTS_official",
+      "Live Nation"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19620",
+      "instagram": "18127787449927355",
+      "threads": "18222755440356754"
+    }
   }
 ]
