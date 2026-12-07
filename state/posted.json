@@ -2133,5 +2133,25 @@
       "instagram": "18127787449927355",
       "threads": "18222755440356754"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_501044",
+    "time": "2026-12-07T23:45+05:00",
+    "headline": "V Cartier Maison Cheongdam бутигінде",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501044",
+      "https://t.me/Crazy_Koreans/501039"
+    ],
+    "credits": [
+      "Arena Homme+ Korea",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19624",
+      "instagram": "18164209471570022",
+      "threads": "18650808796031469"
+    }
   }
 ]
