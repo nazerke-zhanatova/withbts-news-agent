@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499672",
-    "reason": "fan-compiled tour schedule with concert and event dates from an aggregator, not official sources; Bangkok, Kuala Lumpur, Singapore and Jakarta dates not confirmed by BIGHIT MUSIC or HYBE (rules 8, 16)",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499673",
-    "reason": "rule 12 digest of 3 Dec news: every item is already posted (Bangkok concert photos, Spotify, Love Is Blind, Jin birthday) or unverified fan-channel claims (Spotify Korea ranking, Golden Disc); no new item left",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499674",
-    "reason": "pinned preview of the 3 Dec roundup tg-Crazy_Koreans_499673: repeat (rule 12a/11)",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-Crazy_Koreans_499698",
     "reason": "HYBE Music Group lightstick pop-up in Yongsan: 14 artists, BTS not named in the candidate text; Weverse Spot details not verified; not BTS-specific news",
     "run": "2026-12-04"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_501009",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501020",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501033",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501040",
     "reason": "filter: same story already looked at",
     "run": "2026-12-07"
   }
