@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499825",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-Crazy_Koreans_499716",
     "reason": "fan visit to a Bangkok cafe on Jin's birthday: personal outing, not news (rule 3)",
     "run": "2026-12-04"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_501059",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501060",
+    "reason": "filter: not about BTS",
     "run": "2026-12-07"
   }
 ]
