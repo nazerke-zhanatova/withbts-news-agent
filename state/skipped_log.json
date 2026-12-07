@@ -2498,5 +2498,50 @@
     "id": "tg-btsnewsru0_84103",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501023",
+    "reason": "BTS return-home travel to Korea (Incheon); not an arrival in a concert city (rule 3). Aggregator text about outfits",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501024",
+    "reason": "Incheon Airport photos of return-home travel; not a concert city arrival (rule 3)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501032",
+    "reason": "Airport interaction clip with reporter; private travel, no event news",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501038",
+    "reason": "Airport greeting clip; private travel, no event news",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501039",
+    "reason": "Merged into post tg-Crazy_Koreans_501044 (same Arena Homme+ Korea V story; video not used, rule 5c)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501053",
+    "reason": "Incheon Airport photos of return-home travel; not a concert city arrival (rule 3)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501061",
+    "reason": "RM personal home photo (private place, rule 3); no caption",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501062",
+    "reason": "RM story repost of private home photo (private place, rule 3)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501064",
+    "reason": "Fan channel daily greeting; Kuala Lumpur concerts already covered by digest-tg-Crazy_Koreans_500961",
+    "run": "2026-12-07"
   }
 ]
