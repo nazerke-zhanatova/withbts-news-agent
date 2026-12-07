@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499867",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499868",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499871",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499875",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499876",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-Crazy_Koreans_499877",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
@@ -2497,6 +2472,31 @@
   {
     "id": "tg-Crazy_Koreans_501064",
     "reason": "Fan channel daily greeting; Kuala Lumpur concerts already covered by digest-tg-Crazy_Koreans_500961",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501039",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501044",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501061",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501062",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501077",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-07"
   }
 ]
