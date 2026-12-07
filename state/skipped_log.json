@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499840",
-    "reason": "Unclear fan caption with photo, no identifiable source or news detail",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-Crazy_Koreans_499843",
     "reason": "Fan-channel quote fragment about birthday gifts with no clear original source; not verifiable",
     "run": "2026-12-04"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_501124",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501126",
+    "reason": "filter: not about BTS",
     "run": "2026-12-07"
   }
 ]
