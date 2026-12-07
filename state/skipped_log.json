@@ -2498,5 +2498,45 @@
     "id": "tg-Crazy_Koreans_501060",
     "reason": "filter: not about BTS",
     "run": "2026-12-07"
+  },
+  {
+    "id": "tg-btsnewsru0_84071",
+    "reason": "Soundcheck clip from a fan channel aggregator, no official source or second outlet",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-btsnewsru0_84085",
+    "reason": "Lisa's backstage photo from her own account, another artist's post; not BTS news from an official source",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-btsnewsru0_84094",
+    "reason": "24/7=Heaven first performance in Bangkok: only an aggregator claim, no second outlet found in WebSearch",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501001",
+    "reason": "Fan paraphrase of member stories (Thai slang), no official source or second outlet",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501003",
+    "reason": "Aggregator schedule list in MSK, dates not confirmed by official sources; Malaysia dates already posted",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501004",
+    "reason": "Aggregator daily digest: AAA 2026 win not confirmed (WebSearch found no results), 24/7=Heaven unconfirmed, rest vague or already posted",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501005",
+    "reason": "Pinned duplicate of tg-Crazy_Koreans_501004",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501006",
+    "reason": "Members returning home to Korea after the concerts: private travel, not an arrival in a concert city",
+    "run": "2026-12-07"
   }
 ]

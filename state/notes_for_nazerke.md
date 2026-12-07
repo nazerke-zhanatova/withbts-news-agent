@@ -740,3 +740,15 @@ All 10 candidates come from the @Crazy_Koreans aggregator (trusted_fanbase). The
 ## 2026-12-07 run (candidates tg-Crazy_Koreans_500940 to tg-koreaworld111_58216): no posts queued
 
 All 11 candidates come from the @Crazy_Koreans, @btsnewsru0 and @koreaworld111 channels. They are fan translations of member remarks and Bangkok concert speeches (500940, 500941, 500944, 500946, 500949, 500954), a Lisa post with a photo of Jung Kook and Hoseok (500948, btsnewsru0_84060), and a planned Incheon airport live broadcast of the members returning home (500955, koreaworld111_58216). WebSearch found no official transcript or second outlet for the Bangkok speeches, and nothing about the Incheon broadcast. The speeches could be posted if you can point to an official BIGHIT MUSIC or Weverse transcript. The Incheon item is a return home, not an arrival in a concert city, so rule 3 does not allow it. Skip reasons are in state/skipped_log.json.
+
+## 2026-12-07 run, second pass (candidates tg-Crazy_Koreans_500956 to tg-Crazy_Koreans_501006): no posts queued
+
+Ten candidates. Two are official-looking: tg-Crazy_Koreans_500956 is the BTS_official Day-3 Bangkok photo set, and tg-Crazy_Koreans_500963 is a fan-site review. Nothing was posted for these reasons:
+
+- 500956: its photos 0 and 3 (the two with all 7 members) were already used as covers in the Malaysia digest (digest-tg-Crazy_Koreans_500961, 2026-12-07 11:41). Photos 1 and 2 are a wide stage shot and a stadium shot where no member can be identified, so rule 5 (all 7 shown for group news) is not met. WebSearch found no other official Day-3 photos. If you want a Day-3 post, send me a BIGHIT MUSIC or Weverse photo of the 7 from that show.
+- 84094 (24/7=Heaven performed for the first time in Bangkok): only the aggregator says so. WebSearch found no second outlet and no setlist for the Bangkok shows.
+- 501004 (daily digest): the Asia Artist Awards 2026 win could not be confirmed (WebSearch found only the preview), and the rest is vague or already posted.
+- 501003 (schedule): aggregator list in MSK, not confirmed by official sources. Malaysia is already posted.
+- 501006 (members back in Korea): private travel, not an arrival in a concert city.
+
+Skip reasons are in state/skipped_log.json. Note: the earlier 500956 skip entry says "already posted", which is not quite accurate. Those Bangkok posts are posts about other days. Only the photos went out, in the Malaysia digest.
