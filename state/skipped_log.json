@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499723",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499730",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499731",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499755",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-koreaworld111_58143",
-    "reason": "Jin 300M won birthday donation (100M each to three hospitals): one fan channel; WebSearch found no 2026 report from a second reliable outlet (rule 1); a Jin birthday donation to Asan is only reported for 2025 (Children's Day)",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-koreaworld111_58144",
-    "reason": "photographer Todd Owyoung's own Instagram post about Jin's Tonight Show appearances: not an official, brand, broadcaster or trusted news source (rule 1); repeat photo set of tg-Crazy_Koreans_499685",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499685",
-    "reason": "photographer's (Todd Owyoung) Instagram tribute to Jin with Tonight Show photos: not an official or news source; no second outlet; birthday already covered by tg-koreaworld111_58122",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499654",
-    "reason": "fan joke about a Yoongi facial expression in a concert clip; no news fact, fan-shot content (rules 1, 12b)",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499660",
-    "reason": "fan joke about a Jung Kook water splash at the Bangkok concert; fan-shot content, no news fact (rules 1, 12b)",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-Crazy_Koreans_499672",
     "reason": "fan-compiled tour schedule with concert and event dates from an aggregator, not official sources; Bangkok, Kuala Lumpur, Singapore and Jakarta dates not confirmed by BIGHIT MUSIC or HYBE (rules 8, 16)",
     "run": "2026-12-04"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_500999",
     "reason": "Jimin post text only (\"I was happy\"), no link to the original post and the photo owner unclear, so the member and the photo cannot be confirmed",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500961",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500962",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500966",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500967",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500970",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500980",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500999",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501000",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501009",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-07"
   }
 ]
