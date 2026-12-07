@@ -2498,5 +2498,40 @@
     "id": "tg-koreaworld111_58223",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500956",
+    "reason": "Official BTS_official repost of the Bangkok concert, already posted (ARIRANG Бангкок posts); only the photo was used, as digest cover",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500963",
+    "reason": "Fan-site review intro after the Bangkok show, no news in it",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500966",
+    "reason": "Thailand photos from 2019 and 2026 with no official or media source; origin unclear (possible fan compilation)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500967",
+    "reason": "Same Thailand photo post as 500966 with a video of unclear origin; unverified fan material",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500970",
+    "reason": "Fan-filmed concert stories from a fan account (fan content), not news",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500980",
+    "reason": "Part 2 of the fan-filmed concert stories from a fan account (fan content), not news",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500999",
+    "reason": "Jimin post text only (\"I was happy\"), no link to the original post and the photo owner unclear, so the member and the photo cannot be confirmed",
+    "run": "2026-12-07"
   }
 ]
