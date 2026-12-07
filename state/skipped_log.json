@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499698",
-    "reason": "HYBE Music Group lightstick pop-up in Yongsan: 14 artists, BTS not named in the candidate text; Weverse Spot details not verified; not BTS-specific news",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-Crazy_Koreans_499704",
     "reason": "filter: same story already looked at",
     "run": "2026-12-04"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_501040",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501042",
     "reason": "filter: same story already looked at",
     "run": "2026-12-07"
   }
