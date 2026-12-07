@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58123",
-    "reason": "Weverse profile birthday update; profile link does not name the member; covered by digest-free birthday post tg-koreaworld111_58122",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-koreaworld111_58126",
     "reason": "Jin's Weverse birthday message; covered by post tg-koreaworld111_58122",
     "run": "2026-12-04"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-btsnewsru0_84091",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501007",
+    "reason": "filter: not about BTS",
     "run": "2026-12-07"
   }
 ]
