@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499534",
-    "reason": "fan comment on Jung Kook's smile, no news",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499536",
-    "reason": "fan clip of fans during a song, no news",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499540",
-    "reason": "Jin Bangkok speech from fan translation; WebSearch found no official or second source; full translation not allowed",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499541",
-    "reason": "fan comment on Yoongi's smile, no news",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499573",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499585",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499613",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-koreaworld111_58139",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-koreaworld111_58140",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-koreaworld111_58141",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_500939",
     "reason": "Jin's closing speech from Bangkok, fan-channel translation only; WebSearch found no official transcript or second outlet; full translation not allowed (rules 1, 6). Same story as skipped 499540 and 500342",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500945",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500951",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500952",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500953",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500968",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500969",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500986",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500992",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_500998",
+    "reason": "filter: not about BTS",
     "run": "2026-12-07"
   }
 ]
