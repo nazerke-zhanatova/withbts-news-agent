@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499808",
-    "reason": "fan-taken stage photo with fan description of j-hope and Taehyung; anonymous credit, no news event (rules 5, 12b)",
-    "run": "2026-12-04"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499842",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-04"
-  },
-  {
     "id": "tg-Crazy_Koreans_499847",
     "reason": "filter: not about BTS",
     "run": "2026-12-04"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-koreaworld111_58225",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501080",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501082",
     "reason": "filter: not about BTS",
     "run": "2026-12-07"
   }
