@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_501126",
     "reason": "filter: not about BTS",
     "run": "2026-12-07"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501078",
+    "reason": "Repost of a bts.bighitofficial post about Resorts World Sentosa; the candidate has only a video and no readable text about the post, so no facts to write (rule 2)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501079",
+    "reason": "Beijing POP-UP ARIRANG notice (11 Dec 2026 to 3 Jan 2027) relayed by a fan channel: no second source found (WebSearch), the candidate media is only a Weverse logo, and no all-7 photo from a permitted source (rules 5, 1). Held, see notes_for_nazerke",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501081",
+    "reason": "Straits Times feature series plus AAA 2026 Best Artist claim: no winners list or second outlet found (two WebSearches, English and Korean); the only source is a fan repost of an Osen article; the rest is feature statistics (Amadeus, Agoda) rather than BTS news",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501083",
+    "reason": "Colgate toothpaste ad with J-Hope: same Colgate campaign as the posted tg-koreaworld111_58068 (1 Dec); no new fact beyond product promotion (rule 8)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501084",
+    "reason": "Fansite concert photos of Jimin with fan commentary; no official or news source (rules 1, 12b)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501088",
+    "reason": "Fan story about an 8-year-old fan's Christmas wish; not BTS news and involves a child's private request (rules 3, 12b)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501090",
+    "reason": "Fan admiration of Jin's stylist with fansite concert photos; no news (rule 12b)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501092",
+    "reason": "Fan video of ARMY singing during fireworks; fan content with no official source (rules 1, 12b)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501093",
+    "reason": "Prosecution investigation of former HYBE executives over share sales: legal and business news about HYBE finances and investors (rules 3, 15)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501094",
+    "reason": "Duplicate of tg-Crazy_Koreans_501088 (same Finland fan story) (rule 8)",
+    "run": "2026-12-08"
   }
 ]

@@ -752,3 +752,10 @@ Ten candidates. Two are official-looking: tg-Crazy_Koreans_500956 is the BTS_off
 - 501006 (members back in Korea): private travel, not an arrival in a concert city.
 
 Skip reasons are in state/skipped_log.json. Note: the earlier 500956 skip entry says "already posted", which is not quite accurate. Those Bangkok posts are posts about other days. Only the photos went out, in the Malaysia digest.
+
+## 2026-12-08 run (10 candidates, all from 6-7 Dec): no posts queued
+
+1. **BTS POP-UP: ARIRANG IN BEIJING (tg-Crazy_Koreans_501079), held.** The candidate quotes a Weverse notice: Beijing Parkview Green Fangcaodi, 11 Dec 2026 to 3 Jan 2027, 10:00 to 21:00 Beijing time (that is 07:00 to 18:00 Almaty time), no reservations, queue on site. The candidate gives no notice link, and WebSearch found no Beijing notice on Weverse or in news. Its only image is the Weverse logo, not a photo of members, so the photo rule is not met. If you can confirm the Weverse notice and send a BIGHIT MUSIC or Weverse photo of all seven, the post can go out (the time would need converting from Beijing time, which the post would state).
+2. **AAA 2026 Best Artist, Singer category (tg-Crazy_Koreans_501081).** The Osen article (reposted by the BIGHIT MUSIC account) says BTS won on 5 or 6 Dec in Kaohsiung. Two WebSearches (English and Korean) found no AAA 2026 winners list and no BTS win. The candidate's group photo (seven members in grey suits, no caption) has no named owner, so it cannot be credited. Please check the AAA official site or a named outlet. If it is confirmed, a short post can be written.
+3. **Colgate J-Hope smile campaign (tg-Crazy_Koreans_501083).** Same Colgate campaign as the posted Colgate post (tg-koreaworld111_58068, 1 Dec). Not posted as a repeat.
+4. **HYBE prosecution investigation (tg-Crazy_Koreans_501093).** Legal and financial news about HYBE and its former executives. Rules 3 and 15: not posted.
