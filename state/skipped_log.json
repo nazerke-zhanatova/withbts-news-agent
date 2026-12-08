@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58160",
-    "reason": "fan iTunes purchase push with requests to ARMY in named countries: chart campaign, not news",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58171",
-    "reason": "Love Is Blind Spotify debut: held with release item, no verified Jung Kook photo for the post (see notes_for_nazerke)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83935",
-    "reason": "Jin birthday photo dump: already covered by posted tg-koreaworld111_58122 (Happy Jin Day)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83942",
-    "reason": "RM Jin birthday story: birthday already covered; photo shows only Jin while news involves two members",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-btsnewsru0_83944",
     "reason": "Love Is Blind release: held, no member photo; teaser clip shows no member (see notes_for_nazerke)",
     "run": "2026-12-05"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_501152",
     "reason": "same j-hope Weverse Bangkok post (part 2), same reasons as tg-Crazy_Koreans_501142 (rules 3, 5, 8)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501141",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501142",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501152",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501161",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-08"
   }
 ]
