@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499922",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58167",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58168",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499870",
-    "reason": "fan-translated banter about snacks and a bag, personal anecdote, no news (rules 3, 12b)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499872",
-    "reason": "fan-translated banter about bench press and member strength comparison, unverified figures, no news (rules 1, 12b)",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-Crazy_Koreans_499873",
     "reason": "fan-translated banter with unverified weight claims and a joke about a kangaroo, no news (rules 1, 12b)",
     "run": "2026-12-05"
