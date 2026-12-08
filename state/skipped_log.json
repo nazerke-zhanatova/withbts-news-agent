@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499900",
-    "reason": "Jimin story greeting for Jin's birthday: frame shows a face in a wine glass, member not certain from the image, no official or second-outlet source found (WebSearch), no usable photo (rules 5, 1)",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-Crazy_Koreans_499902",
     "reason": "Jung Kook story greeting for Jin's birthday: same glass frame, pictured person not certain, no official or second-outlet source found (WebSearch), no usable photo (rules 5, 1)",
     "run": "2026-12-05"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-koreaworld111_58271",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58272",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-08"
   }
