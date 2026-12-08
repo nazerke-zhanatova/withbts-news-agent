@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84042",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_84044",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_84046",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58174",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58175",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58183",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58184",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-koreaworld111_58185",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-Crazy_Koreans_500209",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"

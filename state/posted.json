@@ -2194,5 +2194,45 @@
       "instagram": "17925001395527766",
       "threads": "18127312069981896"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_501180",
+    "time": "2026-12-08T21:47+05:00",
+    "headline": "Jin Gucci The Store Show-да",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501180"
+    ],
+    "credits": [
+      "VogueKorea",
+      "Crazy_Koreans",
+      "valipa"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19635",
+      "instagram": "17960895342297377",
+      "threads": "18105321440420229"
+    }
+  },
+  {
+    "id": "tg-Crazy_Koreans_501188",
+    "time": "2026-12-08T21:49+05:00",
+    "headline": "Jin Vogue Man мұқабасында",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501188"
+    ],
+    "credits": [
+      "VogueKorea",
+      "Crazy_Koreans",
+      "valipa"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19638",
+      "instagram": "17895773397459163",
+      "threads": "18131117189291680"
+    }
   }
 ]
