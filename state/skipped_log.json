@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83951",
-    "reason": "V story share: screenshot shows a story posted 31 days earlier, not the Dec 4 share; cannot verify",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83950",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83951",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83983",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83952",
-    "reason": "Jung Kook story share of Love Is Blind / Prankstar: screenshot header shows a story 23 days old (not the Dec 4 share), only album art with no member photo; release already posted (rule 8, rule 5)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83953",
-    "reason": "V birthday wishes for Jin: screenshot header shows a story 43 days old, so it cannot be verified as the Dec 4 share; Jin birthday already posted (rules 8, 2)",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-btsnewsru0_84040",
     "reason": "filter: same story already looked at",
     "run": "2026-12-05"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_501179",
     "reason": "GQ Japan Jung Kook interview: the candidate has no link to the GQ Japan video, no video file, and no photo; no article or photo from this interview found in WebSearch, so no verifiable source and no legal photo (rules 1, 5, 5c)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501135",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501136",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501137",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501140",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58245",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58255",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-08"
   }
 ]
