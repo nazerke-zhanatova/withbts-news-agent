@@ -2498,5 +2498,45 @@
     "id": "tg-Crazy_Koreans_501210",
     "reason": "filter: same story already looked at",
     "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501127",
+    "reason": "fan-aggregator tour schedule: Dec 10 LV and Malaysia dates already posted; remaining Singapore, Jakarta, Australia, Hong Kong, Philippines and Golden Disc dates have no official confirmation in this run (rules 12, 16)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501128",
+    "reason": "daily aggregator digest: Bangkok return is not an arrival in a concert city (rule 3); Louis Vuitton ambassador item does not name the member or brand deal; Golden Disc voting not found in WebSearch; member SNS update vague; Singapore newspaper feature single source; HYBE prosecutor questioning is legal/business (rules 3, 12, 15)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501129",
+    "reason": "duplicate of the same Dec 7 aggregator digest as tg-Crazy_Koreans_501128 (rule 11/12)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501179",
+    "reason": "GQ JAPAN Jung Kook interview: no link to the GQ JAPAN original, WebSearch did not find it, and the only photo is a 320px screenshot; original not verifiable (rules 1, 5)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501192",
+    "reason": "fan translation of the GQ JAPAN Jung Kook interview; original not verifiable (rules 1, 10)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501193",
+    "reason": "fan translation of the GQ JAPAN Jung Kook interview; original not verifiable (rules 1, 10)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501184",
+    "reason": "same Vogue Korea Gucci series as the Dec 5 post and tg-Crazy_Koreans_501180; no new fact (rule 8)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58264",
+    "reason": "RM Instagram stories: no caption text, mixed photos including a fan with a sign and unidentified people; cannot confirm who or what is pictured (rules 3, 5)",
+    "run": "2026-12-08"
   }
 ]
