@@ -759,3 +759,14 @@ Skip reasons are in state/skipped_log.json. Note: the earlier 500956 skip entry 
 2. **AAA 2026 Best Artist, Singer category (tg-Crazy_Koreans_501081).** The Osen article (reposted by the BIGHIT MUSIC account) says BTS won on 5 or 6 Dec in Kaohsiung. Two WebSearches (English and Korean) found no AAA 2026 winners list and no BTS win. The candidate's group photo (seven members in grey suits, no caption) has no named owner, so it cannot be credited. Please check the AAA official site or a named outlet. If it is confirmed, a short post can be written.
 3. **Colgate J-Hope smile campaign (tg-Crazy_Koreans_501083).** Same Colgate campaign as the posted Colgate post (tg-koreaworld111_58068, 1 Dec). Not posted as a repeat.
 4. **HYBE prosecution investigation (tg-Crazy_Koreans_501093).** Legal and financial news about HYBE and its former executives. Rules 3 and 15: not posted.
+
+## 2026-12-08 run (9 candidates, 7 Dec): 1 post queued
+
+Queued: `queue/tg-Crazy_Koreans_501103.json`. J-Hope at the LV The Place opening in Hong Kong (K11 MUSEA), with brand ambassadors. The GQ Hong Kong official account says so, which counts as confirmed under rule 1. Please check before approving:
+1. **Date conflict.** GQ Hong Kong says 10 Dec. Several outlets (Dimsum Daily, The HK HUB, Jing Daily) say LV The Place opens 12 Dec. The post leaves out the date.
+2. **Photo.** The cover is the GQ Hong Kong card (media/tg-Crazy_Koreans_501103_0.jpg, caption names j-hope, credit GQ Hong Kong). It is low-resolution (about 256 px wide). The other candidate frame shows j-hope but has no owner credit, so it was not used.
+
+Held or skipped in this run:
+1. **Vilma / Jimin comment (tg-Crazy_Koreans_501098, with 501095 and 501097).** Confirmed by JKN, Wisevoter, IBTimes and Dailyhunt (7 Dec comment on an 8-year-old Finnish fan's reel). No credited Jimin photo for this news: the library's Jimin photo (koreaworld111_58221) is an unrelated mirror selfie, and the candidate frame shows another person. If you send a credited Jimin photo (BIGHIT MUSIC or a news photo), this can go out.
+2. **BTS back in Korea after Bangkok (tg-btsnewsru0_84113).** Only one aggregator reports the return. WebSearch found no report of it. Please check whether the group flew home before the Jakarta leg.
+3. **Lindsay Lohan reel with the Jungkook track (tg-Crazy_Koreans_501100).** Not found in search.
