@@ -1,75 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500324",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500326",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500330",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500334",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500336",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500337",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500338",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500340",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500341",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500343",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500344",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83978",
-    "reason": "Aggregator item: Hoseok Instagram story with no text, no concrete news",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83994",
-    "reason": "Aggregator item: making-of stills of the already released Love Is Blind recording; not new news, no member-only photo of the release (rule 8, rule 5)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83999",
-    "reason": "Duplicate: BIGHIT birthday photos already covered by posted Happy Jin Day post (tg-koreaworld111_58122)",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-btsnewsru0_84022",
     "reason": "Jin Weverse birthday letter and photo already covered by posted Happy Jin Day post (credits Jin Weverse) (rule 8)",
     "run": "2026-12-05"
@@ -2497,6 +2427,76 @@
   {
     "id": "tg-Crazy_Koreans_501241",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501243",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501244",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501247",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501248",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501250",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501252",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501253",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501255",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501256",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501257",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501258",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501260",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501261",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501262",
+    "reason": "filter: not about BTS",
     "run": "2026-12-08"
   }
 ]
