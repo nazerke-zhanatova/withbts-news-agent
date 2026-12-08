@@ -781,3 +781,5 @@ Held or skipped in this run:
 1. **RM Instagram stories (tg-koreaworld111_58264).** Title and link only, no caption, so the content cannot be stated.
 2. **TikTok quote "Из сентябрьского тура" (tg-koreaworld111_58273).** No speaker is named.
 3. **Love Is Blind Apple Music Korea chart peak (tg-Crazy_Koreans_501194).** One fan channel only. WebSearch found the early-December chart reports but no Apple Music listing, and no Jung Kook photo from a permitted source.
+
+**Run 2026-12-08 (re-run on the same batch):** no new queue files. `tg-Crazy_Koreans_501201` (J-Hope AP MUSIC SESSIONS) is already in state/posted.json (Telegram 19642), so the "Queued / check before approving" item above is already published, not waiting. The photo identity check in point 1 still applies to that published post. The other AP items (58276, 58278, 58280, 58281, 501216, 501220, 501224, 501232) are logged as duplicates or filtered. 58273 and 501194 stay held as above.

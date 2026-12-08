@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_501275",
     "reason": "filter: not about BTS",
     "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58273",
+    "reason": "unclear: TikTok quote with no named speaker or date, not postable",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501194",
+    "reason": "held: Apple Music chart claim only from one fan channel, no permitted Jung Kook photo found (rule 5)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58276",
+    "reason": "duplicate: AP MUSIC SESSIONS J-Hope already posted (tg-Crazy_Koreans_501201)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58278",
+    "reason": "duplicate: AP MUSIC SESSIONS J-Hope already posted (tg-Crazy_Koreans_501201)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58280",
+    "reason": "duplicate: J-Hope stories from the same AP event, already covered",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58281",
+    "reason": "duplicate: AP x J-Hope Instagram links, same story already posted; links not readable",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501216",
+    "reason": "duplicate: AP MUSIC SESSIONS event details already posted (tg-Crazy_Koreans_501201)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501220",
+    "reason": "duplicate: AP MUSIC SESSIONS J-Hope arrival already posted (tg-Crazy_Koreans_501201)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501224",
+    "reason": "filter: fan commentary on J-Hope, no news",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501232",
+    "reason": "filter: fan POV caption, no news; AP event already posted",
+    "run": "2026-12-08"
   }
 ]
