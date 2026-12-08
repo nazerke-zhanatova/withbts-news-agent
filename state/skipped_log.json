@@ -1,95 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83999",
-    "reason": "duplicate: BigHit Jin birthday photos, same news as posted tg-koreaworld111_58122 (Happy Jin Day)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500296",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500297",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500299",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500300",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500301",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500305",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500306",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500307",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500308",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500309",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500310",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500311",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500314",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500315",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500316",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500318",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500319",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-Crazy_Koreans_500324",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
@@ -2497,6 +2407,96 @@
   {
     "id": "tg-koreaworld111_58278",
     "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there (rules 8, 11)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58264",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501198",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58275",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501201",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501204",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501205",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501206",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501207",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501213",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501218",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501219",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501221",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501222",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501225",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501229",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501236",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501237",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501241",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-08"
   }
 ]
