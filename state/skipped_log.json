@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_83945",
-    "reason": "lyrics translation, not news",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83949",
-    "reason": "lyrics text plus unverified claim about songwriting, not news",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83950",
-    "reason": "j-hope story share: screenshot is from fan account uarmyhope, not j-hope's own post; cannot verify",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-btsnewsru0_83951",
     "reason": "V story share: screenshot shows a story posted 31 days earlier, not the Dec 4 share; cannot verify",
     "run": "2026-12-05"
