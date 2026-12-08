@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500285",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500286",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500288",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500290",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500291",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500294",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83968",
-    "reason": "aggregator item: Bangkok sound check report with emoji list, no news; not in digest (max 6)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83978",
-    "reason": "aggregator item: J-hope Instagram story share with no text, only an emoji and a tag",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_83994",
-    "reason": "aggregator item: Love is Blind recording behind-the-scenes stills; not in digest (max 6 items)",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-btsnewsru0_83999",
     "reason": "duplicate: BigHit Jin birthday photos, same news as posted tg-koreaworld111_58122 (Happy Jin Day)",
     "run": "2026-12-05"

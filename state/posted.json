@@ -2234,5 +2234,31 @@
       "instagram": "17895773397459163",
       "threads": "18131117189291680"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_501201",
+    "time": "2026-12-09T01:15+05:00",
+    "headline": "j-hope Audemars Piguet сессиясында",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501201",
+      "https://t.me/Crazy_Koreans/501198",
+      "https://t.me/Crazy_Koreans/501200",
+      "https://t.me/koreaworld111/58275"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "koreaworld111",
+      "Daily Fashion News",
+      "Billboard Korea",
+      "Eyes Magazine",
+      "Fastpaper Magazine"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19642",
+      "instagram": "17925078855530843",
+      "threads": "18118747997599892"
+    }
   }
 ]
