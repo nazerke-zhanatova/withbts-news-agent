@@ -770,3 +770,14 @@ Held or skipped in this run:
 1. **Vilma / Jimin comment (tg-Crazy_Koreans_501098, with 501095 and 501097).** Confirmed by JKN, Wisevoter, IBTimes and Dailyhunt (7 Dec comment on an 8-year-old Finnish fan's reel). No credited Jimin photo for this news: the library's Jimin photo (koreaworld111_58221) is an unrelated mirror selfie, and the candidate frame shows another person. If you send a credited Jimin photo (BIGHIT MUSIC or a news photo), this can go out.
 2. **BTS back in Korea after Bangkok (tg-btsnewsru0_84113).** Only one aggregator reports the return. WebSearch found no report of it. Please check whether the group flew home before the Jakarta leg.
 3. **Lindsay Lohan reel with the Jungkook track (tg-Crazy_Koreans_501100).** Not found in search.
+
+## 2026-12-08 run (10 candidates, Telegram aggregator items): 1 post queued
+
+Queued: `queue/tg-Crazy_Koreans_501201.json`. J-Hope at the Audemars Piguet AP MUSIC SESSIONS at AP House Seoul (he is the brand's global ambassador). About eight fan-channel and magazine reposts carry it, and the other candidates on it are covered by that post and logged as skipped. Please check before approving:
+1. **Photo identity.** The cover (media/tg-Crazy_Koreans_501201_0.jpg, Daily Fashion News watermark) and the carousel frame (media/tg-Crazy_Koreans_501204_0.jpg, Fastpaper watermark) show an orange-haired man in a black jacket with glasses. I identified him from the source captions that name J-Hope, not from the face. The WWD frame (tg-koreaworld111_58275) and the KAWS artwork frame (tg-Crazy_Koreans_501198) were left out.
+2. **Time.** The announcement gives 18:30 KST (14:30 Almaty) on 8 Dec. The post says "жоспар бойынша" (as planned), because the actual time is not in the sources. WebSearch found no outlet covering the event itself, so the news rests on the fan-channel reposts.
+
+Held or skipped in this run:
+1. **RM Instagram stories (tg-koreaworld111_58264).** Title and link only, no caption, so the content cannot be stated.
+2. **TikTok quote "Из сентябрьского тура" (tg-koreaworld111_58273).** No speaker is named.
+3. **Love Is Blind Apple Music Korea chart peak (tg-Crazy_Koreans_501194).** One fan channel only. WebSearch found the early-December chart reports but no Apple Music listing, and no Jung Kook photo from a permitted source.

@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58190",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-Crazy_Koreans_500285",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
@@ -2497,6 +2492,56 @@
   {
     "id": "tg-Crazy_Koreans_501238",
     "reason": "filter: not about BTS",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501239",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58264",
+    "reason": "aggregator: RM stories repost with only a title and an Instagram link; no caption or text, so the content cannot be stated (rule 12b, rule 3)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58273",
+    "reason": "aggregator: TikTok quote with no named speaker or context; unattributed quote (rules 1, 2)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501194",
+    "reason": "Apple Music Korea chart peak for Love Is Blind: one fan channel only; WebSearch found no Apple Music chart listing; no Jung Kook photo from a permitted source with a caption (rules 2, 5, 8)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501198",
+    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there and credited (rules 8, 11)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58275",
+    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there and credited (rules 8, 11)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58276",
+    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there (rules 8, 11)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501204",
+    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; its photo is in that post's carousel (rules 8, 11)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501205",
+    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there (rules 8, 11)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-koreaworld111_58278",
+    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there (rules 8, 11)",
     "run": "2026-12-08"
   }
 ]
