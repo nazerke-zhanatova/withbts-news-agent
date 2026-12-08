@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_499846",
-    "reason": "Jin birthday live remark about media rumours; criticism of media, not news about a concert, release or event",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_499887",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-Crazy_Koreans_499888",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501094",
     "reason": "Duplicate of tg-Crazy_Koreans_501088 (same Finland fan story) (rule 8)",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501112",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501130",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-08"
   }
 ]
