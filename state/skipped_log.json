@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84022",
-    "reason": "Jin Weverse birthday letter and photo already covered by posted Happy Jin Day post (credits Jin Weverse) (rule 8)",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-btsnewsru0_84028",
-    "reason": "Jin Instagram birthday post already covered by posted Happy Jin Day post (credits Jin Instagram) (rule 8); its photo 84028_1 was already used",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500345",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-05"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500346",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-05"
-  },
-  {
     "id": "tg-Crazy_Koreans_500351",
     "reason": "filter: not about BTS",
     "run": "2026-12-05"
@@ -2496,6 +2476,26 @@
   },
   {
     "id": "tg-Crazy_Koreans_501262",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501265",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501266",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501273",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501275",
     "reason": "filter: not about BTS",
     "run": "2026-12-08"
   }
