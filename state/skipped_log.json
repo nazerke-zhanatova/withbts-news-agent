@@ -1,4 +1,14 @@
 [
+  {"id": "tg-Crazy_Koreans_501332", "reason": "digest: items already posted (j-hope AP, Jin Vogue Man); HYBE IPO fraud is business news; GQ Japan and SNS items not verifiable or too vague", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501353", "reason": "Billboard weekly chart positions not verified by a second source; minor chart update", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501357", "reason": "year-end list claims not verified (Genius Top Artists 2026 not found, German year-end #2 not found); Billboard year-end #1 already posted 2026-12-01", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501361", "reason": "Boxscore figures conflict with Korea Times/Khan reports ($586.3M vs $755.8M cumulative) and year-end Top Tours placement not confirmed; not posted", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501365", "reason": "chart methodology update only, no new BTS news", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501366", "reason": "BTS crew cameraman travel video, not members; Kuala Lumpur trip already covered", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501367", "reason": "j-hope Hong Kong Louis Vuitton trip already posted 2026-12-08; departure timing is private travel detail", "run": "2026-12-09"},
+  {"id": "tg-koreaworld111_58287", "reason": "live stream link only for j-hope Hong Kong departure; already covered", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501380", "reason": "Into the Sun 300M Spotify streams not confirmed by any second source found", "run": "2026-12-09"},
+  {"id": "tg-Crazy_Koreans_501387", "reason": "radio talk-show feature/opinion about Namjooning, not news; Stanford course already posted", "run": "2026-12-09"},
   {
     "id": "tg-Crazy_Koreans_500538",
     "reason": "filter: not about BTS",
