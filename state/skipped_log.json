@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500665",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500668",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500552",
     "reason": "fan opinion about Jimin's stage charm; no news fact, aggregator item (rules 3, 12b)",
     "run": "2026-12-06"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501431",
     "reason": "no photo: KL merch on-site sale notice is about 7 members but no all-7 photo found (candidate media is Weverse logo; WebSearch found none); held, not posted",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501420",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-koreaworld111_58291",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-09"
   }
 ]
