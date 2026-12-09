@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58201",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500405",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500409",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500428",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500350",
-    "reason": "aggregator: fan emotional comment on a clip, no news fact",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-koreaworld111_58191",
-    "reason": "aggregator: fan caption on a video, no news fact",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500356",
-    "reason": "aggregator: empty repost, no news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500357",
-    "reason": "Bangkok Day-2 speech (RM): only a fan-channel translation, no verified photo of the speaking member (rule 5), no second source found",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500358",
-    "reason": "Bangkok Day-2 speech (Jimin): only a fan-channel translation, no verified photo of the speaking member (rule 5), no second source found",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500363",
-    "reason": "Bangkok Day-2 speech (Jung Kook): only a fan-channel translation, no verified photo of the speaking member (rule 5), no second source found",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500364",
     "reason": "Bangkok Day-2 speeches of all 7: only a list of names in the text, no translated content to write from, photo not verifiable as all 7",
     "run": "2026-12-06"
