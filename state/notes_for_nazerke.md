@@ -783,3 +783,10 @@ Held or skipped in this run:
 3. **Love Is Blind Apple Music Korea chart peak (tg-Crazy_Koreans_501194).** One fan channel only. WebSearch found the early-December chart reports but no Apple Music listing, and no Jung Kook photo from a permitted source.
 
 **Run 2026-12-08 (re-run on the same batch):** no new queue files. `tg-Crazy_Koreans_501201` (J-Hope AP MUSIC SESSIONS) is already in state/posted.json (Telegram 19642), so the "Queued / check before approving" item above is already published, not waiting. The photo identity check in point 1 still applies to that published post. The other AP items (58276, 58278, 58280, 58281, 501216, 501220, 501224, 501232) are logged as duplicates or filtered. 58273 and 501194 stay held as above.
+
+**Run 2026-12-09:** Queued `queue/tg-Crazy_Koreans_501234.json`: Weverse lightstick instructions for BTS WORLD TOUR «ARIRANG» IN KUALA LUMPUR (power on at venue, firmware 1.1, VER.4 only for wireless control). Please check before approving:
+1. **Source.** Only the fan-channel quote (@Crazy_Koreans) of the Weverse notice is available. A WebSearch found the Busan firmware notice on Weverse (notice 36536) with the same rules, but no Kuala Lumpur-specific notice. The text is therefore taken from the candidate alone.
+2. **Photo.** The two images are screenshots of the notice itself, not photos. No member is pictured, so `photo_members` is set to "all" only as a placeholder; the carousel is the second notice image. Please confirm this is acceptable or replace it with a concert photo.
+3. **Date.** The candidate gives no concert date, so the text does not give one.
+
+Skipped in this run (AP MUSIC SESSIONS reposts, all covered by `tg-Crazy_Koreans_501201`): 501233, 501251, 501259, 501263, 501264, 501267, 501270, 501272. 501246 is a channel move announcement.

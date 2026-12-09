@@ -2498,5 +2498,50 @@
     "id": "tg-koreaworld111_58283",
     "reason": "filter: not about BTS",
     "run": "2026-12-08"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501233",
+    "reason": "duplicate: J-Hope AP MUSIC SESSIONS appearance already posted (tg-Crazy_Koreans_501201); no new fact",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501246",
+    "reason": "filter: channel announcement about moving to MAX, not BTS news",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501251",
+    "reason": "duplicate: AP MUSIC SESSIONS repost (MMM Magazine), same event as tg-Crazy_Koreans_501201",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501259",
+    "reason": "duplicate: AP MUSIC SESSIONS repost (HIP), same event as tg-Crazy_Koreans_501201; duet partner is another artist",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501263",
+    "reason": "duplicate: AP MUSIC SESSIONS repost (L'Officiel Hommes Korea), same event as tg-Crazy_Koreans_501201",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501264",
+    "reason": "duplicate: AP MUSIC SESSIONS repost (L'Officiel Hommes Korea, vinyl picks), same event as tg-Crazy_Koreans_501201",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501267",
+    "reason": "duplicate: AP MUSIC SESSIONS videos repost (Hypebeast), same event as tg-Crazy_Koreans_501201; no new fact in text",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501270",
+    "reason": "duplicate: AP MUSIC SESSIONS arrival videos (MMM Magazine), arrival already posted (tg-Crazy_Koreans_501201)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501272",
+    "reason": "filter: fan reaction to J-Hope's pink hair, no news; same event as tg-Crazy_Koreans_501201",
+    "run": "2026-12-09"
   }
 ]
