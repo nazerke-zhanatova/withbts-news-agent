@@ -2498,5 +2498,45 @@
     "id": "tg-Crazy_Koreans_501436",
     "reason": "filter: not about BTS",
     "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501388",
+    "reason": "Shin Yunggyeong walking interview (Stanford Namjooning course topic already posted as rm-stanford-namjooning-course); fan translation of an interview with no second outlet; no new BTS news fact (rules 1, 8)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501398",
+    "reason": "Full Dispatch recording of the same Incheon departure as tg-Crazy_Koreans_501395; merged into that post, video not used (rules 5c, 12a)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501400",
+    "reason": "Reporter exchange about a 'yesterday improvisation' with no event or date given; unclear detail (rule 2)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501405",
+    "reason": "Heart-gesture clip at the same Incheon departure; merged into tg-Crazy_Koreans_501395 (rule 12a)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501406",
+    "reason": "Reporter remark about a hat in the same Incheon departure clip; trivial, no news fact (rules 12a, 12b)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501407",
+    "reason": "Airport outfit photos of the same Incheon departure; photos used in the carousel of tg-Crazy_Koreans_501395 (rule 12a)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501416",
+    "reason": "Reporter exchange mentioning a 'tour' that no official source confirms; the trip is a Hong Kong event, not a tour (rules 2, 12a)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501417",
+    "reason": "Reporter goodbye exchange from the same departure clip; no separate news fact (rules 12a, 12b)",
+    "run": "2026-12-09"
   }
 ]
