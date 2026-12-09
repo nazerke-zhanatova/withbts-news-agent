@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500369",
-    "reason": "unverified milestone (5M YouTube views) from a fan graphic; no official or news source found; photo is a fan-made graphic (fan edit)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500357",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500358",
     "reason": "filter: same story already looked at",
     "run": "2026-12-06"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501375",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-koreaworld111_58288",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501381",
+    "reason": "filter: not about BTS",
     "run": "2026-12-09"
   }
 ]
