@@ -812,3 +812,10 @@ Skipped in this run (AP MUSIC SESSIONS reposts, all covered by `tg-Crazy_Koreans
 2. **Date left out.** The candidate says the opening is 10 Dec. The Louis Vuitton Hong Kong page says the grand opening is 12 Dec at K11 MUSEA, and a Chinese report puts a 10 Dec preview. The post gives no date.
 3. **Photos.** Cover is a Dispatch frame (tg-Crazy_Koreans_501401_1, j-hope only, eyes open). Carousel uses Newsen photos of j-hope from the same arrival (501401_0, 501407_0). The 501395 frame was not used as the cover because the eyes are narrowed in the smile.
 4. **Skipped, merged or already covered:** 501388 (Stanford course, already posted), 501398, 501405, 501406, 501407 (merged into the post above), 501400 and 501416/501417 (unclear event, "tour" not confirmed).
+
+## 2026-12-09 run (prompts/run.md, 10 candidates in candidates.json): 0 posts queued
+
+1. **Kuala Lumpur merch on-site sales (tg-Crazy_Koreans_501431, 501432) held, not posted.** The fan channel relays a Weverse/HYBE notice: merch sold 10 to 14 Dec at the Stadium Nasional, Weverse Shop pickup, on-site booths. Web search did not find this notice on weverse.io or in the news, so the text is unverified. There is also no all-7 photo: the candidate image is the Weverse logo. The concerts are 12 and 13 Dec, so if you can check the official Weverse notice quickly, a merch post could still go out in time. Also a lightstick note (tg-Crazy_Koreans_501234) was posted earlier.
+2. **RM tribute to Jacky Lyn (tg-Crazy_Koreans_501428) left out** as before: a violent death of a non-member, no official statement, and no member photo for the story.
+3. **Duplicates:** 501418 (Hoseok at Incheon airport, same trip as the posted tg-Crazy_Koreans_501395), 58290 (departure livestream, already covered), 501420 and 58293/58299/501423 (SUGA x Loop Switch, already posted as tg-Crazy_Koreans_501420).
+4. **Not news:** 501429 (fan channel moving to MAX). **Unclear:** 501433 (fan-community "mass vote" with no official source).
