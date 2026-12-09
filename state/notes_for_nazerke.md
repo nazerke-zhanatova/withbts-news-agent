@@ -790,3 +790,12 @@ Held or skipped in this run:
 3. **Date.** The candidate gives no concert date, so the text does not give one.
 
 Skipped in this run (AP MUSIC SESSIONS reposts, all covered by `tg-Crazy_Koreans_501201`): 501233, 501251, 501259, 501263, 501264, 501267, 501270, 501272. 501246 is a channel move announcement.
+
+## 2026-12-09 run (10 candidates, all @Crazy_Koreans aggregator): no posts queued
+
+1. **Golden Disc voting (501274, 501276, 501281, 501282).** Fan-run voting queues and how-to instructions with unofficial links. The 41st Golden Disc voting window (8 Dec 2026 to 3 Jan 2027) could not be confirmed by web search, and the 41st ceremony appears to be January 2027 in Hanoi. Needs an official Golden Disc or CHOEAEDOL source before any post.
+2. **Love Is Blind (501277 chart debut, 501279 video on Apple Music and Spotify).** Billboard Global Excl. US #134 and Digital Song Sales #8 not found in web search. Video availability not confirmed by an official or second outlet.
+3. **Billboard 50 Best Albums of 2026 (501284, ARIRANG #35).** Not found in web search. Check Billboard's list directly.
+4. **Billboard Boxscore 2026 (501285, $586.3M, Top Tours #1).** Not found in web search. Gross figures also fall under the finance ban (rule 3), so even if confirmed, only the chart achievement could be used.
+5. **7 WITH U fan project for V's birthday, St. Petersburg metro (501283).** Fan fundraising, not official news.
+6. **Kuala Lumpur stadium readiness video (501288).** Fan video; the Malaysia concert is already posted.

@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58284",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501274",
+    "reason": "fan voting how-to; 41st Golden Disc voting window not confirmed by web search",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501276",
+    "reason": "fan-run voting queue instructions, not news; unofficial links",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501277",
+    "reason": "Love is Blind Billboard chart debut not confirmed by web search",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501279",
+    "reason": "Love is Blind video availability not confirmed by an official or second outlet",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501281",
+    "reason": "fan-run voting queue instructions, not news; unofficial links",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501282",
+    "reason": "fan-run voting wave instructions, not news; unofficial links",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501283",
+    "reason": "fan project and donation collection (7 WITH U), not official news",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501284",
+    "reason": "Billboard 50 Best Albums (ARIRANG 35th) not found in web search; unverified",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501285",
+    "reason": "Billboard Boxscore 2026 figures not found in web search; grosses are finance-type data",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501288",
+    "reason": "KL stadium readiness fan video; Malaysia concert already posted, no new fact",
+    "run": "2026-12-09"
   }
 ]
