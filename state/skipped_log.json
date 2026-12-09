@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500386",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500388",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500389",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501272",
     "reason": "filter: fan reaction to J-Hope's pink hair, no news; same event as tg-Crazy_Koreans_501201",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501334",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501335",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-09"
   }
 ]
