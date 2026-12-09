@@ -799,3 +799,9 @@ Skipped in this run (AP MUSIC SESSIONS reposts, all covered by `tg-Crazy_Koreans
 4. **Billboard Boxscore 2026 (501285, $586.3M, Top Tours #1).** Not found in web search. Gross figures also fall under the finance ban (rule 3), so even if confirmed, only the chart achievement could be used.
 5. **7 WITH U fan project for V's birthday, St. Petersburg metro (501283).** Fan fundraising, not official news.
 6. **Kuala Lumpur stadium readiness video (501288).** Fan video; the Malaysia concert is already posted.
+
+## 2026-12-09 run (second batch, 14 candidates, all @Crazy_Koreans aggregator): no posts queued
+
+1. **2027 tour dates (501331, schedule).** Dates are real and were announced in May and June 2026: Melbourne (Marvel Stadium) 10, 12, 13 Feb 2027; Sydney (Accor Stadium) 20, 21 Feb 2027; Hong Kong (Kai Tak) 4, 6, 7 Mar 2027; Bulacan, Philippines 13, 14, 16 Mar 2027. Sources: Variety Australia, Time Out, Philstar, GMA, Ticketmaster and Live Nation pages. Not posted because (a) no photo of all 7 with a usable credit was found, (b) the aggregator's local times were not confirmed, and (c) the 10 Feb Melbourne date and the 16 Mar Bulacan date come from a single source each. A schedule post can be written once a BIGHIT or HYBE photo of all 7 is chosen.
+2. **Billboard 50 best albums (501332, ARIRANG #35) and Billboard Boxscore year-end (501332).** Not found in web search. Rolling Stone's 100 best albums of 2026 does list ARIRANG, but at a different place than the fan channel says. Monthly Boxscore reports exist, but no 2026 year-end Boxscore article was found.
+3. **Fan concert photo posts (501294 to 501324).** Fan-account photos with commentary and no news. Not reposted.

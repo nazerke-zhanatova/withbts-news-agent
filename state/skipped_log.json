@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500400",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-koreaworld111_58201",
     "reason": "filter: same story already looked at",
     "run": "2026-12-06"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-Crazy_Koreans_501362",
     "reason": "filter: not about BTS",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-koreaworld111_58286",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501289",
+    "reason": "j-hope AP MUSIC SESSIONS event already posted (tg-Crazy_Koreans_501201); watch price detail from fan channel only",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501292",
+    "reason": "AP event album picks: fan channel only, not confirmed by a second outlet or the event account",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501294",
+    "reason": "Bangkok concert photo dump with fan commentary; no news; photos from fan accounts",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501298",
+    "reason": "fan commentary on concert photos; no news; fan-account photos",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501305",
+    "reason": "fan commentary on concert photos; no news; fan-account photos",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501312",
+    "reason": "fan commentary on concert photos; no news; fan-account photos",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501314",
+    "reason": "fan commentary on concert photos; no news; fan-account photos",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501324",
+    "reason": "fan commentary on concert photos; no news; fan-account photos",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501331",
+    "reason": "2027 Melbourne, Sydney, Hong Kong, Bulacan dates are real but no all-7 photo with usable credit found; candidate gives no times and aggregator-only; held, see notes",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501332",
+    "reason": "daily digest: AP and Vogue Man already posted; HYBE IPO is business; Billboard 35th and GQ JAPAN not confirmed; Spotify, SNS update and V items too vague",
     "run": "2026-12-09"
   }
 ]
