@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500535",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500537",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-06"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_501333",
     "reason": "daily roundup of items already covered or not allowed (HYBE IPO/share price = business news, chart stats); no new news in this run",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-koreaworld111_58289",
+    "reason": "filter: not about BTS",
     "run": "2026-12-09"
   }
 ]
