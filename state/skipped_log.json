@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500364",
-    "reason": "Bangkok Day-2 speeches of all 7: only a list of names in the text, no translated content to write from, photo not verifiable as all 7",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500366",
-    "reason": "not news: profile picture change commentary, fan speculation",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500369",
     "reason": "unverified milestone (5M YouTube views) from a fan graphic; no official or news source found; photo is a fan-made graphic (fan edit)",
     "run": "2026-12-06"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501332",
     "reason": "daily digest: AP and Vogue Man already posted; HYBE IPO is business; Billboard 35th and GQ JAPAN not confirmed; Spotify, SNS update and V items too vague",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501368",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501375",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-09"
   }
 ]
