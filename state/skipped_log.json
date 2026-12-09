@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_501415",
     "reason": "filter: same story already looked at",
     "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501289",
+    "reason": "j-hope AP Music Sessions event already posted (tg-Crazy_Koreans_501201); watch price is business-like detail, not added",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501292",
+    "reason": "claimed curated 12-album list at AP event not confirmed by any outlet found (2 searches); aggregator only",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501294",
+    "reason": "fan-shot Bangkok Day-1 photo with fan commentary; no news, photo not from official or media source",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501298",
+    "reason": "fan-shot concert photos with fan opinion; no news, not from official or media source",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501305",
+    "reason": "fan commentary and fan photos; no news item",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501312",
+    "reason": "fan commentary and fan photos; no news item",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501314",
+    "reason": "fan commentary and fan photos; no news item",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501324",
+    "reason": "fan photo set with fan commentary; no news item",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501331",
+    "reason": "tour schedule from aggregator; dates conflict across sources (Singapore 17 vs 19-22 Dec, Jakarta 26/27/29 Dec) and no official BIGHIT/Weverse/ticket confirmation of local times; rule 16 not met",
+    "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501333",
+    "reason": "daily roundup of items already covered or not allowed (HYBE IPO/share price = business news, chart stats); no new news in this run",
+    "run": "2026-12-09"
   }
 ]
