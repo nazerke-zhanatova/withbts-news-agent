@@ -2279,5 +2279,28 @@
       "instagram": "17958633411036593",
       "threads": "18039284951847863"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_501395",
+    "time": "2026-12-09T22:16+05:00",
+    "headline": "j-hope Гонконгқа LV The Place шарасына ұшты",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501395",
+      "https://t.me/Crazy_Koreans/501401"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "Dispatch",
+      "Newsen",
+      "valipa",
+      "alkznn"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19646",
+      "instagram": "17892389661689311",
+      "threads": "17945986047381623"
+    }
   }
 ]
