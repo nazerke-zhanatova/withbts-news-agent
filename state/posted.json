@@ -2260,5 +2260,24 @@
       "instagram": "17925078855530843",
       "threads": "18118747997599892"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_501234",
+    "time": "2026-12-09T07:15+05:00",
+    "headline": "Куала-Лумпур концертіне лайтстик нұсқауы",
+    "category": "concert",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501234"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "Weverse"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19644",
+      "instagram": "17958633411036593",
+      "threads": "18039284951847863"
+    }
   }
 ]
