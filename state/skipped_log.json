@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58325",
     "reason": "filter: not about BTS",
     "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501559",
+    "reason": "interview quotes from a London critic (opinion), no reliable outlet found, not news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501560",
+    "reason": "interview quotes from a London critic (opinion), no reliable outlet found, not news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501561",
+    "reason": "interview quotes from a London critic (opinion), no reliable outlet found, not news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501562",
+    "reason": "photobook spread images of ARIRANG IN LONDON already covered by posted tg-Crazy_Koreans_501475",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501578",
+    "reason": "5-year anniversary of Juice WRLD x SUGA song: facts check out (Billboard/Soompi) but the only photo is of Juice WRLD, not a BTS member; no usable SUGA photo found (CLAUDE.md rule 5)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501579",
+    "reason": "fan-channel schedule of tour dates; dates not confirmed by official sources in this run (rule 16); Kuala Lumpur and Hong Kong-related items already posted",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_501580",
+    "reason": "digest items: Loop and LV Hong Kong already posted; 773.6bn won revenue is finance (rule 3); Genius list and Into the Sun December chart not verified by 2 outlets; no photo for digest",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501581",
+    "reason": "duplicate preview of the Dec 9 news digest (501580)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501586",
+    "reason": "Louis Vuitton Hong Kong opening with j-hope already posted (tg-Crazy_Koreans_501103, tg-Crazy_Koreans_501395)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501587",
+    "reason": "Madame Figaro HK piece on the LV exhibition; exhibition news covered by already-posted LV Hong Kong post, no BTS-specific new fact",
+    "run": "2026-12-10"
   }
 ]
