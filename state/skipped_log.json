@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500796",
-    "reason": "aggregator: fan moment (air kiss) with fan commentary, not news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500797",
-    "reason": "aggregator: fan video commentary (Fake Love with ARMY), not news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500802",
-    "reason": "aggregator: empty repost/opinion, no news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500803",
-    "reason": "aggregator: fan video moment (dance to Not Today), not news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500804",
-    "reason": "aggregator: fan joke post, not news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500811",
-    "reason": "aggregator: fan commentary on Jimin energy, no verifiable news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500812",
-    "reason": "aggregator: meme/empty fan post, not news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500816",
-    "reason": "aggregator: fan commentary with video, not news",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500856",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500862",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500864",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
