@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500857",
-    "reason": "fan-shot stadium clip with fan commentary only, no news fact (rule 5c)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500858",
-    "reason": "fan-shot member-passage clips with fan commentary, no news fact",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500861",
-    "reason": "fancam with fan opinion, no news fact",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500863",
-    "reason": "fan chant and fancam caption, no news fact",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500875",
     "reason": "fan impression of Thai audience, no quotable news fact",
     "run": "2026-12-06"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_501650",
     "reason": "Code Kunst interview excerpt on the recording of Jung Kook's part, relayed by a fan channel with no second outlet found; text cut off (rules 1, 2)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501714",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501715",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58332",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501718",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-10"
   }
 ]
