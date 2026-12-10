@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_501585",
     "reason": "filter: not about BTS",
     "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501457",
+    "reason": "drone footage posted by a production company (Alive Coverage), relayed by a fan channel; not official or a news outlet, not verifiable, no news content",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501466",
+    "reason": "j-hope arrival in Hong Kong for LV The Place: same news as already posted tg-Crazy_Koreans_501395",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501467",
+    "reason": "Billboard piece on SUGA x Loop earplugs: same news as already posted tg-Crazy_Koreans_501420",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58319",
+    "reason": "j-hope Instagram stories relay with no caption about the content; photos show a Louis Vuitton gift box and a Gong Yoo magazine, not member news we can verify",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501483",
+    "reason": "photobook solo page (Kim Namjoon) from fan channel; member identity only from the caption and not confirmed in the photo, covered by the edition post instead",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501493",
+    "reason": "photobook solo page (Kim Seokjin) from fan channel; member identity only from the caption, covered by the edition post instead",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501503",
+    "reason": "photobook solo page (Min Yoongi) from fan channel; member identity only from the caption, covered by the edition post instead",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501513",
+    "reason": "photobook solo page (Jung Hoseok) from fan channel; member identity only from the caption, covered by the edition post instead",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501523",
+    "reason": "photobook solo page (Park Jimin) from fan channel; member identity only from the caption, covered by the edition post instead",
+    "run": "2026-12-10"
   }
 ]
