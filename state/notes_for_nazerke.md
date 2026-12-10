@@ -819,3 +819,9 @@ Skipped in this run (AP MUSIC SESSIONS reposts, all covered by `tg-Crazy_Koreans
 2. **RM tribute to Jacky Lyn (tg-Crazy_Koreans_501428) left out** as before: a violent death of a non-member, no official statement, and no member photo for the story.
 3. **Duplicates:** 501418 (Hoseok at Incheon airport, same trip as the posted tg-Crazy_Koreans_501395), 58290 (departure livestream, already covered), 501420 and 58293/58299/501423 (SUGA x Loop Switch, already posted as tg-Crazy_Koreans_501420).
 4. **Not news:** 501429 (fan channel moving to MAX). **Unclear:** 501433 (fan-community "mass vote" with no official source).
+
+## 2026-12-10 run (prompts/run.md, 10 candidates in candidates.json, all @Crazy_Koreans / @koreaworld111 aggregators): 0 posts queued
+
+1. **SUGA Instagram from Bangkok (tg-Crazy_Koreans_501439, 501449, tg-koreaworld111_58302, 58309).** The fan channels give only "Suga post inst, BANGKOK" and a share link, with no caption. A search found no news report of the post. The first photo is a black-and-white stadium shot of a crouching figure seen from behind, which does not clearly identify SUGA. Same pattern as the São Paulo location-only post (tg-koreaworld111_57294), so not posted. If you can open the post on the agustd Instagram and send the caption, a post with the photos could go out.
+2. **Kuala Lumpur stage-ready photo (tg-Crazy_Koreans_501435).** Stage photo from a fan channel. The Malaysia concerts are already posted (digest-tg-Crazy_Koreans_500961, tg-Crazy_Koreans_501234), so nothing is new.
+3. **Choeaedol heart-voting waves (tg-koreaworld111_58300, 58301, tg-Crazy_Koreans_501437, 501453, 501454).** Fan-run voting queues with no official source. Same as the earlier voting items (501433, 501274 to 501282): skipped.

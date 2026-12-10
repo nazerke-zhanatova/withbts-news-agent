@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58316",
     "reason": "filter: same story already looked at",
     "run": "2026-12-09"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501435",
+    "reason": "aggregator: Kuala Lumpur stage-ready photo from fan channel; Malaysia concerts already posted (digest-tg-Crazy_Koreans_500961, tg-Crazy_Koreans_501234), no new fact",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58300",
+    "reason": "unclear: fan-community heart voting wave (2013-2017 fans) from a fan channel; no official source, not BTS news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58301",
+    "reason": "unclear: fan-community heart voting wave (2018-2021 fans) from a fan channel; no official source, not BTS news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501437",
+    "reason": "unclear: fan-community heart voting wave (2013-2017 fans) from a fan channel; no official source, not BTS news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501453",
+    "reason": "unclear: fan-community heart voting wave (2018-2021 fans) from a fan channel; no official source, not BTS news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501454",
+    "reason": "unclear: fan-community heart voting wave (2022-2026 fans) from a fan channel; no official source, not BTS news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501439",
+    "reason": "SUGA Instagram Bangkok photos: no caption in candidate, location-only, no news outlet found by search, photo not identifiable as SUGA (rule 5); same as earlier location-only SUGA post",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501449",
+    "reason": "SUGA Instagram Bangkok photos part 2: same post as 501439, no caption, no confirmed news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58302",
+    "reason": "SUGA Instagram Bangkok post: no caption in candidate, location-only, no news outlet found by search",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58309",
+    "reason": "duplicate of tg-koreaworld111_58302 (same SUGA Instagram link), no caption, no confirmed news",
+    "run": "2026-12-10"
   }
 ]
