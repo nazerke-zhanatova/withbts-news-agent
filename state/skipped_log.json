@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_501601",
     "reason": "filter: same story already looked at",
     "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501457",
+    "reason": "Alive Coverage drone footage of BTS concerts: production company post relayed by fan channel; no city or date; members not identifiable in the drone frame, so no all-7 or per-member photo (rule 5); held in an earlier run too",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501466",
+    "reason": "j-hope landing at Hong Kong airport for LV The Place: already posted as tg-Crazy_Koreans_501395 (9 Dec) (rule 8)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501467",
+    "reason": "SUGA x Loop Switch earplugs (Billboard piece relayed by fan channel): already posted as tg-Crazy_Koreans_501420 (10 Dec) (rule 8)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501483",
+    "reason": "ARIRANG IN LONDON photobook contents (116 pages, portraits, backstage): same product already posted as tg-Crazy_Koreans_501475 (10 Dec) (rule 8)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501553",
+    "reason": "Fan-channel translation of photobook expert interview (Lucy Ford): long quotes beyond rule 6 limit, no official source, not news (rules 1, 6, 12b)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501554",
+    "reason": "Same photobook expert interview, part 2: long quotes beyond rule 6, not news, unofficial translation (rules 1, 6, 12b)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501555",
+    "reason": "Same photobook expert interview, part 3: long quotes beyond rule 6, not news, unofficial translation (rules 1, 6, 12b)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501556",
+    "reason": "Same photobook expert interview, part 4: long quotes beyond rule 6, not news, unofficial translation (rules 1, 6, 12b)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501557",
+    "reason": "Duplicate of tg-Crazy_Koreans_501556 with a photo credit line (rule 11)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501558",
+    "reason": "Same photobook expert interview, part 5 (Nicholas-Tyrell Scott): long quotes beyond rule 6, not news, unofficial translation (rules 1, 6, 12b)",
+    "run": "2026-12-10"
   }
 ]
