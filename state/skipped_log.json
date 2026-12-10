@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500819",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500820",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500824",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500825",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_501587",
     "reason": "Madame Figaro HK piece on the LV exhibition; exhibition news covered by already-posted LV Hong Kong post, no BTS-specific new fact",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501637",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501639",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501641",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-10"
   }
 ]
