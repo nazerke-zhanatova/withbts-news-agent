@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500688",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500689",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500699",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500700",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500701",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-koreaworld111_58309",
     "reason": "duplicate of tg-koreaworld111_58302 (same SUGA Instagram link), no caption, no confirmed news",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501455",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58317",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501570",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501582",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-10"
   }
 ]
