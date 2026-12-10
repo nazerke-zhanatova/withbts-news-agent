@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500784",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500791",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500792",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500798",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_501558",
     "reason": "Same photobook expert interview, part 5 (Nicholas-Tyrell Scott): long quotes beyond rule 6, not news, unofficial translation (rules 1, 6, 12b)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501619",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58323",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501627",
+    "reason": "filter: not about BTS",
     "run": "2026-12-10"
   }
 ]
