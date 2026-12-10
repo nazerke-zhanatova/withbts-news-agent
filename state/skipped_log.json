@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_501700",
     "reason": "filter: not about BTS",
     "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501642",
+    "reason": "Apple Music Korea and Shazam Korea chart screenshots for Love Is Blind: WebSearch confirmed Melon and Bugs chart debuts but found no Apple Music Korea or Shazam listing; screenshots are not a photo of the member (rules 1, 5, 8)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-koreaworld111_58327",
+    "reason": "J-HOPE x Louis Vuitton: only a list of Instagram share links with no text; empty repost (rule 12b)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501644",
+    "reason": "Arena Korea story video of J-Hope at the Louis Vuitton Visionary Journeys opening in Hong Kong: same LV event already posted on 8 and 9 Dec (rule 8); only a greeting clip, no new fact; a 180px frame is too low-quality for a cover (rules 5, 5c)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501646",
+    "reason": "Vogue Hong Kong story of J-Hope walking the new LV space: same LV event already posted (rule 8); no new fact beyond the arrival already covered; 180px frame too low-quality for a cover (rules 5, 8)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501653",
+    "reason": "Cosmopolitan Hong Kong red carpet photo of J-Hope: same LV event already posted (rule 8); the photo is a side profile at night with no clear open eyes for the cover (rule 5)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501647",
+    "reason": "Code Kunst Wendy's Young Street radio interview excerpt relayed by a fan channel: WebSearch found no broadcaster post or second outlet; the Jung Kook 'la-la-la' part is speculation (rules 1, 2)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501648",
+    "reason": "duplicate of tg-Crazy_Koreans_501647 (same Code Kunst interview text) (rule 11)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501649",
+    "reason": "Code Kunst interview excerpt relayed by a fan channel with no second outlet found; no concrete news fact (rules 1, 2)",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501650",
+    "reason": "Code Kunst interview excerpt on the recording of Jung Kook's part, relayed by a fan channel with no second outlet found; text cut off (rules 1, 2)",
+    "run": "2026-12-10"
   }
 ]
