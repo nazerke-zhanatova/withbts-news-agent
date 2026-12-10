@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500855",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-koreaworld111_58205",
-    "reason": "aggregator: weekly playlist post, fan content, not news",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-koreaworld111_58213",
     "reason": "aggregator: j-hope Instagram story repost with no caption text; content not verifiable from candidate, member not identifiable in photo, no second source",
     "run": "2026-12-06"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501611",
     "reason": "Same SUGA Incheon departure as tg-Crazy_Koreans_501610; the only photo is too small and the person cannot be confirmed as SUGA",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501651",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501652",
+    "reason": "filter: not about BTS",
     "run": "2026-12-10"
   }
 ]
