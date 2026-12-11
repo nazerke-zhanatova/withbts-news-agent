@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500963",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501008",
     "reason": "Airport greeting video on the return home to Korea: private travel, not an arrival in a concert city; unofficial aggregator video with no official source",
     "run": "2026-12-07"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_501800",
     "reason": "Pinned repost of tg-Crazy_Koreans_501799 (rule 11)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501872",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-11"
   }
 ]
