@@ -2498,5 +2498,40 @@
     "id": "tg-koreaworld111_58335",
     "reason": "filter: same story already looked at",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501780",
+    "reason": "Opinion quotes about the London concert from an unnamed interview; no concrete new fact (rules 2, 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501784",
+    "reason": "Actor's personal Instagram-style stories with a member at an event; not official or media news (rules 1, 3)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501787",
+    "reason": "Single member's airport photos from a fan site, private travel, no official tour trip with all 7 (rule 3)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501791",
+    "reason": "Fan-site event photos only; no official or media photo source for the LV event (rules 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501793",
+    "reason": "Fan reaction and opinion on the LV event; no news (rule 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501782",
+    "reason": "Merged into digest-tg-Crazy_Koreans_501781 (same London clip series; photo not usable)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501783",
+    "reason": "Merged into digest-tg-Crazy_Koreans_501781 (same London clip series; photo not usable)",
+    "run": "2026-12-11"
   }
 ]
