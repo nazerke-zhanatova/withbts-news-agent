@@ -2498,5 +2498,56 @@
     "id": "tg-Crazy_Koreans_501727",
     "reason": "single airport photo of Jimin at the unconfirmed departure; no all-7 photos and no concrete news (rules 3, 5)",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501728",
+    "reason": "Namjoon airport remark relayed by an aggregator: the Kuala Lumpur departure is not confirmed by a second outlet (WebSearch found none) and there are no airport photos of all 7 (rules 1, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501729",
+    "reason": "Jin airport greeting, same unconfirmed Incheon departure as tg-Crazy_Koreans_501728 (rules 1, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501730",
+    "reason": "V airport look, same unconfirmed Incheon departure as tg-Crazy_Koreans_501728 (rules 1, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501731",
+    "reason": "Calvin Klein channel clip with Jung Kook: caption is incomplete and unclear, WebSearch found no December 2026 Calvin Klein video, so the news cannot be stated (rules 1, 2)"
+    ,
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501733",
+    "reason": "Reporter clip of Taehyung at the same unconfirmed Incheon departure; quote only, no second outlet (rules 1, 3, 5c)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501734",
+    "reason": "Jin airport photo, same unconfirmed Incheon departure as tg-Crazy_Koreans_501728 (rules 1, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501744",
+    "reason": "Members' chat clip with no official source, no event and no date; the context is a fan translation of a casual exchange (rules 1, 2)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501745",
+    "reason": "Jimin Stories repost with only an emoji caption; no concrete news to state (rule 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501750",
+    "reason": "Herald Muse Korea airport look and hair colour remark, tied to the same unconfirmed Incheon departure; a style item, not an official announcement (rules 3, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-koreaworld111_58333",
+    "reason": "Same Jimin Stories repost as tg-Crazy_Koreans_501745, no caption (rules 11, 12b)",
+    "run": "2026-12-11"
   }
 ]
