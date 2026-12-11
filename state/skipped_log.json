@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_501772",
     "reason": "filter: same story already looked at",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501703",
+    "reason": "j-hope Louis Vuitton Hong Kong event photos: same LV The Place event already posted (tg-Crazy_Koreans_501395, 9 Dec); the rest is fan commentary, no new fact (rules 8, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-koreaworld111_58330",
+    "reason": "Jimin Instagram stories share with only a title and a share link; no caption or content text, so the news cannot be stated (rules 2, 3)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501711",
+    "reason": "Incheon departure to Kuala Lumpur (10 Dec) from one live-stream relay: member list conflicts with other candidates, no second outlet found in WebSearch; airport photos of all 7 not available (rules 1, 2, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501712",
+    "reason": "fan-campaign MAMA voting instructions with unofficial banner rules, not news; MAMA 2026 already concluded and posted (rules 1, 12b, 16)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501716",
+    "reason": "V's own Instagram story thanking CECE Jewellery for a ring (account confirmed in screenshot), but the only photos are of the ring; no photo of V from a permitted source for this news (rule 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501720",
+    "reason": "Incheon departure photos for Kuala Lumpur: names four members, not all 7, and the departure is unconfirmed by a second outlet (rules 1, 2, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501724",
+    "reason": "candid airport exchange with a reporter at departure, no concrete news; travel-related moment (rules 3, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501725",
+    "reason": "reporter's remark on why a member is not flying: speculation about private travel plans (rules 2, 3)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501727",
+    "reason": "single airport photo of Jimin at the unconfirmed departure; no all-7 photos and no concrete news (rules 3, 5)",
+    "run": "2026-12-11"
   }
 ]
