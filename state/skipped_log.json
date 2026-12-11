@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500913",
-    "reason": "fan-shot fluff clip (kiss gesture), no news fact",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-koreaworld111_58217",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500960",
     "reason": "filter: not about BTS",
     "run": "2026-12-06"
@@ -2498,5 +2488,15 @@
     "id": "tg-Crazy_Koreans_501680",
     "reason": "GQ Spain repost of the same Louis Vuitton Hong Kong event already posted; no new verified fact (rules 8, 12)",
     "run": "2026-12-10"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501735",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501736",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-11"
   }
 ]
