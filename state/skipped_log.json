@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501008",
-    "reason": "Airport greeting video on the return home to Korea: private travel, not an arrival in a concert city; unofficial aggregator video with no official source",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501011",
-    "reason": "Short video greeting from Hoseok relayed by an aggregator, no official source or second outlet; looks like the same return-home moment (rule 3)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501065",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501068",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-koreaworld111_58225",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501080",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501082",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-koreaworld111_58221",
-    "reason": "Jimin Instagram share with a casual selfie and a vague caption ('I was happy'); no concrete news, and it belongs to the return-home cluster (private travel)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-koreaworld111_58222",
-    "reason": "Jimin Weverse 'I'm back' with a photo of a road outside an airport: return-home travel, not an arrival in a concert city (rule 3)",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501013",
     "reason": "Interview clip snippet with no concrete news (no date, place or event); aggregator with no official source",
     "run": "2026-12-07"
