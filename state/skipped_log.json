@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_501872",
     "reason": "filter: same story already looked at",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501801",
+    "reason": "Aggregator repost of a Billboard post with no text, only photos; the story is not stated, so nothing can be verified (rules 2, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501807",
+    "reason": "Fan greeting that mentions the KL concert tomorrow; KL dates already posted (tg-Crazy_Koreans_501234 and the KL 12-13 Dec post); no new fact (rules 8, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501808",
+    "reason": "V Stories with photos only and no text; content unknown, nothing to verify (rules 2, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501810",
+    "reason": "V Stories with photos only and no text; content unknown, nothing to verify (rules 2, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501826",
+    "reason": "Photos from the LV Visionary Journeys Hong Kong event reposted from an actor's post; event already posted (tg-Crazy_Koreans_501395, 501103); not an approved source for photos (rules 1, 5d, 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501830",
+    "reason": "J-Hope Stories repost of the actor's post (501826); no new content (rules 11, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501832",
+    "reason": "Merged into queue/tg-Crazy_Koreans_501828.json: W Korea interview with j-hope at the same LV event (rule 11)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501833",
+    "reason": "Arrival news only partly stated (4 members arrived, J-Hope flew on, Jungkook unconfirmed), source is a fan channel, no official confirmation found, and no airport photo of all 7 (rules 1, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501834",
+    "reason": "Merged into queue/tg-Crazy_Koreans_501828.json: Louis Vuitton brand visual of j-hope used in its carousel (rule 11)",
+    "run": "2026-12-11"
   }
 ]
