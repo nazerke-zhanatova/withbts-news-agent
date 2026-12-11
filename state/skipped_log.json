@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_501819",
     "reason": "filter: not about BTS",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-koreaworld111_58334",
+    "reason": "Media livestream of a KL departure; no 2-outlet or official confirmation found, no airport photos of all 7 (rules 1, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501760",
+    "reason": "Incheon airport photos show only Namjoon, Taehyung and Jin; the travel exception needs media photos of all 7 and a confirmed trip (rules 1, 3, 5)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501769",
+    "reason": "Fan report of members' travel to Kuala Lumpur; no official or two-outlet source (rules 1, 3)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501768",
+    "reason": "j-hope at a Louis Vuitton Visionary Journeys afterparty, fansite photos only; no official or media article (rules 1, 3)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501775",
+    "reason": "Fansite photos of j-hope at a private party; no official or media source (rules 1, 3)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501770",
+    "reason": "V TikTok year-end highlight: StarNews is the only outlet found; the 117.9M views and top-5 claim are not confirmed (rules 1, 2)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501776",
+    "reason": "ARIRANG IN LONDON Digital Code reminder; edition contents already covered by posted tg-Crazy_Koreans_501475 (rule 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501777",
+    "reason": "Same London Digital Code reminder as tg-Crazy_Koreans_501776, truncated copy (rules 8, 11)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501778",
+    "reason": "CITY INTERVIEW: LONDON is already in the official release contents (posted 501475); the text is a fan translation of journalists' remarks (rules 2, 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501779",
+    "reason": "Continuation of the fan translation of the London interview; no new news (rules 2, 8)",
+    "run": "2026-12-11"
   }
 ]
