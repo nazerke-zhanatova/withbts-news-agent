@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500955",
-    "reason": "Planned Incheon airport live broadcast of the members returning home after Bangkok: return home is not an arrival in a concert city (rule 3 exception does not apply); plan from one media outlet, unconfirmed (WebSearch found nothing)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-koreaworld111_58216",
-    "reason": "Same Incheon airport broadcast plan as 500955, relayed by another channel; same reasons (rule 3, rule 1)",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501012",
     "reason": "filter: not about BTS",
     "run": "2026-12-07"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-koreaworld111_58333",
     "reason": "Same Jimin Stories repost as tg-Crazy_Koreans_501745, no caption (rules 11, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501773",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501803",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-11"
   }
 ]
