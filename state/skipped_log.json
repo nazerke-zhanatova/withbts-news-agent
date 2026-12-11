@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500967",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_500970",
     "reason": "filter: same story already looked at",
     "run": "2026-12-07"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_501779",
     "reason": "Continuation of the fan translation of the London interview; no new news (rules 2, 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-koreaworld111_58335",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-11"
   }
 ]
