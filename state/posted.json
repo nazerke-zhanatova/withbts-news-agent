@@ -2347,5 +2347,31 @@
       "instagram": "18007829378829017",
       "threads": "18102555824387677"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_501781",
+    "time": "2026-12-11T19:51+05:00",
+    "headline": "J-Hope WWD видеосында, ARIRANG жаңалықтары",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501781",
+      "https://t.me/Crazy_Koreans/501782",
+      "https://t.me/Crazy_Koreans/501783",
+      "https://weverse.io/bts/notice/40740",
+      "https://t.me/Crazy_Koreans/501786",
+      "https://t.me/Crazy_Koreans/501795"
+    ],
+    "credits": [
+      "WWD",
+      "Weverse",
+      "btsdaily77",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19653",
+      "instagram": "17982160158151734",
+      "threads": "18114053053915928"
+    }
   }
 ]
