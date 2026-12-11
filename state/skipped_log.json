@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84085",
-    "reason": "Lisa's backstage photo from her own account, another artist's post; not BTS news from an official source",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-btsnewsru0_84094",
-    "reason": "24/7=Heaven first performance in Bangkok: only an aggregator claim, no second outlet found in WebSearch",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501001",
     "reason": "Fan paraphrase of member stories (Thai slang), no official source or second outlet",
     "run": "2026-12-07"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501795",
     "reason": "filter: link already used in a post",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501853",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501857",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-11"
   }
 ]
