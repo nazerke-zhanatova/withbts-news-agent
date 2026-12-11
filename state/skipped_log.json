@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500960",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500965",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-06"
-  },
-  {
     "id": "tg-Crazy_Koreans_500917",
     "reason": "fan joke text with a repost, no concrete news fact (rule 12b)",
     "run": "2026-12-07"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_501736",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501747",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501749",
     "reason": "filter: not about BTS",
     "run": "2026-12-11"
   }
