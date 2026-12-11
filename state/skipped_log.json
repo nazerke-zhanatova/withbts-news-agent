@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_500945",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500951",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_500952",
     "reason": "filter: same story already looked at",
     "run": "2026-12-07"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501701",
     "reason": "member's story only tagging an unrelated product account (ARIH), no announcement or endorsement; not worth a post",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501751",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501772",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-11"
   }
 ]
