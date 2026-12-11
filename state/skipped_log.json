@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84091",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501007",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500940",
-    "reason": "Taehyung remark to ARMY relayed from a fan-filmed moment: quote only, no official source or second outlet found (rule 1), no news event",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500941",
-    "reason": "Hope's Bangkok concert speech: fan-channel translation of a multi-part speech, no official transcript or second outlet found (rules 1, 6)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500944",
-    "reason": "Yoongi's Bangkok concert speech: fan-channel translation, no official transcript or second outlet found (rules 1, 6)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500946",
-    "reason": "V Stories remark relayed by fan channel (Thai-language aside), trivial content, no news fact (rules 1, 12b)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500948",
-    "reason": "Lisa's own post with a photo of Jung Kook and Hoseok: not an official BTS source, no second outlet confirmed (rule 1)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-btsnewsru0_84060",
-    "reason": "Same Lisa post as 500948 relayed by another fan channel; no second outlet confirmed (rule 1)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500949",
-    "reason": "V Stories follow-up remark relayed by fan channel, trivial content, no news fact (rules 1, 12b)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_500954",
-    "reason": "Bangkok final speeches of all 7: candidate contains only member names, no speech content to write from (rule 2)",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_500955",
     "reason": "Planned Incheon airport live broadcast of the members returning home after Bangkok: return home is not an arrival in a concert city (rule 3 exception does not apply); plan from one media outlet, unconfirmed (WebSearch found nothing)",
     "run": "2026-12-07"
@@ -2516,8 +2466,7 @@
   },
   {
     "id": "tg-Crazy_Koreans_501731",
-    "reason": "Calvin Klein channel clip with Jung Kook: caption is incomplete and unclear, WebSearch found no December 2026 Calvin Klein video, so the news cannot be stated (rules 1, 2)"
-    ,
+    "reason": "Calvin Klein channel clip with Jung Kook: caption is incomplete and unclear, WebSearch found no December 2026 Calvin Klein video, so the news cannot be stated (rules 1, 2)",
     "run": "2026-12-11"
   },
   {
