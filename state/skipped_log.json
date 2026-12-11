@@ -2498,5 +2498,30 @@
     "id": "tg-Crazy_Koreans_501859",
     "reason": "filter: not about BTS",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501796",
+    "reason": "Netflix Malaysia promo post for the March 2026 livestream; brand promo with no new fact or date (rules 1, 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501797",
+    "reason": "Samsung Brasil ad clip about the past Sao Paulo show; sponsor promo, no new member news (rules 1, 8)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501798",
+    "reason": "Fan-channel schedule compilation; dates partly conflict with venue reports (Jakarta 26/27 vs 26/27/29, Philippines 13-14 vs 16 Mar) and the non-tour dates are unverified (rules 2, 16)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501799",
+    "reason": "Daily fan roundup; items already covered (LV event, London clips) or unconfirmed (V TikTok top-5, KL travel, Vogue WWH story) (rules 2, 3, 12)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501800",
+    "reason": "Pinned repost of tg-Crazy_Koreans_501799 (rule 11)",
+    "run": "2026-12-11"
   }
 ]
