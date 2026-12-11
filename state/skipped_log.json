@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_501749",
     "reason": "filter: not about BTS",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501681",
+    "reason": "ELLE Taiwan repost of the Louis Vuitton Visionary Journeys Hong Kong red carpet already posted (posted 501103, 501395); no new verified fact (rules 8, 12)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501683",
+    "reason": "channel notice about moving to MAX, not news",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501684",
+    "reason": "red-carpet photo repost of the same Louis Vuitton Hong Kong event already posted; no new verified fact (rules 8, 12)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-koreaworld111_58329",
+    "reason": "list of 20 Instagram share links for the same Louis Vuitton Hong Kong event; empty repost, no new verified fact (rules 8, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501692",
+    "reason": "Men's Uno Taiwan brand video of j-hope at a new LV space before opening: place and date not stated in candidate and not verifiable by search; same LV The Place campaign already posted (rules 2, 8); to revisit if an official date appears",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501695",
+    "reason": "secondhand interview with producer Code Kunst relayed from a streamer's broadcast; no official source or second reliable outlet; long quotes beyond rule 6 (rules 1, 6)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501697",
+    "reason": "fan-run voting queue instructions, not news; unofficial links (rules 1, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501698",
+    "reason": "excerpt of the same Code Kunst streamer interview; secondhand, no official or second outlet (rules 1, 6)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501699",
+    "reason": "repeat of the fan-run voting queue instructions, not news; unofficial links (rules 1, 12b)",
+    "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501701",
+    "reason": "member's story only tagging an unrelated product account (ARIH), no announcement or endorsement; not worth a post",
+    "run": "2026-12-11"
   }
 ]
