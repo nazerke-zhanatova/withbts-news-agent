@@ -2397,5 +2397,25 @@
       "instagram": "18114726215247266",
       "threads": "18147982036612496"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_501858",
+    "time": "2026-12-12T05:22+05:00",
+    "headline": "J-Hope Esquire Hong Kong-қа сұхбат берді",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/501858"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "Esquire Hong Kong",
+      "hk_kpop_page"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19655",
+      "instagram": "18146716387714577",
+      "threads": "18162045709508851"
+    }
   }
 ]

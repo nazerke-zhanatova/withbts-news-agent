@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501014",
-    "reason": "Joke/meme-style post about a member's whereabouts with no news content; unofficial aggregator",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501015",
-    "reason": "Member saying he is happy to be home after the concerts: return-home travel, private (rule 3); same as earlier skips 501008 and 501011",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501016",
-    "reason": "Herald Muse Korea roundup of BTS returning home from Bangkok and airport outfits: return-home travel, not an arrival in a concert city (rule 3); same as earlier skips",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501017",
-    "reason": "Short reporter exchange with Jimin about hair color, no concrete news; looks like an airport moment (rule 3)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501018",
-    "reason": "Eyop Korea roundup of BTS returning home from Thailand: return-home travel, not an arrival in a concert city (rule 3)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501019",
-    "reason": "Herald Muse Korea airport outfit post for V on the way home: return-home travel, private (rule 3)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-koreaworld111_58224",
-    "reason": "Celeb Fashion Magazine repost that BTS returned to Korea: return-home travel, not an arrival in a concert city (rule 3); only an unofficial Instagram share",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-btsnewsru0_84103",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501023",
-    "reason": "BTS return-home travel to Korea (Incheon); not an arrival in a concert city (rule 3). Aggregator text about outfits",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501024",
     "reason": "Incheon Airport photos of return-home travel; not a concert city arrival (rule 3)",
     "run": "2026-12-07"
