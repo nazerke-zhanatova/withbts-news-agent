@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501108",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501110",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-koreaworld111_58239",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501124",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501126",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501078",
     "reason": "Repost of a bts.bighitofficial post about Resorts World Sentosa; the candidate has only a video and no readable text about the post, so no facts to write (rule 2)",
     "run": "2026-12-08"
@@ -2497,6 +2472,31 @@
   {
     "id": "tg-Crazy_Koreans_501916",
     "reason": "J-Hope story repost with video only and no text (rule 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501918",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501920",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501942",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84170",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84195",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-12"
   }
 ]
