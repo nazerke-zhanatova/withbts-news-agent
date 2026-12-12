@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501024",
-    "reason": "Incheon Airport photos of return-home travel; not a concert city arrival (rule 3)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501032",
-    "reason": "Airport interaction clip with reporter; private travel, no event news",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501038",
-    "reason": "Airport greeting clip; private travel, no event news",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501039",
-    "reason": "Merged into post tg-Crazy_Koreans_501044 (same Arena Homme+ Korea V story; video not used, rule 5c)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501053",
-    "reason": "Incheon Airport photos of return-home travel; not a concert city arrival (rule 3)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501061",
-    "reason": "RM personal home photo (private place, rule 3); no caption",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501062",
     "reason": "RM story repost of private home photo (private place, rule 3)",
     "run": "2026-12-07"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_501869",
     "reason": "ARIRANG Kuala Lumpur lightstick manual link: already posted (tg-Crazy_Koreans_501234, 2026-12-09) (rule 8)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501870",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501923",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501926",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501937",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501938",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501939",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-12"
   }
 ]
