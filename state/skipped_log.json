@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58274",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501127",
-    "reason": "aggregator schedule digest: concert and event dates not confirmed by an official source in this run (rule 16); the Dec 10 LV event is already posted (tg-Crazy_Koreans_501103)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501128",
-    "reason": "aggregator daily digest: no usable post in it. Beijing pop-up not confirmed (WebSearch found no source); SNS updates and gifts are vague; HYBE prosecution is business/legal news (banned); airport return is private travel (rules 3, 12b, 2)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501129",
-    "reason": "duplicate preview of tg-Crazy_Koreans_501128 (rule 12a)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501135",
     "reason": "BTS Crew videographer's fan-project mini doc about ARMY in hanbok: not member news, original is not an official account, no member photo (rules 1, 5)",
     "run": "2026-12-08"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_502038",
     "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58391",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502056",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502062",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502063",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-12"
   }
 ]
