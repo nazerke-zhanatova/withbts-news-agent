@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501194",
-    "reason": "Apple Music Korea chart peak for Love Is Blind: one fan channel only; WebSearch found no Apple Music chart listing; no Jung Kook photo from a permitted source with a caption (rules 2, 5, 8)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501198",
-    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there and credited (rules 8, 11)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58275",
-    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there and credited (rules 8, 11)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58276",
-    "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; covered there (rules 8, 11)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501204",
     "reason": "same J-Hope AP MUSIC SESSIONS news as queue/tg-Crazy_Koreans_501201.json; its photo is in that post's carousel (rules 8, 11)",
     "run": "2026-12-08"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_502124",
     "reason": "fan praise of Jimin's performance, no concrete news",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502159",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502163",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502164",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502166",
+    "reason": "filter: not about BTS",
     "run": "2026-12-12"
   }
 ]
