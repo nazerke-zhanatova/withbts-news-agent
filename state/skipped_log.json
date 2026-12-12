@@ -2498,5 +2498,50 @@
     "id": "tg-koreaworld111_58366",
     "reason": "filter: same story already looked at",
     "run": "2026-12-11"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501835",
+    "reason": "Airport anecdote about a member's hair, not confirmed news; personal-life gray zone (rule 3)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501836",
+    "reason": "Event red-carpet video from a news account; no second reliable outlet found (rule 1). Event photos also only from a fan channel",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501837",
+    "reason": "Event photo dump (part 1) from fan channel; the event news is not confirmed by 2 outlets (rule 1). Used only as photos for the Esquire post",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501844",
+    "reason": "Event photo dump (part 2) from fan channel; same event as 501837 (rule 8/11)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501852",
+    "reason": "Billboard Korea chart return claim not confirmed by a second outlet; no verifiable photo of Jung Kook in the candidate media (rules 1, 5)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501854",
+    "reason": "Spotify Wrapped top artist news already posted (state/posted.json, digest-tg-koreaworld111_58096, 2026-12-03)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501856",
+    "reason": "Official top-artist thank-you: same news as Spotify Wrapped already posted (rule 8)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58339",
+    "reason": "Official top-artist thank-you: same news as Spotify Wrapped already posted (rule 8)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501869",
+    "reason": "ARIRANG Kuala Lumpur lightstick manual link: already posted (tg-Crazy_Koreans_501234, 2026-12-09) (rule 8)",
+    "run": "2026-12-12"
   }
 ]
