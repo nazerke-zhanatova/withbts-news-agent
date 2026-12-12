@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84119",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501097",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501103",
     "reason": "filter: link already used in a post",
     "run": "2026-12-08"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_501964",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501972",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501974",
     "reason": "filter: not about BTS",
     "run": "2026-12-12"
   }
