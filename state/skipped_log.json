@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501062",
-    "reason": "RM story repost of private home photo (private place, rule 3)",
-    "run": "2026-12-07"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501064",
-    "reason": "Fan channel daily greeting; Kuala Lumpur concerts already covered by digest-tg-Crazy_Koreans_500961",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501039",
     "reason": "filter: link already used in a post",
     "run": "2026-12-07"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_501939",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501945",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501949",
+    "reason": "filter: not about BTS",
     "run": "2026-12-12"
   }
 ]
