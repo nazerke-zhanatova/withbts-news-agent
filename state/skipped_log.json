@@ -2498,5 +2498,20 @@
     "id": "tg-koreaworld111_58360",
     "reason": "filter: same story already looked at",
     "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58381",
+    "reason": "RM Instagram stories relay with no caption; the photo is a shop price sign, not a member, so no member news can be stated (rules 3, 5)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501944",
+    "reason": "fan video of the TM National Stadium rehearsal for the Kuala Lumpur concerts; Malaysia concerts already posted (digest-tg-Crazy_Koreans_500961), no new fact, fan-shot video (rules 5c, 8)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501946",
+    "reason": "Kim Yong-woo radio anecdote about past vocal lessons for Jung Kook and SUGA: third-party recollection with no member statement; the only photo shows an audience member, no member photo for this news (rules 1, 5)",
+    "run": "2026-12-12"
   }
 ]
