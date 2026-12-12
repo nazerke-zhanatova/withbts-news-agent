@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58264",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501198",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58275",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501201",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501204",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501205",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501206",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501207",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501213",
     "reason": "filter: same story already looked at",
     "run": "2026-12-08"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_502172",
     "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502175",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502176",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502177",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502179",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502182",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502183",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502187",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502188",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-12"
   }
 ]
