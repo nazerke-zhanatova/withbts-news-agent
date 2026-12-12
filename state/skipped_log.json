@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501217",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501223",
     "reason": "filter: same story already looked at",
     "run": "2026-12-08"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-Crazy_Koreans_502152",
     "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502156",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502108",
+    "reason": "fan-made photocard of Jin, no official or outlet confirmation, photo not verifiable",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502110",
+    "reason": "fan praise of the performance, no concrete news",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502111",
+    "reason": "fan opinion about a member's voice, no news",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502112",
+    "reason": "fan report of Suga at the KL concert, no outlet or official confirmation, photo does not show an identifiable member",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502115",
+    "reason": "Jimin spoke to ARMY at KL concert, no quoted words, no official or outlet confirmation, photo not verifiable",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502116",
+    "reason": "j-hope greeting ARMY at KL stadium, no outlet or official confirmation, photo not verifiable",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502117",
+    "reason": "unattributed quote, no member named, no confirmation",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502122",
+    "reason": "fan praise of V, watermarked fan photo, no news",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502123",
+    "reason": "fan meme about a member, no news",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502124",
+    "reason": "fan praise of Jimin's performance, no concrete news",
     "run": "2026-12-12"
   }
 ]
