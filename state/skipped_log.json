@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501135",
-    "reason": "BTS Crew videographer's fan-project mini doc about ARMY in hanbok: not member news, original is not an official account, no member photo (rules 1, 5)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501136",
-    "reason": "HYBE share price and prosecution investigation: business and legal news, banned (rule 3)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501137",
     "reason": "Spotify chart positions: group news needs an all-7 member photo; only chart screenshots available (rule 5)",
     "run": "2026-12-08"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_502063",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58400",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502076",
     "reason": "filter: same story already looked at",
     "run": "2026-12-12"
   }
