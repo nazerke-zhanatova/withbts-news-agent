@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501137",
-    "reason": "Spotify chart positions: group news needs an all-7 member photo; only chart screenshots available (rule 5)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501140",
-    "reason": "Kuala Lumpur concert preparations: already covered by posted Malaysia post tg-Crazy_Koreans_500961; no new fact (rule 8)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501141",
-    "reason": "Singapore Merlion light-up 8-22 Dec, official bts.bighitofficial post; confirmed by Korea Times and JoongAng, but the only photo is a landmark poster with no members; group news needs an all-7 member photo (rule 5)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501142",
-    "reason": "j-hope's own Weverse Bangkok post (part 1): no caption in the candidate; photos mix a hotel elevator selfie and a birthday party (private, rule 3); the clearest cover shot has sunglasses so open eyes cannot be confirmed (rule 5)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501152",
     "reason": "same j-hope Weverse Bangkok post (part 2), same reasons as tg-Crazy_Koreans_501142 (rules 3, 5, 8)",
     "run": "2026-12-08"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_502076",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502089",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502091",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502094",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502095",
+    "reason": "filter: not about BTS",
     "run": "2026-12-12"
   }
 ]
