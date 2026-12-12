@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501152",
-    "reason": "same j-hope Weverse Bangkok post (part 2), same reasons as tg-Crazy_Koreans_501142 (rules 3, 5, 8)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501141",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501142",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501152",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501161",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501203",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58245",
-    "reason": "j-hope's own Instagram Bangkok post: no caption in the candidate; the 9 photos mix a blurred table shot, a hidden-face selfie, a birthday party and a staff-held snack, so who is pictured cannot be confirmed; no matching article found (rules 3, 5)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58255",
-    "reason": "duplicate of tg-koreaworld111_58245 (same j-hope Instagram post, same photos) (rule 11)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501179",
     "reason": "GQ Japan Jung Kook interview: the candidate has no link to the GQ Japan video, no video file, and no photo; no article or photo from this interview found in WebSearch, so no verifiable source and no legal photo (rules 1, 5, 5c)",
     "run": "2026-12-08"
@@ -2497,6 +2457,96 @@
   {
     "id": "tg-Crazy_Koreans_502095",
     "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502096",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502097",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502098",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502100",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502101",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502102",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502104",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502105",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84215",
+    "reason": "Gong Yoo photos with j-hope at a Louis Vuitton event: single aggregator item; WebSearch found no Hong Kong Gong Yoo appearance and no second outlet (rules 1, 12)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84220",
+    "reason": "duplicate of tg-btsnewsru0_84215 (same Gong Yoo photos, Russian repost) (rule 11)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84218",
+    "reason": "V Instagram stories relay with no caption text; the photo is not identifiable as V, so no content or photo can be used (rules 2, 5, 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84232",
+    "reason": "j-hope Instagram post from Hong Kong: the Hong Kong photos were already posted (tg-Crazy_Koreans_501884, 2026-12-12); the drama recommendation is not a genuinely new news fact (rule 8)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84252",
+    "reason": "Jin Instagram update with no caption; the only photo is an old concert screen, not a current permitted photo (rules 2, 5, 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58383",
+    "reason": "j-hope Instagram stories relay with no text beyond emoji; no news content (rules 2, 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58384",
+    "reason": "Jung Kook Instagram post with only a flag emoji; the location and content cannot be stated from the candidate (rule 2)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58398",
+    "reason": "Yoongi video message for a second Mind Band concert (Min Yoongi Treatment Center, children's health program): only a translated aggregator; second concert not found by WebSearch; health-related, needs an official statement (rules 1, 2, 15). Worth checking Weverse or official BIGHIT MUSIC source",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502057",
+    "reason": "fan remark about Yoongi's energy level; no news item (rule 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502058",
+    "reason": "fan remark on Yoongi photos in shade; no news item, photos from fan account (rules 3, 12b)",
     "run": "2026-12-12"
   }
 ]
