@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501223",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501226",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501227",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501228",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501230",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501231",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501238",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501239",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58264",
-    "reason": "aggregator: RM stories repost with only a title and an Instagram link; no caption or text, so the content cannot be stated (rule 12b, rule 3)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58273",
-    "reason": "aggregator: TikTok quote with no named speaker or context; unattributed quote (rules 1, 2)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501194",
     "reason": "Apple Music Korea chart peak for Love Is Blind: one fan channel only; WebSearch found no Apple Music chart listing; no Jung Kook photo from a permitted source with a caption (rules 2, 5, 8)",
     "run": "2026-12-08"
