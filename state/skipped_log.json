@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_501983",
     "reason": "filter: not about BTS",
     "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501948",
+    "reason": "2018 fan-cafe diary text from Namjoon, old personal reflection, not news",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84124",
+    "reason": "SUGA x Loop Switch collab already posted (tg-Crazy_Koreans_501420, 10 Dec); slogan and press quote are the same news",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84136",
+    "reason": "Forbes piece on the same SUGA x Loop Switch collab, already posted (tg-Crazy_Koreans_501420)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84162",
+    "reason": "Yoongi left Korea for an unspecified trip; reason unclear, private travel (rule 3), no all-7 photos",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84168",
+    "reason": "j-hope Instagram story tagging Louis Vuitton; same LV event already posted (tg-Crazy_Koreans_501103, 501395, 501828), thin",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84179",
+    "reason": "j-hope at LV Visionary Journeys Hong Kong; same event already posted (tg-Crazy_Koreans_501103, digest-tg-Crazy_Koreans_501781)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84189",
+    "reason": "Jimin story tagging @taste_arih with a vinyl photo; no caption naming the member or event, minor, no verifiable member photo",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84190",
+    "reason": "V story thanking a jewellery brand for a ring; only a ring photo, no member photo (rule 5), minor",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84191",
+    "reason": "Jimin and V video in stories: frames show a second person with no caption naming him, so members cannot be confirmed (rule 5)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84205",
+    "reason": "BTS departure for Kuala Lumpur: source says members left separately (Suga, j-hope, Jungkook), no verified all-7 airport photos (rule 3); KL concerts already posted 7 Dec",
+    "run": "2026-12-12"
   }
 ]
