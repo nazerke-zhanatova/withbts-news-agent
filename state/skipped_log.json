@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501129",
-    "reason": "duplicate of the same Dec 7 aggregator digest as tg-Crazy_Koreans_501128 (rule 11/12)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501179",
-    "reason": "GQ JAPAN Jung Kook interview: no link to the GQ JAPAN original, WebSearch did not find it, and the only photo is a 320px screenshot; original not verifiable (rules 1, 5)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501192",
-    "reason": "fan translation of the GQ JAPAN Jung Kook interview; original not verifiable (rules 1, 10)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501193",
-    "reason": "fan translation of the GQ JAPAN Jung Kook interview; original not verifiable (rules 1, 10)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501184",
-    "reason": "same Vogue Korea Gucci series as the Dec 5 post and tg-Crazy_Koreans_501180; no new fact (rule 8)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58264",
-    "reason": "RM Instagram stories: no caption text, mixed photos including a fan with a sign and unidentified people; cannot confirm who or what is pictured (rules 3, 5)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501179",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501180",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501184",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501188",
     "reason": "filter: link already used in a post",
     "run": "2026-12-08"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_502058",
     "reason": "fan remark on Yoongi photos in shade; no news item, photos from fan account (rules 3, 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-koreaworld111_58399",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502107",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502109",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502113",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502114",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502118",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502119",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502120",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502121",
+    "reason": "filter: not about BTS",
     "run": "2026-12-12"
   }
 ]
