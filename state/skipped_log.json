@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84119",
-    "reason": "Jin FRED Jewelry post: same news already posted as tg-koreaworld111_58235 (Jin FRED Jewelry-мен жаңа фотоларын бөлісті, 2026-12-08) (rule 8)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501095",
-    "reason": "Jungkook reply to Vilma's reel: same story as tg-Crazy_Koreans_501098 (merged there); held because no credited photo of Jimin for this news (rules 5, 8)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501097",
-    "reason": "duplicate of tg-Crazy_Koreans_501095 (same text, later copy) (rule 11)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501098",
     "reason": "Jimin's reply to 8-year-old fan Vilma (7 Dec): confirmed by several outlets (JKN, Wisevoter, IBTimes, Dailyhunt) but no credited photo of Jimin for this news; library photo is an unrelated selfie, candidate frame shows another person, reel is a fan video (rules 5, 5c). Held for a photo",
     "run": "2026-12-08"
