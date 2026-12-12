@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501062",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-07"
-  },
-  {
     "id": "tg-Crazy_Koreans_501077",
     "reason": "filter: same story already looked at",
     "run": "2026-12-07"
@@ -2497,6 +2492,46 @@
   {
     "id": "tg-btsnewsru0_84147",
     "reason": "filter: not about BTS",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-btsnewsru0_84152",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501871",
+    "reason": "MR Magazine HK post about J-Hope's Hong Kong shoe detail: the original post was not found by WebSearch and the candidate has no link to it; the LV Hong Kong event itself is already covered (tg-Crazy_Koreans_501395, tg-Crazy_Koreans_501103) (rules 1, 2, 8)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501873",
+    "reason": "Kuala Lumpur purple lighting is a fan-funded project (Bora Land) per a fan guide; not official or member news; no BTS fact beyond city decoration (rules 1, 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501881",
+    "reason": "Love Is Blind Shazam #1 claim: only one fan channel; WebSearch found no Shazam, Viral or Seoul chart report (rules 1, 2)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501904",
+    "reason": "J-Hope story repost with video only and no text; no content to state (rule 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501906",
+    "reason": "J-Hope story repost with only an emoji; no news (rule 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501908",
+    "reason": "RM story with photos and no text; content cannot be stated (rules 2, 12b)",
+    "run": "2026-12-12"
+  },
+  {
+    "id": "tg-Crazy_Koreans_501916",
+    "reason": "J-Hope story repost with video only and no text (rule 12b)",
     "run": "2026-12-12"
   }
 ]
