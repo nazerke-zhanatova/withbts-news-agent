@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501312",
-    "reason": "fan commentary and fan photos; no news item",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501314",
-    "reason": "fan commentary and fan photos; no news item",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501324",
-    "reason": "fan photo set with fan commentary; no news item",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501331",
-    "reason": "tour schedule from aggregator; dates conflict across sources (Singapore 17 vs 19-22 Dec, Jakarta 26/27/29 Dec) and no official BIGHIT/Weverse/ticket confirmation of local times; rule 16 not met",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501333",
-    "reason": "daily roundup of items already covered or not allowed (HYBE IPO/share price = business news, chart stats); no new news in this run",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-koreaworld111_58289",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501430",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501434",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-Crazy_Koreans_501436",
     "reason": "filter: not about BTS",
     "run": "2026-12-09"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_502494",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502497",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502498",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502499",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502500",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-btsnewsru0_84350",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502502",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-btsnewsru0_84351",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502503",
+    "reason": "filter: not about BTS",
     "run": "2026-12-13"
   }
 ]
