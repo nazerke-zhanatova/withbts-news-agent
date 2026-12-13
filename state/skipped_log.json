@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501417",
-    "reason": "Reporter goodbye exchange from the same departure clip; no separate news fact (rules 12a, 12b)",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501469",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501471",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-Crazy_Koreans_501418",
     "reason": "duplicate: j-hope Hong Kong LV trip already posted (tg-Crazy_Koreans_501395); airport greeting is a detail only",
     "run": "2026-12-09"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_502517",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502519",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502522",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502526",
     "reason": "filter: not about BTS",
     "run": "2026-12-13"
   }
