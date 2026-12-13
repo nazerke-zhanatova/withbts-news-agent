@@ -869,3 +869,17 @@ Skipped in this run (AP MUSIC SESSIONS reposts, all covered by `tg-Crazy_Koreans
 ## 2026-12-12 run (prompts/run.md, 10 candidates, all via @Crazy_Koreans aggregator, KL concert clips 502191 to 502203): 0 posts queued
 
 1. **KL concert moments (502191, 502194, 502195, 502196, 502197, 502199, 502200, 502201, 502202, 502203).** A digest of these would cover six members, and each needs an identifiable photo from a permitted source. The frames are blurry fan-cam shots with no caption naming who is pictured, and the Jin speech is a fan translation. WebSearch (12 Dec) found the official KL dates (12 and 13 Dec, TM Stadium Nasional) and a Weverse notice on merch sales, but no report of the rain show or the stage moments. All ten logged in skipped_log.json. If BIGHIT MUSIC, a news outlet or official Weverse photos of the KL show appear, a digest can be written from them.
+
+## 2026-12-13 run (10 candidates, KL Day-1 batch, Crazy_Koreans and koreaworld111 copies): 1 digest queued
+
+Queued: `queue/digest-tg-koreaworld111_58410.json` (ДАЙДЖЕСТ, ARIRANG Kuala Lumpur Day-1, 12 Dec). This is the first official confirmation of the Day-1 show in the candidates. Items:
+1. The official BTS account update for "261212 BTS WORLD TOUR ARIRANG IN KUALA LUMPUR" (tg-Crazy_Koreans_502221, tg-koreaworld111_58410). The cover is the seven-member photo (media/tg-Crazy_Koreans_502221_0.jpg, all seven in white stage outfits, eyes open as far as I can see). Carousel: the seven-member photo in ARIRANG shirts (502221_3). Credit BTS_official.
+2. Surprise songs at Day-1 (tg-Crazy_Koreans_502213): "Look Here" and "Attack on Bangtan". Only the fan channel (trusted_fanbase) reports them. WebSearch found no setlist or outlet report for the 12 Dec show, so the text says the songs are from fan-channel reports and not yet confirmed.
+
+Please check before approving:
+- The cover photo is a backstage-style shot, and I could not confirm the date from the candidate alone. It came with the official 261212 update, so I used it.
+- The surprise-songs claim rests on one fan channel. If you want it removed, delete the second paragraph of the texts.
+
+Not posted:
+- Final speeches (502214): only member names, no speech content.
+- Fan commentary and fansite photos (502217, 502225, 502228, 502231, 502232). Logged as skipped.

@@ -2498,5 +2498,35 @@
     "id": "tg-Crazy_Koreans_502327",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502214",
+    "reason": "KL Day-1 final speeches: candidate lists only the member names, no speech content, so nothing can be stated (rule 2); fan translation only",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502217",
+    "reason": "Hoseok fansite photos with fan commentary: no news fact, photos from fan accounts (rules 1, 5)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502225",
+    "reason": "Jimin fan commentary on Day-1 fansite photos: no news fact, fan-account photos (rules 1, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502228",
+    "reason": "Jung Kook fan commentary on Day-1 photos: no news fact, fan-account photos (rules 1, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502231",
+    "reason": "Jimin fan commentary on one fan photo: no news fact (rules 1, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502232",
+    "reason": "Jimin fan commentary on fan photos: no news fact (rules 1, 12b)",
+    "run": "2026-12-13"
   }
 ]
