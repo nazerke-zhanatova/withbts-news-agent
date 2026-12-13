@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58291",
-    "reason": "duplicate: SUGA x Loop Switch covered by tg-Crazy_Koreans_501420 post",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-koreaworld111_58293",
-    "reason": "duplicate: SUGA x Loop Switch covered by tg-Crazy_Koreans_501420 post",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-koreaworld111_58299",
     "reason": "duplicate: SUGA x Loop Switch covered by tg-Crazy_Koreans_501420 post (Billboard tweet link not opened)",
     "run": "2026-12-09"
@@ -2497,6 +2487,46 @@
   {
     "id": "tg-Crazy_Koreans_502536",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502537",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502544",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-btsnewsru0_84253",
+    "reason": "aggregator: Jung Kook Instagram update with 8 photos; the caption is only a flag and a word (\"Summer\"), so the news cannot be stated without guessing (rule 2); photos not verified as him",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-btsnewsru0_84271",
+    "reason": "aggregator: Day-1 KL sound check video; a sound check is rehearsal, not news; setlist lines are unconfirmed (rules 1, 2, 5c)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-btsnewsru0_84281",
+    "reason": "aggregator: j-hope Instagram story with only a sun emoji caption; no news fact (rule 2)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-btsnewsru0_84337",
+    "reason": "aggregator: Day-2 KL sound check video; rehearsal, not news; setlist lines unconfirmed (rules 1, 2, 5c)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-koreaworld111_58421",
+    "reason": "aggregator: j-hope Instagram stories from Day-2 sound check; rehearsal content, no news fact (rules 2, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-koreaworld111_58422",
+    "reason": "aggregator: BTS TikTok link with a one-line slogan; promo repost with no news fact (rules 12b, 2)",
     "run": "2026-12-13"
   }
 ]
