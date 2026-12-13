@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501423",
-    "reason": "duplicate: SUGA x Loop Switch covered by tg-Crazy_Koreans_501420 post (aggregator repost, same news)",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-koreaworld111_58291",
     "reason": "duplicate: SUGA x Loop Switch covered by tg-Crazy_Koreans_501420 post",
     "run": "2026-12-09"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_502532",
     "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502536",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-13"
   }
 ]
