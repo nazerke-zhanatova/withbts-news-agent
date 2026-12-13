@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501274",
-    "reason": "fan voting how-to; 41st Golden Disc voting window not confirmed by web search",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501276",
-    "reason": "fan-run voting queue instructions, not news; unofficial links",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-Crazy_Koreans_501277",
     "reason": "Love is Blind Billboard chart debut not confirmed by web search",
     "run": "2026-12-09"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_502247",
     "reason": "fan-account text and photos from KL Day-1 with no news fact; the concert is already posted (digest-tg-koreaworld111_58410) (rules 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502375",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502381",
+    "reason": "filter: not about BTS",
     "run": "2026-12-13"
   }
 ]
