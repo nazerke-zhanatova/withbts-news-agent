@@ -1,70 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501262",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501265",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501266",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501273",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501275",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58273",
-    "reason": "unclear: TikTok quote with no named speaker or date, not postable",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501194",
-    "reason": "held: Apple Music chart claim only from one fan channel, no permitted Jung Kook photo found (rule 5)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58276",
-    "reason": "duplicate: AP MUSIC SESSIONS J-Hope already posted (tg-Crazy_Koreans_501201)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58278",
-    "reason": "duplicate: AP MUSIC SESSIONS J-Hope already posted (tg-Crazy_Koreans_501201)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58280",
-    "reason": "duplicate: J-Hope stories from the same AP event, already covered",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58281",
-    "reason": "duplicate: AP x J-Hope Instagram links, same story already posted; links not readable",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501216",
-    "reason": "duplicate: AP MUSIC SESSIONS event details already posted (tg-Crazy_Koreans_501201)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501220",
-    "reason": "duplicate: AP MUSIC SESSIONS J-Hope arrival already posted (tg-Crazy_Koreans_501201)",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501224",
     "reason": "filter: fan commentary on J-Hope, no news",
     "run": "2026-12-08"
@@ -2497,6 +2432,71 @@
   {
     "id": "tg-Crazy_Koreans_502208",
     "reason": "J-Hope closing speech from KL concert translated from a fan post: no official or news source; frame does not verifiably show J-Hope and no all-7 photo exists for a group digest (rules 1, 5, 12)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502197",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502199",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502200",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502201",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502202",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502203",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502206",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502207",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502208",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502209",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502210",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502211",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502212",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-13"
   }
 ]
