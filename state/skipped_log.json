@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501224",
-    "reason": "filter: fan commentary on J-Hope, no news",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501232",
-    "reason": "filter: fan POV caption, no news; AP event already posted",
-    "run": "2026-12-08"
-  },
-  {
     "id": "tg-Crazy_Koreans_501254",
     "reason": "filter: same story already looked at",
     "run": "2026-12-08"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_502212",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502261",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502327",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-13"
   }
 ]
