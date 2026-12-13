@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501279",
-    "reason": "Love is Blind video availability not confirmed by an official or second outlet",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-Crazy_Koreans_501281",
     "reason": "fan-run voting queue instructions, not news; unofficial links",
     "run": "2026-12-09"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-Crazy_Koreans_502383",
     "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502386",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502325",
+    "reason": "fan-filmed full Dynamite clip from a subscriber at KL Day-1: fan video, not official or brand video (rule 5c); KL Day-1 already posted (digest-tg-koreaworld111_58410)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502328",
+    "reason": "fan reaction to a fan video of Love is Blind at KL Day-1: no news fact, fan commentary (rules 5c, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502329",
+    "reason": "KL Day-1 fansite photos with fan commentary; no news, photos from fan accounts; concert already posted (digest-tg-koreaworld111_58410) (rules 5, 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502331",
+    "reason": "KL Day-1 fansite photo with fan commentary; no news, photo from fan account (rules 5, 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502334",
+    "reason": "KL Day-1 fansite photo set with fan commentary; no news, photos from fan accounts (rules 5, 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502338",
+    "reason": "KL Day-1 fansite photo set with fan commentary; no news, photos from fan accounts (rules 5, 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502342",
+    "reason": "KL Day-1 fansite black-and-white photos with fan commentary; no news, photos from fan accounts (rules 5, 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502344",
+    "reason": "KL Day-1 single fansite photo with fan commentary; no news, photo from fan account (rules 5, 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502345",
+    "reason": "KL Day-1 fansite photo of Taehyung with fan commentary; no news, photo from fan account (rules 5, 8, 12b)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502346",
+    "reason": "tour schedule from a fan channel (Moscow time); no official BIGHIT, HYBE, Weverse or ticket-site confirmation; search shows conflicting Singapore dates and no official page (rule 16); same schedule held in earlier runs (tg-Crazy_Koreans_501331, 501579)",
     "run": "2026-12-13"
   }
 ]
