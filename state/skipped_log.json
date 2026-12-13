@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501543",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-koreaworld111_58321",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501601",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501457",
     "reason": "Alive Coverage drone footage of BTS concerts: production company post relayed by fan channel; no city or date; members not identifiable in the drone frame, so no all-7 or per-member photo (rule 5); held in an earlier run too",
     "run": "2026-12-10"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_502616",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502619",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502621",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502622",
     "reason": "filter: not about BTS",
     "run": "2026-12-13"
   }
