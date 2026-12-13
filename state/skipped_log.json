@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501254",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501286",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58282",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501291",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-koreaworld111_58283",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-08"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501233",
-    "reason": "duplicate: J-Hope AP MUSIC SESSIONS appearance already posted (tg-Crazy_Koreans_501201); no new fact",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-Crazy_Koreans_501246",
     "reason": "filter: channel announcement about moving to MAX, not BTS news",
     "run": "2026-12-09"

@@ -2439,5 +2439,28 @@
       "instagram": "18123529715051582",
       "threads": "17916167229477449"
     }
+  },
+  {
+    "id": "digest-tg-koreaworld111_58410",
+    "time": "2026-12-13T08:23+05:00",
+    "headline": "ARIRANG: Куала-Лумпурдағы бірінші концерт",
+    "category": "concert",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/502221",
+      "https://t.me/koreaworld111/58410",
+      "https://t.me/Crazy_Koreans/502213",
+      "https://x.com/bts_bighit/status/2131781486567379041"
+    ],
+    "credits": [
+      "BTS_official",
+      "koreaworld111",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19660",
+      "instagram": "17915194143596689",
+      "threads": "18136657783827937"
+    }
   }
 ]
