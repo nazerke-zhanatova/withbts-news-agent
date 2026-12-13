@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58325",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501559",
     "reason": "interview quotes from a London critic (opinion), no reliable outlet found, not news",
     "run": "2026-12-10"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_502606",
     "reason": "fan comment on a dynamic stage moment; fan-filmed clip, no news fact",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502638",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-13"
   }
 ]
