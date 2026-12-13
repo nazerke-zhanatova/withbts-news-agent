@@ -883,3 +883,7 @@ Please check before approving:
 Not posted:
 - Final speeches (502214): only member names, no speech content.
 - Fan commentary and fansite photos (502217, 502225, 502228, 502231, 502232). Logged as skipped.
+
+## 2026-12-13 run, second batch (10 candidates, all via @Crazy_Koreans aggregator, KL Day-2 soundcheck): 0 posts queued
+
+1. **Soundcheck photos, clips and fan praise (502406, 502409, 502412, 502414, 502415, 502420, 502428, 502430, 502434, 502435).** Every item is a fan-filmed or fan-taken soundcheck moment with fan commentary. None states a news fact, and none has a photo from an official or media source. A soundcheck is not news in itself, so no digest was made. All ten logged in skipped_log.json. If BIGHIT MUSIC, a news outlet or official photos of the KL Day-2 show appear, they can be posted.
