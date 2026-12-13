@@ -33,5 +33,6 @@
   "card_file": "media/card_digest-tg-btsnewsru0_84302.jpg",
   "carousel_files": [
     "media/slide_digest-tg-btsnewsru0_84302_0.jpg"
-  ]
+  ],
+  "rejected_reason": "photo media/tg-btsnewsru0_84322_2.jpg was already used in post digest-tg-koreaworld111_58410 (never use the same photo twice)"
 }
