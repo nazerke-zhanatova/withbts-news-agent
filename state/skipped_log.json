@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501277",
-    "reason": "Love is Blind Billboard chart debut not confirmed by web search",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-Crazy_Koreans_501279",
     "reason": "Love is Blind video availability not confirmed by an official or second outlet",
     "run": "2026-12-09"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_502381",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502383",
     "reason": "filter: not about BTS",
     "run": "2026-12-13"
   }
