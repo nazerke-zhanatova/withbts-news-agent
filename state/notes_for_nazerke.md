@@ -887,3 +887,7 @@ Not posted:
 ## 2026-12-13 run, second batch (10 candidates, all via @Crazy_Koreans aggregator, KL Day-2 soundcheck): 0 posts queued
 
 1. **Soundcheck photos, clips and fan praise (502406, 502409, 502412, 502414, 502415, 502420, 502428, 502430, 502434, 502435).** Every item is a fan-filmed or fan-taken soundcheck moment with fan commentary. None states a news fact, and none has a photo from an official or media source. A soundcheck is not news in itself, so no digest was made. All ten logged in skipped_log.json. If BIGHIT MUSIC, a news outlet or official photos of the KL Day-2 show appear, they can be posted.
+
+## 2026-12-13 run, third batch (10 candidates, all via @Crazy_Koreans aggregator, KL Day-2 stage moments 502575 to 502606): 0 posts queued
+
+1. **Stage moments from the 13 Dec KL show (502575, 502576, 502577, 502579, 502584, 502586, 502600, 502603, 502604, 502606).** The candidates are fan reactions to fan-filmed clips and photos (Body to Body, IDOL walk-through, Butter, Jimin's gesture, Namjoon's stage presence). None gives a fact beyond song names, and none carries a caption that names who is pictured. A WebSearch on the Day-2 show found no official or news report yet (only the venue and dates). Nothing could be posted under rules 2, 5 and 5c. All ten logged in skipped_log.json. If BIGHIT MUSIC, a news outlet or official photos of the Day-2 show appear, a digest can be written from them.

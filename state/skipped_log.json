@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501457",
-    "reason": "Alive Coverage drone footage of BTS concerts: production company post relayed by fan channel; no city or date; members not identifiable in the drone frame, so no all-7 or per-member photo (rule 5); held in an earlier run too",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501466",
-    "reason": "j-hope landing at Hong Kong airport for LV The Place: already posted as tg-Crazy_Koreans_501395 (9 Dec) (rule 8)",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501467",
-    "reason": "SUGA x Loop Switch earplugs (Billboard piece relayed by fan channel): already posted as tg-Crazy_Koreans_501420 (10 Dec) (rule 8)",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501483",
     "reason": "ARIRANG IN LONDON photobook contents (116 pages, portraits, backstage): same product already posted as tg-Crazy_Koreans_501475 (10 Dec) (rule 8)",
     "run": "2026-12-10"
@@ -2497,6 +2482,71 @@
   {
     "id": "tg-Crazy_Koreans_502622",
     "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502623",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502626",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502632",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502575",
+    "reason": "fan comment on KL concert, no concrete news fact; fan-filmed frames, no identifiable official photo",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502576",
+    "reason": "fan reaction to a fan-filmed Body to Body clip; no concrete news fact or official source",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502577",
+    "reason": "fan commentary on backstage walk-through clips; fan-filmed, no official source or identifiable photo",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502579",
+    "reason": "fan praise for a stage moment; fan-filmed clip, no news fact",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502584",
+    "reason": "fan reaction to a concert moment; fan-filmed clip, no news fact",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502586",
+    "reason": "fan reaction to a Jimin gesture on stage; fan-filmed clip, no news fact",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502600",
+    "reason": "fan comment about a Butter performance moment; fan-filmed clip, no news fact",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502603",
+    "reason": "fan praise for a stage moment; fan-filmed clip, no news fact",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502604",
+    "reason": "fan reaction to a stage moment; fan-filmed clip, no news fact",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502606",
+    "reason": "fan comment on a dynamic stage moment; fan-filmed clip, no news fact",
     "run": "2026-12-13"
   }
 ]
