@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501362",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-koreaworld111_58286",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-09"
-  },
-  {
     "id": "tg-Crazy_Koreans_501289",
     "reason": "j-hope AP MUSIC SESSIONS event already posted (tg-Crazy_Koreans_501201); watch price detail from fan channel only",
     "run": "2026-12-09"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_502346",
     "reason": "tour schedule from a fan channel (Moscow time); no official BIGHIT, HYBE, Weverse or ticket-site confirmation; search shows conflicting Singapore dates and no official page (rule 16); same schedule held in earlier runs (tg-Crazy_Koreans_501331, 501579)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502401",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502411",
+    "reason": "filter: not about BTS",
     "run": "2026-12-13"
   }
 ]
