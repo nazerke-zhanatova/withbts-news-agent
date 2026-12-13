@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501603",
-    "reason": "Repeat: J-Hope at Louis Vuitton Visionary Journeys in Hong Kong already posted (tg-Crazy_Koreans_501395, 2026-12-09)",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501607",
-    "reason": "Repeat: same J-Hope Louis Vuitton Hong Kong news already posted (tg-Crazy_Koreans_501395)",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501608",
     "reason": "Repeat: same J-Hope Louis Vuitton Hong Kong news already posted (tg-Crazy_Koreans_501395)",
     "run": "2026-12-10"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_502677",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-koreaworld111_58425",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502684",
     "reason": "filter: same story already looked at",
     "run": "2026-12-13"
   }
