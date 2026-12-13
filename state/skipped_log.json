@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501473",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501438",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501432",
-    "reason": "KL merch on-site sales part 2 (same notice as 501431): could not confirm the Weverse/HYBE notice for Kuala Lumpur via search, and no all-7 photo found; held for Nazerke",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501433",
-    "reason": "unclear: fan-community 'mass vote' (CHOEAEDOL hearts) announced by a fan channel; no official source and no clear event for news",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-koreaworld111_58316",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-09"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501435",
-    "reason": "aggregator: Kuala Lumpur stage-ready photo from fan channel; Malaysia concerts already posted (digest-tg-Crazy_Koreans_500961, tg-Crazy_Koreans_501234), no new fact",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-koreaworld111_58300",
-    "reason": "unclear: fan-community heart voting wave (2013-2017 fans) from a fan channel; no official source, not BTS news",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-koreaworld111_58301",
-    "reason": "unclear: fan-community heart voting wave (2018-2021 fans) from a fan channel; no official source, not BTS news",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501437",
-    "reason": "unclear: fan-community heart voting wave (2013-2017 fans) from a fan channel; no official source, not BTS news",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501453",
-    "reason": "unclear: fan-community heart voting wave (2018-2021 fans) from a fan channel; no official source, not BTS news",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501454",
     "reason": "unclear: fan-community heart voting wave (2022-2026 fans) from a fan channel; no official source, not BTS news",
     "run": "2026-12-10"
@@ -2497,6 +2447,56 @@
   {
     "id": "tg-koreaworld111_58422",
     "reason": "aggregator: BTS TikTok link with a one-line slogan; promo repost with no news fact (rules 12b, 2)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-btsnewsru0_84347",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502546",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502548",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502549",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502552",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502553",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502554",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502555",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502558",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-13"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502560",
+    "reason": "filter: not about BTS",
     "run": "2026-12-13"
   }
 ]
