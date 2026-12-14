@@ -2485,5 +2485,43 @@
       "instagram": "17919726891560290",
       "threads": "18124440290000580"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58426",
+    "time": "2026-12-14T15:25+05:00",
+    "headline": "RM Саппоро Доумға бару туралы айтты",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/koreaworld111/58426"
+    ],
+    "credits": [
+      "koreaworld111",
+      "HYBE"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19663",
+      "instagram": "17951253249379920",
+      "threads": "18107019521058588"
+    }
+  },
+  {
+    "id": "tg-koreaworld111_58428",
+    "time": "2026-12-14T15:28+05:00",
+    "headline": "ARIRANG: Куала-Лумпурдағы концерттен суреттер",
+    "category": "concert",
+    "source_urls": [
+      "https://x.com/bts_bighit/status/2132165912375779735"
+    ],
+    "credits": [
+      "BTS_official",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19664",
+      "instagram": "18205291657348091",
+      "threads": "18039620162665285"
+    }
   }
 ]
