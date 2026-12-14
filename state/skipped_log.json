@@ -2498,5 +2498,45 @@
     "id": "tg-koreaworld111_58432",
     "reason": "filter: not about BTS",
     "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502679",
+    "reason": "Producer's thank-you post for PRANKSTAR relayed by fan channel; Jung Kook feature is confirmed by several outlets but the album is from 3 Dec (stale) and no verified photo of Jung Kook is available (rules 3, 5, 12)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-koreaworld111_58427",
+    "reason": "Duplicate of tg-koreaworld111_58426 (same RM story, video version); covered by that post (rule 11)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502686",
+    "reason": "Fan-shot Kuala Lumpur Day-2 photos with fan commentary; no news, not official (rules 1, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502688",
+    "reason": "Fan-shot Kuala Lumpur Day-2 photos with fan commentary; no news, not official (rules 1, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502692",
+    "reason": "Fan-shot Kuala Lumpur Day-2 photos with fan commentary; no news, not official (rules 1, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502697",
+    "reason": "Fan-shot Kuala Lumpur Day-2 photos with fan commentary; no news, not official (rules 1, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502702",
+    "reason": "Fan-shot Kuala Lumpur Day-2 photos with fan commentary; no news, not official (rules 1, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502710",
+    "reason": "Duplicate: same BTS_official Kuala Lumpur update as tg-koreaworld111_58428, covered by that post (rule 11)",
+    "run": "2026-12-14"
   }
 ]

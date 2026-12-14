@@ -1,0 +1,39 @@
+{
+  "id": "tg-koreaworld111_58428",
+  "category": "concert",
+  "source_tier": "official",
+  "source_urls": [
+    "https://x.com/bts_bighit/status/2132165912375779735"
+  ],
+  "credits": [
+    "BTS_official",
+    "koreaworld111"
+  ],
+  "image": "media/tg-koreaworld111_58428_0.jpg",
+  "image_url": null,
+  "image_credit": "BTS_official",
+  "photo_members": [
+    "all"
+  ],
+  "carousel": [
+    "media/tg-koreaworld111_58428_1.jpg",
+    "media/tg-koreaworld111_58428_2.jpg",
+    "media/tg-koreaworld111_58428_3.jpg"
+  ],
+  "carousel_urls": [],
+  "card": {
+    "tag": "КОНЦЕРТ",
+    "headline": "ARIRANG: Куала-Лумпурдағы концерттен суреттер",
+    "subline": "13 желтоқсан: BTS WORLD TOUR «ARIRANG» Куала-Лумпурда, ресми аккаунттың суреттері"
+  },
+  "telegram": "Ресми аккаунт BTS WORLD TOUR «ARIRANG» турының Куала-Лумпурдағы 13 желтоқсандағы концертінен суреттер жариялады.\n\nСуреттерде жеті мембер де бар: кулисадағы топтық кадр, сахнадағы сәт және стадиондағы концерттің кең көрінісі.\n\nARIRANG турында сізге қай сурет ұнады? Пікірде жазыңыз!",
+  "instagram": "BTS ресми аккаунты ARIRANG турының Куала-Лумпурдағы 13 желтоқсандағы концертінен суреттер жариялады.\n\nКадрларда жеті мембер де бар: кулисадағы топтық фото, сахнадағы сәт және стадиондағы концерттің кең көрінісі. Жеті мембер бір кадрда тұрған суретті көру өзі-ақ қуанышты.\n\nСуреттерді карусельден қараңыз. ARIRANG турында ең ұнаған сурет қайсы? Комментарийде жазыңыз!",
+  "threads": "Ресми аккаунт ARIRANG турының Куала-Лумпурдағы 13 желтоқсандағы концертінен суреттер жариялады. Жеті мембер де кадрда. ARIRANG турында сізге қай сурет ұнады?",
+  "x": "ARIRANG турының Куала-Лумпурдағы 13 желтоқсандағы концертінен ресми суреттер. Жеті мембер де кадрда. Сізге қай сурет ұнады?",
+  "card_file": "media/card_tg-koreaworld111_58428.jpg",
+  "carousel_files": [
+    "media/slide_tg-koreaworld111_58428_0.jpg",
+    "media/slide_tg-koreaworld111_58428_1.jpg",
+    "media/slide_tg-koreaworld111_58428_2.jpg"
+  ]
+}
