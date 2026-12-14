@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501634",
-    "reason": "Fan-taken street photos of J-Hope near the LV Hong Kong store: same event already posted, no new fact (rules 5, 8)",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501638",
     "reason": "Fan crowd waiting outside K11 MUSEA with a video: no news fact (rule 12b)",
     "run": "2026-12-10"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_502723",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502744",
     "reason": "filter: not about BTS",
     "run": "2026-12-14"
   }
