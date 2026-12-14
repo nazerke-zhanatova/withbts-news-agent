@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501679",
-    "reason": "L'Officiel Singapore repost of the same Louis Vuitton Hong Kong event already posted; no new verified fact (rules 8, 12)",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501680",
     "reason": "GQ Spain repost of the same Louis Vuitton Hong Kong event already posted; no new verified fact (rules 8, 12)",
     "run": "2026-12-10"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_502867",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502871",
     "reason": "filter: same story already looked at",
     "run": "2026-12-14"
   }
