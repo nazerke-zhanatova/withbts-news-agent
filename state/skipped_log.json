@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58324",
-    "reason": "SUGA airport departure video relayed from an Instagram share: single-member travel, no all-7 photos; exception not met (rules 3, 5)",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501625",
-    "reason": "SUGA airport outfit photos from fan accounts: private travel, not news (rule 3)",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501628",
     "reason": "J-Hope at Louis Vuitton K11 MUSEA Hong Kong (Visionary Journeys): already posted as tg-Crazy_Koreans_501395 on 2026-12-09 (rule 8)",
     "run": "2026-12-10"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_502656",
     "reason": "same Japan 2027 concert notice as tg-koreaworld111_58423; merged into that post (rule 11)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-koreaworld111_58423",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502656",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-14"
   }
 ]
