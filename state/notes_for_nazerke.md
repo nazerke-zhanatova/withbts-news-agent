@@ -891,3 +891,15 @@ Not posted:
 ## 2026-12-13 run, third batch (10 candidates, all via @Crazy_Koreans aggregator, KL Day-2 stage moments 502575 to 502606): 0 posts queued
 
 1. **Stage moments from the 13 Dec KL show (502575, 502576, 502577, 502579, 502584, 502586, 502600, 502603, 502604, 502606).** The candidates are fan reactions to fan-filmed clips and photos (Body to Body, IDOL walk-through, Butter, Jimin's gesture, Namjoon's stage presence). None gives a fact beyond song names, and none carries a caption that names who is pictured. A WebSearch on the Day-2 show found no official or news report yet (only the venue and dates). Nothing could be posted under rules 2, 5 and 5c. All ten logged in skipped_log.json. If BIGHIT MUSIC, a news outlet or official photos of the Day-2 show appear, a digest can be written from them.
+
+## 2026-12-14 run (prompts/run.md, 10 candidates, KL Day-2 aggregator items 502631 to 502656 and Weverse Japan notice 58423): 1 post queued
+
+Queued: `queue/tg-koreaworld111_58423.json` (КОНЦЕРТ, BTS WORLD TOUR ARIRANG in Japan 2027: Hokkaido 27–28 Mar, Tokyo 8–28 Apr, 7 shows). Official Weverse notice (weverse.io/bts/notice/41771), opened by WebFetch, confirms all dates and the show times (JST, converted to Almaty as 12:00–14:00). The cover is the official tour poster (media/tg-koreaworld111_58423_0.jpg, all seven members, eyes open, credit HYBE JAPAN). It is not in used_photos.json.
+
+Please check before approving:
+- The Crazy_Koreans copy (502656) says the presale lottery is for ARMY Membership (GLOBAL/US). The Weverse notice I could open names only the BTS JAPAN OFFICIAL FANCLUB and BTS JAPAN OFFICIAL MOBILE memberships. The post follows the notice, so global fans are not promised a lottery. The GLOBAL/US detail is not in the post.
+- The notice gives no application deadline, so none is in the text.
+
+Not posted:
+- Surprise songs at the Day-2 show (502631, Path and I NEED U): one fan channel only, no outlet found. Logged.
+- Fan-taken concert photos with fan commentary (502640, 502644, 502648, 502651, 502654) and a fan channel's thank-you note (502635, 502637). Logged.
