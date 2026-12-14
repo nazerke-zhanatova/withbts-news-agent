@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501676",
-    "reason": "Elle Japan repost of the same Louis Vuitton Hong Kong event already posted; the store opening date is a single unconfirmed claim (rules 2, 8, 12)",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501678",
-    "reason": "Daily Fashion News interview clip about j-hope from the same Hong Kong trip; interview not yet published, no new verified fact (rules 8, 12)",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501679",
     "reason": "L'Officiel Singapore repost of the same Louis Vuitton Hong Kong event already posted; no new verified fact (rules 8, 12)",
     "run": "2026-12-10"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_502863",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502866",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502867",
     "reason": "filter: same story already looked at",
     "run": "2026-12-14"
   }
