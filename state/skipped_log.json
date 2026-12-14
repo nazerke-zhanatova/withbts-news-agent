@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_502745",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502659",
+    "reason": "Japan ARIRANG concert ID-check and ticket-holder rules, a fan-channel copy of the ticket notice; rules text, not news, and ticket details must come from the official notice (rules 12b, 16)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502660",
+    "reason": "Japan concert bag, goods and resale rules copied from a fan channel; rules text, not news, no official link in the candidate (rules 12b, 16)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502661",
+    "reason": "Japan concert recording ban and venue notes copied from a fan channel; rules text, not news (rules 12b, 16)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502662",
+    "reason": "Japan concert general terms (travel, lost ticket, lottery data use) copied from a fan channel; rules text, not news (rules 12b, 16)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-koreaworld111_58424",
+    "reason": "Yoongi Instagram stories share with no caption text; the content of the video cannot be stated (rules 2, 3, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502663",
+    "reason": "Japan concert help-desk links and a reminder about behaviour; no news fact, unofficial relay of ticket support links (rules 16, 17, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502664",
+    "reason": "Weverse ARMY Membership (GLOBAL/US) raffle update: same notice (41770) already reviewed in the 14 Dec pass and held there; a follow-up needs a fresh all-seven photo, none verified (rules 5, 8)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502666",
+    "reason": "Yoongi Stories relay with only a title and a share line; no caption, so the content cannot be stated (rules 2, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502668",
+    "reason": "Fan-filmed Kuala Lumpur crowd clip with fan commentary; not official or media, no member news, and KL concerts already posted (rules 1, 5c, 8, 12b)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502670",
+    "reason": "Fan-channel note about a T-shirt design worn at the KL concert; no official or outlet confirmation, fan-taken photos (rules 1, 2, 5, 12b)",
+    "run": "2026-12-14"
   }
 ]

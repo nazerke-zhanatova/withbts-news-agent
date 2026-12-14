@@ -913,3 +913,9 @@ Both are copies of the Japan 2027 notice. The official Weverse notice is weverse
 This is a new detail, but I did not post it: the only photo offered (media/tg-Crazy_Koreans_502657_0.jpg) is the Japan poster already used in tg-koreaworld111_58423 (see used_photos.json), and I could not verify a fresh photo of all seven. Logged in skipped_log.
 
 Check: the 58423 post was written from notice 41771, which names only the Japan fanclub and mobile lotteries. Notice 41770 adds the GLOBAL/US membership raffle. If you want a follow-up post, it needs a new all-seven photo (a later run can write the queue file once a photo is provided). Also, the 58423 note above said the poster is "not in used_photos.json", but the file now lists it under tg-koreaworld111_58423.
+
+## 2026-12-14 run (third pass, candidates 502659 to 502670): nothing queued
+
+1. Japan concert rules and ticket-holder notices (502659, 502660, 502661, 502662, 502663) are fan-channel copies of the ticket rules. Not news, and the ticket details must come from the official notice (rule 16). Logged.
+2. The ARMY Membership (GLOBAL/US) raffle update (502664) is the same notice as the second pass above (41770). A follow-up post is still possible once a fresh all-seven photo is provided. Logged.
+3. Yoongi stories with no caption (koreaworld111_58424, 502666) and fan-filmed KL crowd or T-shirt notes (502668, 502670) cannot be stated as news. Logged.
