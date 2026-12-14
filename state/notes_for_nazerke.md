@@ -903,3 +903,13 @@ Please check before approving:
 Not posted:
 - Surprise songs at the Day-2 show (502631, Path and I NEED U): one fan channel only, no outlet found. Logged.
 - Fan-taken concert photos with fan commentary (502640, 502644, 502648, 502651, 502654) and a fan channel's thank-you note (502635, 502637). Logged.
+
+## 2026-12-14 run (second pass, candidates 502657 and 502658): nothing queued
+
+Both are copies of the Japan 2027 notice. The official Weverse notice is weverse.io/bts/notice/41770 (opened by WebFetch). It gives the ARMY Membership (GLOBAL/US) advance raffle:
+- Sign-up in the Weverse app: 13:00 JST, 15 Feb to 23:59 JST, 18 Feb 2027 (Almaty: 08:00 15 Feb to 18:59 18 Feb).
+- Entry on Lawson Ticket: 13:00 JST, 25 Feb to 23:59 JST, 28 Feb 2027 (Almaty: 08:00 25 Feb to 18:59 28 Feb).
+- Results: 18:00 JST, 4 Mar 2027 (Almaty: 14:00 4 Mar).
+This is a new detail, but I did not post it: the only photo offered (media/tg-Crazy_Koreans_502657_0.jpg) is the Japan poster already used in tg-koreaworld111_58423 (see used_photos.json), and I could not verify a fresh photo of all seven. Logged in skipped_log.
+
+Check: the 58423 post was written from notice 41771, which names only the Japan fanclub and mobile lotteries. Notice 41770 adds the GLOBAL/US membership raffle. If you want a follow-up post, it needs a new all-seven photo (a later run can write the queue file once a photo is provided). Also, the 58423 note above said the poster is "not in used_photos.json", but the file now lists it under tg-koreaworld111_58423.

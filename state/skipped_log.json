@@ -2498,5 +2498,15 @@
     "id": "tg-Crazy_Koreans_502656",
     "reason": "filter: link already used in a post",
     "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502657",
+    "reason": "Japan 2027 VIP/seat-map copy of official Weverse notice 41770; new detail but the only candidate photo (the Japan poster) is already used in tg-koreaworld111_58423 and no fresh all-7 photo could be verified; no update post (rules 5, 8)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502658",
+    "reason": "ARMY Membership advance raffle rules copied from official Weverse notice 41770 (sign-up 15-18 Feb 2027, entry 25-28 Feb, results 4 Mar); genuinely new detail, held for a fresh photo of all 7 (rules 5, 8); see notes_for_nazerke",
+    "run": "2026-12-14"
   }
 ]
