@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501693",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-10"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501694",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-10"
-  },
-  {
     "id": "tg-Crazy_Koreans_501696",
     "reason": "filter: not about BTS",
     "run": "2026-12-10"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_502710",
     "reason": "Duplicate: same BTS_official Kuala Lumpur update as tg-koreaworld111_58428, covered by that post (rule 11)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502811",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502815",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-14"
   }
 ]
