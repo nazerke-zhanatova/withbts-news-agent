@@ -2498,5 +2498,45 @@
     "id": "tg-Crazy_Koreans_502776",
     "reason": "filter: same story already looked at",
     "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502783",
+    "reason": "fan-shot Kuala Lumpur concert photos from a fan's personal account (cr lis_lis18); fan photos are not official or news, no news fact (rules 1, 5d)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502792",
+    "reason": "part 2 of the same fan-shot Kuala Lumpur concert photo set from a fan's personal account; no news fact (rules 1, 5d)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502802",
+    "reason": "part 3 of the same fan-shot Kuala Lumpur concert photo set from a fan's personal account; no news fact (rules 1, 5d)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502812",
+    "reason": "Jung Kook repost of a Tae story with a one-word reaction; a member's trivial social repost with no news value, and the only media is a screenshot (rule 3, 5)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-koreaworld111_58434",
+    "reason": "Jung Kook repost of a Tae story with a one-word reaction; trivial social repost, no news value, and only a screenshot (rule 3, 5)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-koreaworld111_58435",
+    "reason": "Japan extra dates (Hypebeast Korea copy), already posted in tg-koreaworld111_58423; the attendance and record figures are press estimates and the only media is the tour poster already used (rules 2, 8, 11)",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502814",
+    "reason": "Melon Weekly Popularity Award for Code Kunst and Jung Kook 'Love is Blind'. The Melon graphic names two artists and does not show clearly who is pictured, so rule 5 identity check fails; no all-seven or clear Jung Kook photo found. Held, see notes",
+    "run": "2026-12-14"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502816",
+    "reason": "Jimin 'Set Me Free Pt.2' 500M Spotify streams: confirmed by Topstar News and Newsen (14 Dec). Not posted because no photo passes rule 5: the Topstar caption names Jimin and credits BIGHIT MUSIC but its image host (cdn.topstarnews.net) is not in photo_domains, and the candidate photo has no caption naming him. Held, see notes",
+    "run": "2026-12-14"
   }
 ]
