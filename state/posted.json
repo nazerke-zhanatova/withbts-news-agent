@@ -2462,5 +2462,28 @@
       "instagram": "17915194143596689",
       "threads": "18136657783827937"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58423",
+    "time": "2026-12-14T06:24+05:00",
+    "headline": "BTS 2027 жылы Жапонияда концерт береді",
+    "category": "concert",
+    "source_urls": [
+      "https://weverse.io/bts/notice/41771",
+      "https://t.me/koreaworld111/58423",
+      "https://t.me/Crazy_Koreans/502656"
+    ],
+    "credits": [
+      "Weverse",
+      "HYBE JAPAN",
+      "koreaworld111",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19662",
+      "instagram": "17919726891560290",
+      "threads": "18124440290000580"
+    }
   }
 ]
