@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501939",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_501945",
     "reason": "filter: not about BTS",
     "run": "2026-12-12"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-btsnewsru0_84364",
     "reason": "Pollstar ticket revenue figures plus a repeat of the Japan schedule; revenue is business news and the dates are already posted (rules 3, 8)",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502965",
+    "reason": "filter: not about BTS",
     "run": "2026-12-15"
   }
 ]
