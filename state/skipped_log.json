@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501836",
-    "reason": "Event red-carpet video from a news account; no second reliable outlet found (rule 1). Event photos also only from a fan channel",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_501837",
     "reason": "Event photo dump (part 1) from fan channel; the event news is not confirmed by 2 outlets (rule 1). Used only as photos for the Esquire post",
     "run": "2026-12-12"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_502943",
     "reason": "filter: not about BTS",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502961",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-15"
   }
 ]
