@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501799",
-    "reason": "Daily fan roundup; items already covered (LV event, London clips) or unconfirmed (V TikTok top-5, KL travel, Vogue WWH story) (rules 2, 3, 12)",
-    "run": "2026-12-11"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501800",
-    "reason": "Pinned repost of tg-Crazy_Koreans_501799 (rule 11)",
-    "run": "2026-12-11"
-  },
-  {
     "id": "tg-Crazy_Koreans_501872",
     "reason": "filter: same story already looked at",
     "run": "2026-12-11"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_502929",
     "reason": "filter: not about BTS",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-btsnewsru0_84365",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-btsnewsru0_84375",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-15"
   }
 ]
