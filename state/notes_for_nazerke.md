@@ -974,3 +974,10 @@ Nothing was posted this run. Every candidate was logged in state/skipped_log.jso
 2. **Japan tour merch, 16 to 23 Dec (502912, 502913).** The notice is an official Weverse Shop announcement. The only photo is a logo graphic with no members, and group news needs an all-seven photo. Held for the same reason.
 3. **Billboard "Body to Body" as No. 1 K-pop song of 2026 (58456).** I could not confirm it. WebSearch found a Billboard staff list from mid-year with KiiiKiii at No. 1, and the candidate graphic crops Jimin and V at the edges of the frame. Please check the Billboard year-end list before using it.
 4. **"Love Is Blind" Billboard R&B debut, No. 7 (502928).** Not found in Billboard's Jung Kook chart history.
+
+## 2026-12-15 run (candidates 502972 to 502977 and 4 Google News items): 0 posts queued
+
+Nothing was posted. All 10 candidates are logged in state/skipped_log.json. Points for your attention:
+
+1. **Tour schedule digest (tg-Crazy_Koreans_502974).** It lists Tokyo on 8 to 28 April 2027 (Tokyo Dome). My search found the Tokyo Dome shows were in April 2026 (Korea Times, 19 Apr 2026), and no 2027 Tokyo date. The Japan 2027 notice (weverse.io/bts/notice/41770) is the only official source for Japan 2027 found. Please check the official notice before any schedule post.
+2. **Jimin "Set Me Free Pt.2" 500M Spotify (Google News, K-VIBE).** Still unconfirmed: the latest report I found is 450M (Starnews, Jan 2026). The 500M claim in the candidate does not match it.
