@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501793",
-    "reason": "Fan reaction and opinion on the LV event; no news (rule 8)",
-    "run": "2026-12-11"
-  },
-  {
     "id": "tg-Crazy_Koreans_501782",
     "reason": "Merged into digest-tg-Crazy_Koreans_501781 (same London clip series; photo not usable)",
     "run": "2026-12-11"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-koreaworld111_58449",
     "reason": "filter: not about BTS",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502922",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-15"
   }
 ]
