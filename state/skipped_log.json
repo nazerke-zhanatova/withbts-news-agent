@@ -2498,5 +2498,20 @@
     "id": "tg-Crazy_Koreans_502927",
     "reason": "filter: not about BTS",
     "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502898",
+    "reason": "schedule compiled by aggregator, not verified against official ARIRANG tour notices; most dates already covered by posted tour announcements",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502899",
+    "reason": "digest of 14 Dec items, none verifiable as new: Japan 7-stadium dates already posted (14 Dec); Love is Blind 93-country iTunes claim only in one outlet (Starnews) and conflicts with TenAsia 12-country figure; Jimin 500M Spotify not confirmed (sources show 450M); Vogue Korea December issue already posted (Nov); HYBE fan tour count conflicts (15 vs 10); member SNS items have no details to write from; Singapore arrival not reported by any outlet; Golden Disc voting reminder only",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502900",
+    "reason": "duplicate repost of 502899 (pinned copy)",
+    "run": "2026-12-15"
   }
 ]
