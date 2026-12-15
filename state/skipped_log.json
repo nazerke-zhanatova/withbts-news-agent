@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501908",
-    "reason": "RM story with photos and no text; content cannot be stated (rules 2, 12b)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501916",
-    "reason": "J-Hope story repost with video only and no text (rule 12b)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501918",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501920",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501942",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84170",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84195",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84222",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84242",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-koreaworld111_58340",
-    "reason": "j-hope Instagram Hong Kong (LV) photos, aggregator repost with no caption; same news as digest-tg-Crazy_Koreans_501884 posted 12 Dec (rules 8, 12a)",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-koreaworld111_58350",
     "reason": "same j-hope Instagram Hong Kong post as tg-koreaworld111_58340 (video copy); already covered by digest-tg-Crazy_Koreans_501884 (rules 8, 11)",
     "run": "2026-12-12"
