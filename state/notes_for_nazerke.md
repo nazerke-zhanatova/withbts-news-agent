@@ -965,3 +965,12 @@ All ten candidates are logged in skipped_log.json. Points to check:
 3. **Love Is Blind, iTunes No. 1 in 93 countries (inside 502899). Held.** StarNews (14 Dec) reports it. No second outlet was found, and the candidate has no Jung Kook photo with a caption. The Billboard Digital Song Sales ranks in 502909 were not confirmed by WebSearch either, so they were skipped.
 4. **Tokyo concerts, 7 at National Stadium (502899, 502898).** Already posted on 14 Dec (tg-koreaworld111_58423). StarNews (14 Dec) lists the full dates (Sapporo 27 and 28 Mar 2027; Tokyo 8, 10, 11, 24, 25, 27 and 28 Apr 2027). If you want an update with the full date list, that would be new detail.
 5. **BIGHIT teaser "Revealing tomorrow" (502903).** Red curtain image with the Resorts World Sentosa tag. No member is shown and the content is not stated. Check the 16 Dec reveal.
+
+## 2026-12-15 run (candidates 502911 to 502913, 58456, 502928, 84352 to 84364): 0 posts queued
+
+Nothing was posted this run. Every candidate was logged in state/skipped_log.json. The reasons that need your decision:
+
+1. **Japan 2027 lottery and ticket prices (84352, 84358).** WebFetch of the official Weverse notice 41770 confirms the GLOBAL/US membership raffle (entry 15 to 18 Feb 2027, application via Lawson Ticket 25 to 28 Feb, results 4 Mar 18:00 JST) and the tax-included prices (VVIP 65,000 yen to A 20,000 yen). All times are JST and convert to Almaty as minus 4 hours. The post is held only because the one all-seven photo (the Japan tour poster, media/tg-btsnewsru0_84352_1.jpg) is already used in tg-koreaworld111_58423. If you send a new official all-seven photo, I can write the update post.
+2. **Japan tour merch, 16 to 23 Dec (502912, 502913).** The notice is an official Weverse Shop announcement. The only photo is a logo graphic with no members, and group news needs an all-seven photo. Held for the same reason.
+3. **Billboard "Body to Body" as No. 1 K-pop song of 2026 (58456).** I could not confirm it. WebSearch found a Billboard staff list from mid-year with KiiiKiii at No. 1, and the candidate graphic crops Jimin and V at the edges of the frame. Please check the Billboard year-end list before using it.
+4. **"Love Is Blind" Billboard R&B debut, No. 7 (502928).** Not found in Billboard's Jung Kook chart history.
