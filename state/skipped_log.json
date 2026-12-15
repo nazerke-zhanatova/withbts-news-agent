@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501782",
-    "reason": "Merged into digest-tg-Crazy_Koreans_501781 (same London clip series; photo not usable)",
-    "run": "2026-12-11"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501783",
-    "reason": "Merged into digest-tg-Crazy_Koreans_501781 (same London clip series; photo not usable)",
-    "run": "2026-12-11"
-  },
-  {
     "id": "tg-Crazy_Koreans_501781",
     "reason": "filter: link already used in a post",
     "run": "2026-12-11"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_502922",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502926",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502927",
+    "reason": "filter: not about BTS",
     "run": "2026-12-15"
   }
 ]
