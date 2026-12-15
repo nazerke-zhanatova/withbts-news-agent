@@ -941,3 +941,10 @@ Every id in this batch is already in skipped_log.json from the pass above, so no
 3. **Fan concert photos from Kuala Lumpur (502783, 502792, 502802).** Fan-shot photos from one fan's account, with no news fact. Not posted. Logged.
 4. **Jung Kook and Tae story reposts (502812, koreaworld111_58434).** A one-word reaction to a repost of another member's story. Trivial, with only screenshots. Not posted. Logged.
 5. **Japan extra dates, Hypebeast copy (koreaworld111_58435).** Already posted in koreaworld111_58423. The attendance and record figures are press estimates. Not posted. Logged.
+
+## 2026-12-15 run (candidates 502817 to 502870, koreaworld111_58447): nothing queued
+
+All ten candidates are from @Crazy_Koreans or @koreaworld111 (aggregator role). None became a post. All ten are logged in skipped_log.json. Points to check:
+- **Singapore ARIRANG merch booths (502860).** If you can confirm the official Weverse notice for the Singapore merch, a post is possible. The booth hours and locations come from a fan-channel translation, and WebSearch found no official notice.
+- **Weverse Superfan Event (502870).** The candidate says 10 winners. The official Weverse notice (weverse.io/bts/notice/40117) says 15. I did not post, because the numbers conflict and the event has no BTS member in it.
+- **Jung Kook, Vogue Korea (502817).** The stylist named in the candidate could not be confirmed by WebSearch. The Vogue Korea shoot was already covered in November (jk-vogue-korea-graff-tokyo).
