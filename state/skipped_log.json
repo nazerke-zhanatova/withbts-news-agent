@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501778",
-    "reason": "CITY INTERVIEW: LONDON is already in the official release contents (posted 501475); the text is a fan translation of journalists' remarks (rules 2, 8)",
-    "run": "2026-12-11"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501779",
-    "reason": "Continuation of the fan translation of the London interview; no new news (rules 2, 8)",
-    "run": "2026-12-11"
-  },
-  {
-    "id": "tg-koreaworld111_58335",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-11"
-  },
-  {
     "id": "tg-Crazy_Koreans_501780",
     "reason": "Opinion quotes about the London concert from an unnamed interview; no concrete new fact (rules 2, 8)",
     "run": "2026-12-11"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_502896",
     "reason": "ILHAM Gallery thank-you to RM: WebSearch found no gallery post or outlet report; the image shows a person in shadow with no caption naming RM, so identity fails (rules 1, 5)",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502874",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502875",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-15"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502878",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-15"
   }
 ]
