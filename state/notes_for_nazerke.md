@@ -957,3 +957,11 @@ All ten candidates are logged in skipped_log.json. Points to check:
 3. **GQ Spain J-Hope interview (502879).** Not found by WebSearch. If the GQ Spain piece is linked, it could be posted with a J-Hope photo that has a caption.
 4. **ILHAM Gallery, RM (502896).** Not found by WebSearch, and the photo does not clearly show RM.
 5. **CHOEAEDOL voting (502873 to 502875, 502878).** Fan-run voting with unofficial links. Same as the earlier voting items.
+
+## 2026-12-15 run (candidates 502898 to 502909, all via @Crazy_Koreans): one post queued
+
+1. **Queued: queue/tg-Crazy_Koreans_502902.json.** Esquire Korea "A Game of Memories" video with J-Hope and Gong Yoo at the Louis Vuitton Visionary Journeys exhibition in Hong Kong (rule 1: the magazine's own post). The video is linked by Telegram post (tg_video_from). The image is the video's title card, which shows no face and is credited to Esquire Korea, so photo_members is set to j-hope. Please check that the video plays before approving.
+2. **Singapore arrival, 14 Dec (inside tg-Crazy_Koreans_502899). Held.** WebSearch found no arrival report and no airport photo of all seven. A post can go out once an all-seven airport photo from an allowed source is supplied.
+3. **Love Is Blind, iTunes No. 1 in 93 countries (inside 502899). Held.** StarNews (14 Dec) reports it. No second outlet was found, and the candidate has no Jung Kook photo with a caption. The Billboard Digital Song Sales ranks in 502909 were not confirmed by WebSearch either, so they were skipped.
+4. **Tokyo concerts, 7 at National Stadium (502899, 502898).** Already posted on 14 Dec (tg-koreaworld111_58423). StarNews (14 Dec) lists the full dates (Sapporo 27 and 28 Mar 2027; Tokyo 8, 10, 11, 24, 25, 27 and 28 Apr 2027). If you want an update with the full date list, that would be new detail.
+5. **BIGHIT teaser "Revealing tomorrow" (502903).** Red curtain image with the Resorts World Sentosa tag. No member is shown and the content is not stated. Check the 16 Dec reveal.
