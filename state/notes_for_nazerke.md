@@ -948,3 +948,12 @@ All ten candidates are from @Crazy_Koreans or @koreaworld111 (aggregator role). 
 - **Singapore ARIRANG merch booths (502860).** If you can confirm the official Weverse notice for the Singapore merch, a post is possible. The booth hours and locations come from a fan-channel translation, and WebSearch found no official notice.
 - **Weverse Superfan Event (502870).** The candidate says 10 winners. The official Weverse notice (weverse.io/bts/notice/40117) says 15. I did not post, because the numbers conflict and the event has no BTS member in it.
 - **Jung Kook, Vogue Korea (502817).** The stylist named in the candidate could not be confirmed by WebSearch. The Vogue Korea shoot was already covered in November (jk-vogue-korea-graff-tokyo).
+
+## 2026-12-15 run (candidates 502873 to 502896, all via @Crazy_Koreans aggregator): nothing queued
+
+All ten candidates are logged in skipped_log.json. Points to check:
+1. **Jimin, "Set Me Free Pt.2" 500M Spotify (502890, and the earlier 502816).** My WebSearch found only a 450M report (Jan 2026), not 500M. The earlier 14 Dec note cites Topstar and Newsen for 500M; I did not re-open those articles, so please verify the figure before anyone writes it. The photo problem is also unchanged.
+2. **Singapore arrival (502876).** No arrival report found. The candidate's images are a museum display and an airplane window, with no all-seven airport photo. If you have a confirmed arrival photo set, a post is possible.
+3. **GQ Spain J-Hope interview (502879).** Not found by WebSearch. If the GQ Spain piece is linked, it could be posted with a J-Hope photo that has a caption.
+4. **ILHAM Gallery, RM (502896).** Not found by WebSearch, and the photo does not clearly show RM.
+5. **CHOEAEDOL voting (502873 to 502875, 502878).** Fan-run voting with unofficial links. Same as the earlier voting items.
