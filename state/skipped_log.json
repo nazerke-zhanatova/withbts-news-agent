@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501962",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501963",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501964",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501972",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501974",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501976",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501983",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501948",
-    "reason": "2018 fan-cafe diary text from Namjoon, old personal reflection, not news",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84124",
-    "reason": "SUGA x Loop Switch collab already posted (tg-Crazy_Koreans_501420, 10 Dec); slogan and press quote are the same news",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84136",
-    "reason": "Forbes piece on the same SUGA x Loop Switch collab, already posted (tg-Crazy_Koreans_501420)",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-btsnewsru0_84162",
     "reason": "Yoongi left Korea for an unspecified trip; reason unclear, private travel (rule 3), no all-7 photos",
     "run": "2026-12-12"
