@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502126",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_502128",
     "reason": "filter: not about BTS",
     "run": "2026-12-12"
@@ -2497,6 +2492,41 @@
   {
     "id": "tg-Crazy_Koreans_503114",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503117",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503062",
+    "reason": "Christmas Tree Billboard list: earlier queued post was rejected for reusing a photo (used in 501044); no fresh V photo found; rank differs between sources (29 vs 24)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503085",
+    "reason": "Taehyung gift of a Celine charm to Hoseok: private gift between members, no brand or official confirmation (personal life)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503087",
+    "reason": "SUGA 'Post' Kuala Lumpur part 1: fan-channel label only, no caption confirms who is pictured, no web confirmation of the post; held",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503093",
+    "reason": "SUGA 'Post' Kuala Lumpur part 2: same story as 503087; held",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503101",
+    "reason": "Official bts_official_bighit TikTok clip: still frame does not clearly show which member, so no safe cover; banter needs a pun explanation and may be private travel; not posted",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503102",
+    "reason": "Duplicate text of 503101 (same TikTok clip, no video); grouped with 503101",
     "run": "2026-12-16"
   }
 ]

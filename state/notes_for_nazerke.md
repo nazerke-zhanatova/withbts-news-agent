@@ -1010,3 +1010,13 @@ Please check before approving:
 4. **Jimin donation (not posted).** Crazy_Koreans, koreaworld111 and the BIGHIT repost claim do not agree on the province (Chungcheongnam vs Jeonnam). WebSearch found no December 2026 coverage. Post only after a second outlet is found. Candidates: `tg-Crazy_Koreans_503034`, `503061`, `tg-koreaworld111_58478`.
 5. **j-hope KL post (not posted).** `tg-Crazy_Koreans_503064` and `503073` are j-hope's own post with 17 photos. Only one or two frames clearly show j-hope. Held until someone checks the rest.
 6. **HiKR Station (not posted).** Fan-made airport project for V's birthday, not official.
+
+## 2026-12-16 run (later run, candidates: 503034, 503060, 503061, 58478, 503062, 503085, 503087, 503093, 503101, 503102): 0 posts queued
+
+Nothing was queued. New skips are logged in state/skipped_log.json. Points for your attention:
+1. **Jimin donation (503034, 503061, 58478).** Still no second outlet: WebSearch found only older donations (2019 to 2025). The only photo in the candidate is a government building, not Jimin, so no post is possible yet.
+2. **TikTok clip from bts_official_bighit (503101, 503102).** Official account, so no second outlet is needed. The still frame does not show clearly which member is pictured, so I held it. Please check the frame by hand if you want the clip posted. The text says the members are on the way to Dallas, so check that it is not private travel.
+3. **SUGA "Post" Kuala Lumpur (503087, 503093).** The fan channel labels it as SUGA's post, but no caption confirms who is in the six photos, and WebSearch did not find the Weverse post. Held.
+4. **V "Christmas Tree" (503062).** The earlier queued post was rejected because its photo was already used in post 501044. Billboard's rank also differs by source (29 vs 24). Needs a fresh V photo and a checked rank before any post.
+5. **Taehyung Celine charm gift (503085).** A gift between members, with no brand or official confirmation. Skipped as personal life.
+6. **Love Is Blind Billboard #1 (503060).** Already posted in digest-tg-koreaworld111_58458, so it is not repeated.
