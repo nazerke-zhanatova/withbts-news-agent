@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501944",
-    "reason": "fan video of the TM National Stadium rehearsal for the Kuala Lumpur concerts; Malaysia concerts already posted (digest-tg-Crazy_Koreans_500961), no new fact, fan-shot video (rules 5c, 8)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_501946",
-    "reason": "Kim Yong-woo radio anecdote about past vocal lessons for Jung Kook and SUGA: third-party recollection with no member statement; the only photo shows an audience member, no member photo for this news (rules 1, 5)",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_501957",
     "reason": "filter: same story already looked at",
     "run": "2026-12-12"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "rss-Google_News_EN-CBMilgFBVV95cUxOT1hTa3daYl8wRXNmd1ZFMF9BRklQSnBlaVJBTGRIOGNHQ0RoMUFNclVYbU1RazVaTnZib2h0NHVDY0Q2VndLc",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502990",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502991",
     "reason": "filter: same story already looked at",
     "run": "2026-12-16"
   }
