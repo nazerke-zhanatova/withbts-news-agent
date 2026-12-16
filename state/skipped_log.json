@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84189",
-    "reason": "Jimin story tagging @taste_arih with a vinyl photo; no caption naming the member or event, minor, no verifiable member photo",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84190",
-    "reason": "V story thanking a jewellery brand for a ring; only a ring photo, no member photo (rule 5), minor",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84191",
-    "reason": "Jimin and V video in stories: frames show a second person with no caption naming him, so members cannot be confirmed (rule 5)",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-btsnewsru0_84205",
     "reason": "BTS departure for Kuala Lumpur: source says members left separately (Suga, j-hope, Jungkook), no verified all-7 airport photos (rule 3); KL concerts already posted 7 Dec",
     "run": "2026-12-12"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_503013",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-koreaworld111_58460",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503035",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503041",
     "reason": "filter: not about BTS",
     "run": "2026-12-16"
   }
