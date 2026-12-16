@@ -991,3 +991,10 @@ Nothing was posted. All 10 Google News items in candidates.json are logged in st
 4. **RM at ILHAM Gallery, Kuala Lumpur (Straits Times).** Same as the 15 Dec note: WebSearch found no report of the visit, and the photo does not name RM. Not posted.
 5. **HYBE revenue and share price items (Aju Press, Maeil Business).** Business and finance news (rule 3). Not posted.
 6. **Rolling Stone "BTS: Back on Top".** The cover story is from May 2026, so it is not new. Not posted.
+
+## 2026-12-16 run (candidates.json: 3 Crazy_Koreans Billboard/Spotify items, 7 Google News items): 0 posts queued
+
+Nothing was posted. All 10 candidates are logged in state/skipped_log.json. Points for your attention:
+1. **Love is Blind Billboard Global K-Songs No. 1 and ARIRANG Billboard 200 #72 (tg-Crazy_Koreans_502993, 502995, 502997).** WebSearch found no Billboard chart page for the claim and no second outlet. The only related report (StarNews, 14 Dec) gives iTunes and Spotify results, not these chart positions. Chart claims need a Billboard or second-outlet check before a post.
+2. **BTS arrival in Singapore (CNA, rss CBMikgFB...).** Facts would fit the rule 3 exception (official tour city), but no arrival report was found in a second outlet and no all-7 airport photo is available. Please check Singapore outlets (Straits Times, CNA, Mothership) on 16 Dec if you want a post.
+3. **Japan extra shows, HYBE share items, BTS revenue vs Beyonce, Prestige outfits, Ticketmaster seat drop, CNA "what members would do".** Repeat, business, fashion, ticket-source (rule 16) or speculation. Not posted.
