@@ -2608,5 +2608,25 @@
       "instagram": "18689060374016318",
       "threads": "18004045179111922"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58468",
+    "time": "2026-12-16T16:02+05:00",
+    "headline": "ARIRANG: Куала-Лумпур концертінен жаңа суреттер",
+    "category": "concert",
+    "source_urls": [
+      "https://www.instagram.com/share/BAfWx6rTQa",
+      "https://t.me/koreaworld111/58468"
+    ],
+    "credits": [
+      "bts.bighitofficial",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19674",
+      "instagram": "18126274345988955",
+      "threads": "17950089249374028"
+    }
   }
 ]

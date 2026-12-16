@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502105",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84215",
-    "reason": "Gong Yoo photos with j-hope at a Louis Vuitton event: single aggregator item; WebSearch found no Hong Kong Gong Yoo appearance and no second outlet (rules 1, 12)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84220",
-    "reason": "duplicate of tg-btsnewsru0_84215 (same Gong Yoo photos, Russian repost) (rule 11)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84218",
-    "reason": "V Instagram stories relay with no caption text; the photo is not identifiable as V, so no content or photo can be used (rules 2, 5, 12b)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84232",
-    "reason": "j-hope Instagram post from Hong Kong: the Hong Kong photos were already posted (tg-Crazy_Koreans_501884, 2026-12-12); the drama recommendation is not a genuinely new news fact (rule 8)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-btsnewsru0_84252",
-    "reason": "Jin Instagram update with no caption; the only photo is an old concert screen, not a current permitted photo (rules 2, 5, 12b)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-koreaworld111_58383",
-    "reason": "j-hope Instagram stories relay with no text beyond emoji; no news content (rules 2, 12b)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-koreaworld111_58384",
-    "reason": "Jung Kook Instagram post with only a flag emoji; the location and content cannot be stated from the candidate (rule 2)",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-koreaworld111_58398",
     "reason": "Yoongi video message for a second Mind Band concert (Min Yoongi Treatment Center, children's health program): only a translated aggregator; second concert not found by WebSearch; health-related, needs an official statement (rules 1, 2, 15). Worth checking Weverse or official BIGHIT MUSIC source",
     "run": "2026-12-12"
