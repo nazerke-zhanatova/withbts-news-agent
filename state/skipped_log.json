@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58500",
     "reason": "filter: link already used in a post",
     "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503103",
+    "reason": "fan remark about how a member's outfit was fastened; no news fact, gossip-style fan commentary (rules 2, 3, 12b)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503112",
+    "reason": "channel announcement about moving to another messenger; not BTS news (rule 12b)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-koreaworld111_58497",
+    "reason": "fan-account screenshot of a j-hope Instagram story with no caption content beyond 'unexpectedly touching'; content cannot be stated, photo not from an official or media source (rules 1, 2, 5)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503116",
+    "reason": "Weverse update text for a New Jersey concert item relayed by a fan channel; the 'new edition' is speculation, and WebSearch found no official Weverse notice with dates or prices (rules 1, 2, 16)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503121",
+    "reason": "stylist's personal Stories relayed by a fan channel; no official or media source, private-life style content (rules 1, 3)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMijwFBVV95cUxQNDV6a2Q4Q29DSnQxRWJ3WHBFclVINnc5YngyMWVfMEJfQlY0VUZlVXZXR2c1S2ZiMWNDcThXNzZSUmV2Z1VhQ",
+    "reason": "third Melbourne ARIRANG date was announced on 2 June 2026, so it is not new; ticket details only from official sources (rules 8, 16)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiigFBVV95cUxQTzcwd0RFY3VGdmQ1VkpsU2Jod0NmM0lXdG93dXd0V2pIbjZXUG13RnBKUldxekxRSE5SSVZ5R0l0R1Yxak9jb",
+    "reason": "HYBE quarterly results: business news (rule 3)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiUEFVX3lxTE5UbXBGYWNiSGQ1bVFrRXFvVDJ1VXU4R29WZXV1TC1zZlUxX3l3RGZrazNxSjNrMGduRmtJWUlWekh1RXJLNURtV",
+    "reason": "Billboard 200 'ninth month' claim not confirmed by a second outlet in search; chart milestone unverified (rule 1)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiW0FVX3lxTFBhQXd1U1JCdURQd2lVVGlySHVPY0pWSXRSRGplNHY4NlVZRHVLM0VvdHNPTmxRWTJKMDJzdzdkZU5pV0g3bWpEL",
+    "reason": "HYBE operating profit forecast: business news (rule 3)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiVEFVX3lxTFBvZDY5QjJvazBnZl9rUlNkWjdaS0NhQjFITlUwSXBMOWZiQkM1aExyV3JhZ2pfMUJ2dURGbng1YzhVN25pbFBfb",
+    "reason": "Weverse 'Create your own THE' item: no text or media in candidate and no matching official notice found (rules 1, 2)",
+    "run": "2026-12-16"
   }
 ]
