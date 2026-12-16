@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_501991",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_502009",
     "reason": "filter: not about BTS",
     "run": "2026-12-12"
@@ -2497,6 +2492,31 @@
   {
     "id": "tg-Crazy_Koreans_503047",
     "reason": "filter: not about BTS",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503048",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503011",
+    "reason": "HiKR Station Incheon birthday project for Taehyung: WebSearch found no source linking HiKR Station to a Taehyung birthday project (only the 2025 opening and unrelated 2022 birthday projects); the photo shows a standee whose identity cannot be verified (rules 1, 2, 5)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503018",
+    "reason": "RM Instagram stories relay with no caption, only the member name and the word Stories; nothing can be stated beyond that stories were posted (rule 2); repeat relay of the same stories (rule 12)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503020",
+    "reason": "RM Instagram stories relay with no caption, same as tg-Crazy_Koreans_503018 (rules 2, 12)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503022",
+    "reason": "RM Instagram stories relay with no caption, same as tg-Crazy_Koreans_503018 (rules 2, 12)",
     "run": "2026-12-16"
   }
 ]
