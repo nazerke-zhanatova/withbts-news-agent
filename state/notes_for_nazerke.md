@@ -981,3 +981,13 @@ Nothing was posted. All 10 candidates are logged in state/skipped_log.json. Poin
 
 1. **Tour schedule digest (tg-Crazy_Koreans_502974).** It lists Tokyo on 8 to 28 April 2027 (Tokyo Dome). My search found the Tokyo Dome shows were in April 2026 (Korea Times, 19 Apr 2026), and no 2027 Tokyo date. The Japan 2027 notice (weverse.io/bts/notice/41770) is the only official source for Japan 2027 found. Please check the official notice before any schedule post.
 2. **Jimin "Set Me Free Pt.2" 500M Spotify (Google News, K-VIBE).** Still unconfirmed: the latest report I found is 450M (Starnews, Jan 2026). The 500M claim in the candidate does not match it.
+
+## 2026-12-16 run (8 Google News candidates, all news_media "original"): 0 posts queued
+
+Nothing was posted. All 10 Google News items in candidates.json are logged in state/skipped_log.json. Points for your attention:
+1. **Japan 2027 dates (Tokyo 7 at National Stadium, MUFG Stadium, nine Japan shows).** Already covered by tg-koreaworld111_58423 (14 Dec). Three copies skipped as duplicates. No update post: the only new detail is press attendance estimates.
+2. **BTS Middle East tour (two copies).** WebSearch found no confirmed Middle East dates; the latest coverage is from early 2026. Not posted. If BIGHIT MUSIC or Weverse announces Middle East dates, that is new news.
+3. **Jimin and Jung Kook "records" (Straits Times).** Only one outlet, and the search results are from 2023 or older, so no 2026 record was confirmed. Not posted.
+4. **RM at ILHAM Gallery, Kuala Lumpur (Straits Times).** Same as the 15 Dec note: WebSearch found no report of the visit, and the photo does not name RM. Not posted.
+5. **HYBE revenue and share price items (Aju Press, Maeil Business).** Business and finance news (rule 3). Not posted.
+6. **Rolling Stone "BTS: Back on Top".** The cover story is from May 2026, so it is not new. Not posted.
