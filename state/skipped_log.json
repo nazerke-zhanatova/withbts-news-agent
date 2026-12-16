@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58381",
-    "reason": "RM Instagram stories relay with no caption; the photo is a shop price sign, not a member, so no member news can be stated (rules 3, 5)",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_501944",
     "reason": "fan video of the TM National Stadium rehearsal for the Kuala Lumpur concerts; Malaysia concerts already posted (digest-tg-Crazy_Koreans_500961), no new fact, fan-shot video (rules 5c, 8)",
     "run": "2026-12-12"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMiW0FVX3lxTFBOWmJvYW04a1NKVkhNS1c3SFR1bG1QMlNxLUpiSlBrSW13TDA2cXVXbzhjV3R4dEFCZGlxVjFiby1ySFd1YjhMN",
     "reason": "HYBE shares lift from tour extension (Aju Press): business and share price news (rule 3)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMilgFBVV95cUxOT1hTa3daYl8wRXNmd1ZFMF9BRklQSnBlaVJBTGRIOGNHQ0RoMUFNclVYbU1RazVaTnZib2h0NHVDY0Q2VndLc",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-16"
   }
 ]
