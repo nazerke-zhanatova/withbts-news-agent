@@ -2561,5 +2561,52 @@
       "instagram": "18113916212459623",
       "threads": "18061964351604723"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_503000",
+    "time": "2026-12-16T13:00+05:00",
+    "headline": "Сингапур: BTS THE CITY ARIRANG жоспары",
+    "category": "schedule",
+    "source_urls": [
+      "https://weverse.io/bts/notice/40721",
+      "https://t.me/Crazy_Koreans/503000",
+      "https://t.me/Crazy_Koreans/503001",
+      "https://t.me/Crazy_Koreans/503003"
+    ],
+    "credits": [
+      "bts.bighitofficial",
+      "HYBE",
+      "Weverse",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19670",
+      "instagram": "17986686273135357",
+      "threads": "18089780996328098"
+    }
+  },
+  {
+    "id": "digest-tg-koreaworld111_58458",
+    "time": "2026-12-16T13:03+05:00",
+    "headline": "«Love Is Blind» Billboard чартында 1-орында",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/koreaworld111/58458",
+      "https://t.me/Crazy_Koreans/503017"
+    ],
+    "credits": [
+      "Billboard Korea",
+      "Maeil Business",
+      "BIGHIT MUSIC",
+      "koreaworld111",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19672",
+      "instagram": "18689060374016318",
+      "threads": "18004045179111922"
+    }
   }
 ]
