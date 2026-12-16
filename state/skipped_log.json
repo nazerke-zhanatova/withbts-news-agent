@@ -2498,5 +2498,55 @@
     "id": "rss-Google_News_EN-CBMiVEFVX3lxTFBvZDY5QjJvazBnZl9rUlNkWjdaS0NhQjFITlUwSXBMOWZiQkM1aExyV3JhZ2pfMUJ2dURGbng1YzhVN25pbFBfb",
     "reason": "Weverse 'Create your own THE' item: no text or media in candidate and no matching official notice found (rules 1, 2)",
     "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503133",
+    "reason": "Schedule from a fan channel: Melbourne, Sydney, Hong Kong and Bulacan dates conflict across sources (Melbourne Feb 10 vs Feb 12-13); no official BIGHIT, HYBE or Weverse confirmation found; no all-7 photo (rules 2, 5, 16)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503134",
+    "reason": "Daily digest from a fan channel: most items already posted (Love Is Blind chart), others unverified, or personal/SNS-only (rules 3, 8, 12); no all-7 photo for group items",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503135",
+    "reason": "Duplicate of tg-Crazy_Koreans_503134 (same daily digest) (rule 11)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMi2AFBVV95cUxNV05iTkdqS2h3anNrMHJJRjhvU3dJX0I4X1RiNjJFVnl3R3NrMV9YZGtDVXhzQXMtSVp0d2RldDExazU2bmp5c",
+    "reason": "BTS first on Pollstar 2026 year-end touring chart: confirmed by Pollstar, AP and Khan, but no verified all-7 photo (Khan image is the chart graphic, no members named) (rule 5)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMifEFVX3lxTE5INTV3cW1vLVdXODE1eWFDLWZPZGhDNVFOamhsMzVibzRBX1Z6T0dYdlpBQkljQWJza3lkWjl3V05VTjZIamxuL",
+    "reason": "Headline-only feature on Korean culture media coverage; no concrete BTS news fact in candidate (rule 2)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMigAFBVV95cUxQTXJiTFhpemlldUQ0b3JxNnlKMFYtbm5mRGhXWnA2eVJyNWU5cWRpaXlsRGQ5cW5mWHBJQW4xcmgwUG5XOEs3Y",
+    "reason": "Jimin 100M won donation to a South Chungcheong office: WebSearch found no current report, earlier donations were reported for other provinces; no verified Jimin photo (rules 2, 5)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiVEFVX3lxTE8zOVcySjQ5di1vM3lnV2VZNU9Pa254OG5jSkxaVFdYejc3TzNMX1gyZ0RLeW00d2FWSHN6SktEMTVKZlZUbnl6c",
+    "reason": "Headline-only Rolling Stone feature; no concrete news fact in candidate (rule 2)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiUkFVX3lxTE9XQVF2SV9zeVl3dmlnMW52ZXd1eW9qeGpTOTZfUkpSWnhZYklITEowdmVoN3RnWUl3bEZQQUM4NncyMXhmV0wwa",
+    "reason": "Same Jimin 100M won donation story as the other Jimin items; held with it (rules 2, 5, 8)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiUEFVX3lxTE5DZnN1SU5Ob045LTJPLWZ0S1c0OTIzdElHQ0VQX05OMU1RZU9FVjVScVZXWjhHRXVhcGtTc01XclRFLTNvd2Nme",
+    "reason": "Same Jimin 100M won donation story (second 'another donation' headline); held with it (rules 2, 5, 8)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMidEFVX3lxTFBVdktrNk5uX1hkTnBJMEtuMk9mNkF2ZVZhNkNLYlBtQnNpRnFvWVJLNDg2OUxGMExoQ3RTMGQ4QWE3NEdqb3lGU",
+    "reason": "Same Jimin 100M won donation story (Korea Daily headline); held with it (rules 2, 5, 8)",
+    "run": "2026-12-16"
   }
 ]
