@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502104",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_502105",
     "reason": "filter: not about BTS",
     "run": "2026-12-12"
@@ -2497,6 +2492,51 @@
   {
     "id": "tg-Crazy_Koreans_503063",
     "reason": "filter: not about BTS",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503099",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503002",
+    "reason": "Singapore venue entry rules only; event already posted (digest 503000), no new news",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503011",
+    "reason": "fan-made airport birthday project for V; not official, no second outlet found",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503034",
+    "reason": "Jimin donation: no second outlet or official confirmation found; province conflicts with koreaworld111 report",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503060",
+    "reason": "Love Is Blind Billboard No.1 already posted (digest-tg-koreaworld111_58458)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503061",
+    "reason": "Jimin donation via BIGHIT repost of Dispatch: unverified repost claim, no photo of Jimin; grouped with 503034 (not posted)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-koreaworld111_58478",
+    "reason": "Jimin donation (same story as 503034); province conflicts with other reports; not posted",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503064",
+    "reason": "j-hope KL post: member's own post, but cover photo identity not certain enough (no clear caption); held",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503073",
+    "reason": "j-hope KL post part 2, same story as 503064; held",
     "run": "2026-12-16"
   }
 ]

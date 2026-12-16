@@ -998,3 +998,15 @@ Nothing was posted. All 10 candidates are logged in state/skipped_log.json. Poin
 1. **Love is Blind Billboard Global K-Songs No. 1 and ARIRANG Billboard 200 #72 (tg-Crazy_Koreans_502993, 502995, 502997).** WebSearch found no Billboard chart page for the claim and no second outlet. The only related report (StarNews, 14 Dec) gives iTunes and Spotify results, not these chart positions. Chart claims need a Billboard or second-outlet check before a post.
 2. **BTS arrival in Singapore (CNA, rss CBMikgFB...).** Facts would fit the rule 3 exception (official tour city), but no arrival report was found in a second outlet and no all-7 airport photo is available. Please check Singapore outlets (Straits Times, CNA, Mothership) on 16 Dec if you want a post.
 3. **Japan extra shows, HYBE share items, BTS revenue vs Beyonce, Prestige outfits, Ticketmaster seat drop, CNA "what members would do".** Repeat, business, fashion, ticket-source (rule 16) or speculation. Not posted.
+
+## 2026-12-16 run
+
+Posted to queue (2): `tg-koreaworld111_58468` (official bts.bighitofficial Instagram photos, KL concert, 8 carousel + cover) and `tg-Crazy_Koreans_503062` (V "Christmas Tree" in Billboard's 21st-century Christmas list).
+
+Please check before approving:
+1. **V post photo owner.** The photo `media/tg-Crazy_Koreans_503062_0.jpg` (V in a Cartier-style Christmas set) has no caption. I credited "Star News" as the owner, but that is an assumption. Replace it if the real owner is known.
+2. **V post ranking.** Billboard's #29 is supported only by a WSOC syndication copy. An Irish outlet gives #24 with a 2021 tag. The text avoids the number on purpose.
+3. **KL Instagram post may repeat earlier photos.** A concert-photo post from BTS_official X was already published on 14 Dec (`tg-koreaworld111_58428`). The new set has no hash match in used_photos, but the story is close. Could not confirm the Instagram post on the web.
+4. **Jimin donation (not posted).** Crazy_Koreans, koreaworld111 and the BIGHIT repost claim do not agree on the province (Chungcheongnam vs Jeonnam). WebSearch found no December 2026 coverage. Post only after a second outlet is found. Candidates: `tg-Crazy_Koreans_503034`, `503061`, `tg-koreaworld111_58478`.
+5. **j-hope KL post (not posted).** `tg-Crazy_Koreans_503064` and `503073` are j-hope's own post with 17 photos. Only one or two frames clearly show j-hope. Held until someone checks the rest.
+6. **HiKR Station (not posted).** Fan-made airport project for V's birthday, not official.
