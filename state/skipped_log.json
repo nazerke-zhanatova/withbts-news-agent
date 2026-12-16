@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84162",
-    "reason": "Yoongi left Korea for an unspecified trip; reason unclear, private travel (rule 3), no all-7 photos",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-btsnewsru0_84168",
     "reason": "j-hope Instagram story tagging Louis Vuitton; same LV event already posted (tg-Crazy_Koreans_501103, 501395, 501828), thin",
     "run": "2026-12-12"
@@ -2497,6 +2492,11 @@
   {
     "id": "rss-Google_News_EN-CBMipwFBVV95cUxPX3BNUGY0R0h4eHI3bXRiR3BRc2txNEFMQ0RJRjM4aEFXbVR5UnRfVUx3d3VHM21YWUo1VlM2cnNVeVBQaXBBV",
     "reason": "Speculation about what members would do in Singapore (CNA lifestyle piece): not news (rules 2, 3)",
+    "run": "2026-12-16"
+  },
+  {
+    "id": "tg-Crazy_Koreans_502999",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-16"
   }
 ]
