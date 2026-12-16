@@ -2628,5 +2628,49 @@
       "instagram": "18126274345988955",
       "threads": "17950089249374028"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_503105",
+    "time": "2026-12-16T22:02+05:00",
+    "headline": "Jin Vogue Man-ның жаңа түсірілім кадрлары",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/503105",
+      "https://t.me/koreaworld111/58500",
+      "https://www.instagram.com/share/BCQxY4bxws"
+    ],
+    "credits": [
+      "VogueKorea",
+      "Crazy_Koreans",
+      "koreaworld111",
+      "valipa"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19683",
+      "instagram": "17998532022052731",
+      "threads": "18120139571182245"
+    }
+  },
+  {
+    "id": "tg-koreaworld111_58480",
+    "time": "2026-12-16T22:04+05:00",
+    "headline": "j-hope ARIRANG Куала-Лумпур концертінен фотолар бөлісті",
+    "category": "concert",
+    "source_urls": [
+      "https://www.instagram.com/share/GDW62aebH",
+      "https://t.me/koreaworld111/58480",
+      "https://t.me/koreaworld111/58490"
+    ],
+    "credits": [
+      "j-hope",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19688",
+      "instagram": "18001399113102651",
+      "threads": "18656033656023937"
+    }
   }
 ]
