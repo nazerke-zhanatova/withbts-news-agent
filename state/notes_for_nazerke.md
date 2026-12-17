@@ -1027,3 +1027,11 @@ Nothing was queued. New skips are logged in state/skipped_log.json. Points for y
 2. **New Jersey ARIRANG pre-orders "Dec 18 11AM KST" (Complex) and the Weverse media preview.** WebSearch found only a July 2026 East Rutherford pickup notice (weverse.io/bts/notice/37282). No December pre-order notice found. Check the Weverse notice directly if you want this covered.
 3. **J-Hope and V at MBS, Jungkook at Lau Pa Sat (CNA).** Single outlet; no venue report or member photo found. Not posted.
 4. **Singapore ticket-validity concerns (hellokpop), Ari-red brand takeover (marketech), Middle East dates (IBT).** Ticket rumour, marketing piece and an older held item. Not posted.
+
+## 2026-12-17 run (10 Telegram candidates, 503150 to 503182 and koreaworld111 58506/58511): 1 post queued
+
+Queued: `tg-Crazy_Koreans_503158` (Jin's own Instagram post, 5 photos, caption "Gucci~"). The same post came from koreaworld111 58506 and is merged into it (credits: jin, Crazy_Koreans, koreaworld111). Please check before approving:
+1. **Duplicate check on the photos.** None of the 5 SHA-256 hashes match state/used_photos.json or photo_library.json. The green-wall shots may be from the same Gucci shoot as the Vogue Korea posts of 5 and 8 Dec, so the script's image comparison should be the final check.
+2. **Second Jin post (503163 / 58511, 8 photos, no caption).** Not posted. If you know what it shows, it could be a separate post.
+3. **ChartMasters 168.82M sales claim (503156).** Not found in a second outlet. Not posted.
+4. **OnTheLAMP Rosé collaboration with Jin's brand (503180).** Single fan-channel repost of a Japanese press release; no second outlet found. Not posted.
