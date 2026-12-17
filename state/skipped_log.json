@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_503324",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503258",
+    "reason": "fan commentary on a video of Taehyung's style, no verifiable news",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503261",
+    "reason": "New Jersey concert package preorder/release (Dec 18 / Dec 28): same release as tg-Crazy_Koreans_503147 already posted; the only photo is a dark frame where no member is identifiable, no all-7 photo found",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58528",
+    "reason": "Weverse teaser for the same New Jersey package as tg-Crazy_Koreans_503147 (already posted); no identifiable photo or video",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503262",
+    "reason": "fan compliment post with fan videos about SUGA, no news source",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503274",
+    "reason": "fan-made video commentary, no news",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503277",
+    "reason": "fan video compilation of Jung Kook, no news",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503286",
+    "reason": "fan video of V with fan commentary, no official news",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503289",
+    "reason": "Singapore soundcheck: covered by tg-btsnewsru0_84404 (j-hope's own story) in this run; fan videos not used",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-btsnewsru0_84394",
+    "reason": "Singapore soundcheck: covered by tg-btsnewsru0_84404; the song list (SWIM, 2.0, FYA, Summer) is not confirmed by a second source, left out",
+    "run": "2026-12-17"
   }
 ]
