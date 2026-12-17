@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502203",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502206",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502207",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502208",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502209",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502210",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502211",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502212",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502261",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502327",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-13"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_503156",
     "reason": "ChartMasters claim of 168.82M album sales passing the Bee Gees: WebSearch could not confirm the figure in any outlet, only ChartMasters estimates; the story is also a comparison with another artist (rules 1, 3, 'comparisons with other artists')",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503146",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503147",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503171",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58519",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMijgFBVV95cUxPS0JJem8wNW93NjdBM29vbGM5RHdJaUtua1VKR0JqWXl6WUpvN2R0UlRlNWg5Z2FER0QtdHJkR2ttaWJqUldGN",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMipwFBVV95cUxPYkhfenppS21udjJ3REZoc2czRWgwaFlFZGMyU05lb01vM2N4djFJcDhvekhXQzZtMlJIRXphSmZ2MTlmMWp0d",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMidkFVX3lxTE9jdFVtNUl6dnFWNXVaRGluYmp0YXBVRmpIWGpBOVhEMVdwREIwREg1X3hXNUxaejZld3JtZTRROFFnNV80RzNGN",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMinwFBVV95cUxPd0I0YlJUQmlGZTZwWkVRRDlUNnZocmNfNWpMaWt0dFZpdzhNQ1hJQVVpSXkzVk94alZ3UWt2bEVBem1rRjF6T",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMimAFBVV95cUxPSExELVNoa3drWjhZWEZZVFhiN2NDTUdVdW5BM3VKNGV6SVhEVTZDREVFQ1JkUU00V2tFLV83VlQwUHlYZmFlX",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-17"
   }
 ]
