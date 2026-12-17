@@ -1042,3 +1042,15 @@ Queued: `digest-tg-Crazy_Koreans_503173` (ДАЙДЖЕСТ), covering 503180 (Ji
 1. **Reversal on 503180 and 503173.** Both were logged as skipped earlier today. The source is trusted_fanbase (Crazy_Koreans), and CLAUDE.md rule 1 does not require a second outlet for that tier, so they are now in the digest. Reject the digest if you want the earlier decision kept. Their earlier skip-log entries are still there.
 2. **Photos.** The cover is the candidate's own product/venue image (no member pictured), so `photo_members` is ["Jin"] for the brand link only. The carousel is two fan-village photos with no people identified. The soundcheck photo was not used: the person in it could not be identified.
 3. **Skipped:** 503182 (tourism revenue estimate, financial; already logged), 503183, 503184, 503187 (fan-only content), 503189, 503190, 503191 (fan-filmed soundcheck clips; member in each not verifiable).
+
+## 2026-12-17 run (10 Crazy_Koreans candidates, 503378 to 503393, first Singapore ARIRANG concert): no posts queued
+
+The batch is about the first Singapore concert (17 Dec, National Stadium, 7 pm SGT = 16:00 Almaty). It is all fan-channel content (trusted_fanbase aggregator). Held, not posted:
+
+1. **Speech translations (503382 V, 503387 Jin, 503388 Suga, 503390 RM, 503393 Jung Kook).** Real concert news, but the photos are fan frames: crowd views with members too small to identify, or a single frame that does not clearly name the speaker. Rule 5 is not met, so these are logged as skipped.
+2. **Surprise songs "Let Me Know" and "I'm Fine" (503391).** Only the fan post names them. WebSearch found no post-show coverage or setlist for 17 Dec yet. Please check Weverse or a named outlet. If confirmed, the post needs an all-7 official photo.
+3. **Taehyung and Jung Kook Bestie "Love Options" challenge (503392).** Fan-filmed clip, members not verifiable.
+
+Why this matters: the concert is covered by the schedule post (digest-tg-Crazy_Koreans_503000) but not by any post about the show itself. A post on the speeches or surprise songs can go out once an official or news photo of all seven (or of the named speakers) is supplied.
+
+Not a rule issue, but a precedent to check: the 17 Dec 503173 digest used a venue image with no members and `photo_members: ["Jin"]` for a brand link. The earlier same-day run is not re-checked here.
