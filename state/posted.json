@@ -2737,5 +2737,25 @@
       "instagram": "17876595555643817",
       "threads": "17966626163997973"
     }
+  },
+  {
+    "id": "tg-btsnewsru0_84404",
+    "time": "2026-12-17T20:03+05:00",
+    "headline": "j-hope Сингапурдағы дыбыс тексеруден бейне бөлісті",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/btsnewsru0/84404",
+      "https://t.me/btsnewsru0/84394"
+    ],
+    "credits": [
+      "j-hope",
+      "btsnewsru0"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19706",
+      "instagram": "17921059692520731",
+      "threads": "17920338696483890"
+    }
   }
 ]
