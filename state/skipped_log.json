@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84261",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-btsnewsru0_84284",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-btsnewsru0_84285",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502406",
-    "reason": "fan praise of Jin on stage and soundcheck video from a fan channel; no news fact, fan-account clips (rules 1, 5c, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502409",
-    "reason": "fan praise of V's everyday outfit with fan video clips; opinion only, no news (rules 1, 5c, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502412",
-    "reason": "fan commentary on fan photos of Jin and Jung Kook on stage with fans; no news fact, photos from fan accounts (rules 1, 5, 12b)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502414",
     "reason": "fan praise of Jimin during KL Day-2 soundcheck with a fan video; no news fact (rules 1, 5c, 12b)",
     "run": "2026-12-13"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_503191",
     "reason": "fan commentary on a soundcheck clip; member in it not verifiable, no official source",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58520",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58521",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503297",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-btsnewsru0_84384",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-btsnewsru0_84408",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58529",
+    "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
 ]
