@@ -1035,3 +1035,10 @@ Queued: `tg-Crazy_Koreans_503158` (Jin's own Instagram post, 5 photos, caption "
 2. **Second Jin post (503163 / 58511, 8 photos, no caption).** Not posted. If you know what it shows, it could be a separate post.
 3. **ChartMasters 168.82M sales claim (503156).** Not found in a second outlet. Not posted.
 4. **OnTheLAMP Rosé collaboration with Jin's brand (503180).** Single fan-channel repost of a Japanese press release; no second outlet found. Not posted.
+
+## 2026-12-17 run (10 Telegram candidates, 503173 to 503191): 1 digest queued
+
+Queued: `digest-tg-Crazy_Koreans_503173` (ДАЙДЖЕСТ), covering 503180 (Jin's OnTheLAMP Rosé pre-tasting in Tokyo and Nagoya, 9 to 11 Jan 2027), 503173 (BTS THE CITY ARIRANG fan village at Resorts World Sentosa) and 503185 (soundcheck started before the first Singapore concert). Please check before approving:
+1. **Reversal on 503180 and 503173.** Both were logged as skipped earlier today. The source is trusted_fanbase (Crazy_Koreans), and CLAUDE.md rule 1 does not require a second outlet for that tier, so they are now in the digest. Reject the digest if you want the earlier decision kept. Their earlier skip-log entries are still there.
+2. **Photos.** The cover is the candidate's own product/venue image (no member pictured), so `photo_members` is ["Jin"] for the brand link only. The carousel is two fan-village photos with no people identified. The soundcheck photo was not used: the person in it could not be identified.
+3. **Skipped:** 503182 (tourism revenue estimate, financial; already logged), 503183, 503184, 503187 (fan-only content), 503189, 503190, 503191 (fan-filmed soundcheck clips; member in each not verifiable).
