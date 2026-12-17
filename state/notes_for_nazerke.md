@@ -1020,3 +1020,10 @@ Nothing was queued. New skips are logged in state/skipped_log.json. Points for y
 4. **V "Christmas Tree" (503062).** The earlier queued post was rejected because its photo was already used in post 501044. Billboard's rank also differs by source (29 vs 24). Needs a fresh V photo and a checked rank before any post.
 5. **Taehyung Celine charm gift (503085).** A gift between members, with no brand or official confirmation. Skipped as personal life.
 6. **Love Is Blind Billboard #1 (503060).** Already posted in digest-tg-koreaworld111_58458, so it is not repeated.
+
+## 2026-12-17 run (10 Google News candidates, 16 Dec): no posts queued
+
+1. **Jimin 100M won donation (Chosun Ilbo, Soompi, Kursiv).** Held again. WebSearch found no Chungnam Office of Education gift; the closest is a 2024 Chungnam Community Chest gift. Not posted.
+2. **New Jersey ARIRANG pre-orders "Dec 18 11AM KST" (Complex) and the Weverse media preview.** WebSearch found only a July 2026 East Rutherford pickup notice (weverse.io/bts/notice/37282). No December pre-order notice found. Check the Weverse notice directly if you want this covered.
+3. **J-Hope and V at MBS, Jungkook at Lau Pa Sat (CNA).** Single outlet; no venue report or member photo found. Not posted.
+4. **Singapore ticket-validity concerns (hellokpop), Ari-red brand takeover (marketech), Middle East dates (IBT).** Ticket rumour, marketing piece and an older held item. Not posted.
