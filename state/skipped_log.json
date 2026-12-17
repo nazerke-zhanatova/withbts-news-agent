@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502342",
-    "reason": "KL Day-1 fansite black-and-white photos with fan commentary; no news, photos from fan accounts (rules 5, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502344",
-    "reason": "KL Day-1 single fansite photo with fan commentary; no news, photo from fan account (rules 5, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502345",
     "reason": "KL Day-1 fansite photo of Taehyung with fan commentary; no news, photo from fan account (rules 5, 8, 12b)",
     "run": "2026-12-13"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_503249",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503259",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503265",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
