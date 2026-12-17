@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502602",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502605",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502608",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502612",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502613",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502614",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502616",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502619",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-13"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_503393",
     "reason": "held: Jung Kook speech translation from first Singapore concert; no identifiable member photo from a permitted source (rule 5)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503382",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503387",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503388",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503390",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503393",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503395",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503396",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-17"
   }
 ]
