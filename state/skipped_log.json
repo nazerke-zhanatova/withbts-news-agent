@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502216",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502191",
-    "reason": "KL concert fan-cam moment: member not identifiable in frame, fan-only source; no all-member digest possible (photo rule)",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502194",
-    "reason": "KL concert fan-cam clip of Hoseok (Look Here): fan-only source, member not verifiable from frame; no official or news photo found",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502195",
-    "reason": "KL concert fan-cam moment (Jungkook waves): member not identifiable in frame, fan-only source; photo rule",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502196",
-    "reason": "fan remark after KL concert, no news fact; frame does not show a verifiable member",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502197",
-    "reason": "fan remark about Taehyung greeting at KL concert; frame shows a rear view, member not verifiable",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502199",
-    "reason": "KL concert fan clip (ATTACK ON BANGTAN, Hoseok); member not verifiable from frame, fan-only source",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502200",
-    "reason": "fan clip of Jimin dancing in rain at KL concert; frame not verifiable as Jimin, fan-only source",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502201",
-    "reason": "fan clip of Jungkook vocals at KL concert; fan-only, photo not verifiable as Jungkook from caption alone, no official source",
-    "run": "2026-12-12"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502202",
-    "reason": "fan clip of Jungkook singing Love Is Blind at KL concert; fan-only, no permitted photo or official source",
-    "run": "2026-12-12"
-  },
-  {
     "id": "tg-Crazy_Koreans_502203",
     "reason": "Jin closing speech from KL concert translated from fan post; no official or news source, frame shows a screen with Jin only",
     "run": "2026-12-12"
