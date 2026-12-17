@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502327",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502214",
-    "reason": "KL Day-1 final speeches: candidate lists only the member names, no speech content, so nothing can be stated (rule 2); fan translation only",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502217",
     "reason": "Hoseok fansite photos with fan commentary: no news fact, photos from fan accounts (rules 1, 5)",
     "run": "2026-12-13"
@@ -2497,6 +2487,16 @@
   {
     "id": "rss-Google_News_EN-CBMimAFBVV95cUxPSExELVNoa3drWjhZWEZZVFhiN2NDTUdVdW5BM3VKNGV6SVhEVTZDREVFQ1JkUU00V2tFLV83VlQwUHlYZmFlX",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503179",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503181",
+    "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
 ]
