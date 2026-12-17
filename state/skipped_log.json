@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84337",
-    "reason": "aggregator: Day-2 KL sound check video; rehearsal, not news; setlist lines unconfirmed (rules 1, 2, 5c)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-koreaworld111_58421",
-    "reason": "aggregator: j-hope Instagram stories from Day-2 sound check; rehearsal content, no news fact (rules 2, 12b)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-koreaworld111_58422",
     "reason": "aggregator: BTS TikTok link with a one-line slogan; promo repost with no news fact (rules 12b, 2)",
     "run": "2026-12-13"
@@ -2497,6 +2487,66 @@
   {
     "id": "tg-Crazy_Koreans_503358",
     "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503361",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503365",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-btsnewsru0_84418",
+    "reason": "Aggregator line that BigHit published Kuala Lumpur concert photos: same news as posts already published (tg-koreaworld111_58428 on 14 Dec, tg-koreaworld111_58468 and tg-koreaworld111_58480 on 16 Dec); no new detail, and the single candidate photo is not verified as all 7 (rules 5, 8, 11). Revisit if a new official batch is announced",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503318",
+    "reason": "Fan-filmed clip with a fan comment about j-hope dancing; no news fact or official source (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503321",
+    "reason": "Fan comment praising RM's charisma with a fan clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503323",
+    "reason": "Fan comment praising SUGA's rap parts with a fan clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503325",
+    "reason": "Fan comment on V's energy during Fake Love with a fan-filmed frame; no news fact (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503326",
+    "reason": "Fan comment praising Jimin's dance with a fan clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503327",
+    "reason": "Fan comment praising Jung Kook's vocals in SWIM with a fan clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503328",
+    "reason": "Fan channel announcement of a move to the MAX messenger: not news about BTS (rule 13 context, no news value)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503329",
+    "reason": "Fan message to j-hope with a fan-filmed clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503330",
+    "reason": "Fan message to Jung Kook with a fan-filmed clip; no news fact (rules 1, 12b)",
     "run": "2026-12-17"
   }
 ]
