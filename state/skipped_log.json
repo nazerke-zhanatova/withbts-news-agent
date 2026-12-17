@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502526",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502527",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-13"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_503342",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503346",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
