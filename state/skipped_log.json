@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502205",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502213",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-koreaworld111_58410",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502221",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502214",
-    "reason": "KL Day-1 member final speeches: candidate gives only the member names, no speech text to quote; WebSearch found no report of the closing remarks; the concert itself is already posted (digest-tg-koreaworld111_58410, 13 Dec) (rules 2, 8)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502217",
-    "reason": "fan-account photos of j-hope at KL Day-1 with fan commentary; no news beyond the already posted KL concert, photos not from official or media source (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502225",
-    "reason": "fan-account photos of Jimin at KL Day-1 with fan commentary; no news, not from official or media source (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502228",
-    "reason": "fan-account photos of Jung Kook at KL Day-1 with fan commentary; no news, not from official or media source (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502231",
     "reason": "fan-account photo of Jimin at KL Day-1 with fan commentary; no news, not from official or media source (rules 1, 8, 12b)",
     "run": "2026-12-13"

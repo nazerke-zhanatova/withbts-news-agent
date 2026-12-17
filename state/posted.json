@@ -2693,5 +2693,27 @@
       "instagram": "18123284734784879",
       "threads": "18086046779746844"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_503158",
+    "time": "2026-12-17T13:33+05:00",
+    "headline": "Jin Instagram-да Gucci-мен 5 фото бөлісті",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/503158",
+      "https://t.me/koreaworld111/58506",
+      "https://www.instagram.com/share/Fbb_v_TyP"
+    ],
+    "credits": [
+      "jin",
+      "Crazy_Koreans",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19697",
+      "instagram": "18137807881839196",
+      "threads": "17987471808136576"
+    }
   }
 ]
