@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502430",
-    "reason": "fan commentary on j-hope's mood at KL Day-2 soundcheck with fan clips; no news fact (rules 1, 5c, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502434",
-    "reason": "fan screenshot from the KL Day-2 soundcheck with a fan caption; no news fact, photo from a fan account (rules 1, 5, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502435",
-    "reason": "fan compilation of KL Day-2 soundcheck clips with fan commentary; a fan edit, not official or media video (rules 1, 5c, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502476",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-btsnewsru0_84327",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-koreaworld111_58414",
     "reason": "filter: not about BTS",
     "run": "2026-12-13"
@@ -2496,6 +2471,31 @@
   },
   {
     "id": "tg-btsnewsru0_84419",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503305",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503310",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503311",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503313",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503315",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
