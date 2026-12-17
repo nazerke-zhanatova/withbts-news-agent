@@ -1,60 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502231",
-    "reason": "fan-account photo of Jimin at KL Day-1 with fan commentary; no news, not from official or media source (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502232",
-    "reason": "fan-account photos of Jimin at KL Day-1, emotional commentary only; no news (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502234",
-    "reason": "fan-account photos of Jimin at KL Day-1 with fan commentary; no news, not from official or media source (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502238",
-    "reason": "fan-account photos of Min Yoongi at KL Day-1 with fan commentary; no news, not from official or media source (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502241",
-    "reason": "fan-account photos of Kim Taehyung at KL Day-1 with fan commentary; no news, not from official or media source (rules 1, 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502247",
-    "reason": "fan-account text and photos from KL Day-1 with no news fact; the concert is already posted (digest-tg-koreaworld111_58410) (rules 8, 12b)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502375",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502381",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502383",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502386",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502325",
-    "reason": "fan-filmed full Dynamite clip from a subscriber at KL Day-1: fan video, not official or brand video (rule 5c); KL Day-1 already posted (digest-tg-koreaworld111_58410)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502328",
     "reason": "fan reaction to a fan video of Love is Blind at KL Day-1: no news fact, fan commentary (rules 5c, 12b)",
     "run": "2026-12-13"
@@ -2497,6 +2442,61 @@
   {
     "id": "tg-Crazy_Koreans_503182",
     "reason": "analyst estimates of Singapore tourism revenue (business news), not BTS news; the concerts are already posted",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503150",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503153",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503156",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503158",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503163",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58506",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58511",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503205",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503208",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503209",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503213",
+    "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
 ]
