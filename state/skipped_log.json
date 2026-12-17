@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502532",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502536",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502537",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502544",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-btsnewsru0_84253",
-    "reason": "aggregator: Jung Kook Instagram update with 8 photos; the caption is only a flag and a word (\"Summer\"), so the news cannot be stated without guessing (rule 2); photos not verified as him",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-btsnewsru0_84271",
-    "reason": "aggregator: Day-1 KL sound check video; a sound check is rehearsal, not news; setlist lines are unconfirmed (rules 1, 2, 5c)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-btsnewsru0_84281",
-    "reason": "aggregator: j-hope Instagram story with only a sun emoji caption; no news fact (rule 2)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-btsnewsru0_84337",
     "reason": "aggregator: Day-2 KL sound check video; rehearsal, not news; setlist lines unconfirmed (rules 1, 2, 5c)",
     "run": "2026-12-13"
@@ -2496,6 +2461,41 @@
   },
   {
     "id": "tg-Crazy_Koreans_503347",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503349",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503350",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503352",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503354",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503355",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503357",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503358",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
