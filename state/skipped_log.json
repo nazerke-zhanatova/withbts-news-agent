@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502511",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502512",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502513",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502515",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502516",
     "reason": "filter: not about BTS",
     "run": "2026-12-13"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-btsnewsru0_84394",
     "reason": "Singapore soundcheck: covered by tg-btsnewsru0_84404; the song list (SWIM, 2.0, FYA, Summer) is not confirmed by a second source, left out",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503333",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503334",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503336",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-koreaworld111_58530",
+    "reason": "filter: not about BTS",
     "run": "2026-12-17"
   }
 ]
