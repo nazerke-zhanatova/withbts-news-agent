@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502205",
-    "reason": "KL concert fan clip of Jin blowing a kiss: fan remark, no news fact; fan-only source and member not verifiable from the frame (rules 1, 5)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502206",
     "reason": "Suga closing speech from KL concert translated from a fan post: no official or news source; frame shows a blurred screen, Suga not verifiable (rules 1, 5)",
     "run": "2026-12-13"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "rss-Google_News_EN-CBMiWkFVX3lxTE9LT0tYeDJncU9heV9xQ0ZmWDZlekh6dkVNMXRJZzdKSi11SnVLRE40TzVlaDNuU3VIRVkyUlVWdTMxbDVjeEVoW",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503148",
     "reason": "filter: same story already looked at",
     "run": "2026-12-17"
   }
