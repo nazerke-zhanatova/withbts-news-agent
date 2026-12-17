@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502197",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502199",
     "reason": "filter: same story already looked at",
     "run": "2026-12-13"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_503155",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503157",
     "reason": "filter: same story already looked at",
     "run": "2026-12-17"
   }
