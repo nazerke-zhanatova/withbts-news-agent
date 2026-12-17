@@ -2715,5 +2715,27 @@
       "instagram": "18137807881839196",
       "threads": "17987471808136576"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_503173",
+    "time": "2026-12-17T17:02+05:00",
+    "headline": "Jin-нің OnTheLAMP Rosé-і Японияда",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/503180",
+      "https://t.me/Crazy_Koreans/503173",
+      "https://t.me/Crazy_Koreans/503185"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "thvlaa",
+      "valipa"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19703",
+      "instagram": "17876595555643817",
+      "threads": "17966626163997973"
+    }
   }
 ]
