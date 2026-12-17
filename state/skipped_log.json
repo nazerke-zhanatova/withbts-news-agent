@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502560",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502562",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502564",
     "reason": "filter: not about BTS",
     "run": "2026-12-13"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_503330",
     "reason": "Fan message to Jung Kook with a fan-filmed clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503368",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503377",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-17"
   }
 ]
