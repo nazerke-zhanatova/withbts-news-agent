@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502206",
-    "reason": "Suga closing speech from KL concert translated from a fan post: no official or news source; frame shows a blurred screen, Suga not verifiable (rules 1, 5)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502207",
-    "reason": "RM closing speech from KL concert translated from a fan post: no official or news source; frame is a blurred screen, RM not verifiable (rules 1, 5)",
-    "run": "2026-12-13"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502208",
-    "reason": "J-Hope closing speech from KL concert translated from a fan post: no official or news source; frame does not verifiably show J-Hope and no all-7 photo exists for a group digest (rules 1, 5, 12)",
-    "run": "2026-12-13"
-  },
-  {
     "id": "tg-Crazy_Koreans_502197",
     "reason": "filter: same story already looked at",
     "run": "2026-12-13"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_503148",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503149",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503154",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-17"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503155",
     "reason": "filter: same story already looked at",
     "run": "2026-12-17"
   }
