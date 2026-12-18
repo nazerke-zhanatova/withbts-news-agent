@@ -1054,3 +1054,10 @@ The batch is about the first Singapore concert (17 Dec, National Stadium, 7 pm S
 Why this matters: the concert is covered by the schedule post (digest-tg-Crazy_Koreans_503000) but not by any post about the show itself. A post on the speeches or surprise songs can go out once an official or news photo of all seven (or of the named speakers) is supplied.
 
 Not a rule issue, but a precedent to check: the 17 Dec 503173 digest used a venue image with no members and `photo_members: ["Jin"]` for a brand link. The earlier same-day run is not re-checked here.
+
+## 2026-12-18 run (candidates 503528 to 503551, Singapore concert day): 1 post queued
+
+1. **Queued:** `tg-koreaworld111_58531`, the official BIGHIT (bts_bighit X) photos from the Singapore ARIRANG concert. Cover is the group shot with all 7; carousel has the group shot, the stage shot and the stadium crowd. Needs approval only if approval_mode is on.
+2. **Still unverified, not posted:** surprise songs and member speeches from the 17 Dec show (503551). WebSearch found no coverage of the show itself. If an outlet or Weverse confirms, a post can follow with an official all-7 photo.
+3. **Not confirmed:** Jung Kook "LIFE IN LOOKS" Vogue feature (503551). WebSearch found Vogue Korea's December cover, not this feature. The New Jersey edition release on 28 Dec (503551) also found no official source. Please check before any post.
+4. **Schedule (503550):** the fan list includes ticket and presale dates (New Jersey presale 18 Dec, Melbourne, Sydney, Hong Kong, Manila, Sapporo, Tokyo). None confirmed by an official source, so nothing posted. Times in that list are MSK; the Almaty conversion is +2 hours if you want a post.
