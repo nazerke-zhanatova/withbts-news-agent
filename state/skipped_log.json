@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502714",
-    "reason": "Fan-photographer photos of the Kuala Lumpur Day-2 concert with fan commentary only; no news fact, not an official or permitted photo source; official KL concert photos already posted (tg-koreaworld111_58428) (rules 1, 5, 8, 12b)",
-    "run": "2026-12-14"
-  },
-  {
     "id": "tg-Crazy_Koreans_502716",
     "reason": "Same fan-photographer KL Day-2 photos with fan commentary, no news fact; official KL photos already posted (rules 1, 5, 8, 12b)",
     "run": "2026-12-14"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_503629",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503631",
     "reason": "filter: not about BTS",
     "run": "2026-12-18"
   }
