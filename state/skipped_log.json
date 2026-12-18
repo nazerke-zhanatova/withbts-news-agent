@@ -2498,5 +2498,55 @@
     "id": "tg-btsnewsru0_84430",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503517",
+    "reason": "Meme post from aggregator; no news fact (rule 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503518",
+    "reason": "Fan compliment on Taehyung from a fan-taken Singapore Day-1 photo; no news fact, fan photo not usable (rules 1, 5, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503521",
+    "reason": "Fan joke about Jin's concert stories with fan-made clips; no news fact, fan edits not usable (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503528",
+    "reason": "Part 2 of the same fan joke about Jin's concert stories with fan-made clips; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503535",
+    "reason": "Fan commentary on Hoseok's stage look from a fan-taken photo; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503537",
+    "reason": "Fan commentary on black-and-white fan-taken concert photos; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503543",
+    "reason": "Fan commentary on Vimin confetti moment from fan-taken photos; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503546",
+    "reason": "Fan commentary on Jung Kook's stage moment from fan-taken photos; no news fact, no official source (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503550",
+    "reason": "Fan-channel schedule list of 2026-2027 events; dates and times need an official source (rule 16), not found in this run's candidates",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503551",
+    "reason": "Fan-channel daily digest: Singapore concert and New Jersey items already posted; surprise songs/speeches and Vogue 'LIFE IN LOOKS' not confirmed by any second outlet (WebSearch found none, rule 1); Compose Coffee poster has no brand post; tourism revenue forecast is unsourced business news (rules 1, 2, 12b)",
+    "run": "2026-12-18"
   }
 ]
