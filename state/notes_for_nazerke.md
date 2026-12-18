@@ -1068,3 +1068,7 @@ All 10 candidates come from the @Crazy_Koreans aggregator. Seven are fan jokes o
 
 - **Malaysia attendance (503457, held, not posted).** The 92,000 per show figure is confirmed: The Star (15 Dec 2026, https://www.thestar.com.my/news/nation/2026/12/15/interactive-malaysia-draws-one-of-bts039-biggest-crowds-globally) and Live Nation Malaysia both say 92,000 per show at Bukit Jalil on 12 and 13 Dec. The Star says this matches the Stade de France turnout, not that it beats it. The rest of that candidate (Tear 4.4 billion and Layover 2.7 billion Spotify streams, SKOOL LUV AFFAIR 770k, a HITSDD 2 million US projection, 82 million Instagram followers, North America gross) has no second outlet, so it was left out. To post the Malaysia attendance, a photo of all 7 from the Kuala Lumpur shows is needed. The candidate's only photo is a fan-made graphic, and the Kuala Lumpur photos already posted cannot be reused.
 - **Singapore Day-1 fan photos (503433, 503440, 503446).** Official Singapore photos are already posted (tg-koreaworld111_58531). The fan-taken photos are not used (rule 5).
+
+## 2026-12-18 run (candidates tg-Crazy_Koreans_503459 to 503485, 10 items): no posts queued
+
+All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos and fan compliments about members' looks, a phone-storage joke, and one fan joke about the group. None has a news fact, and the concert is already covered by the official BIGHIT photo post (tg-koreaworld111_58531, posted today). All logged as skipped. No candidate needs your action.
