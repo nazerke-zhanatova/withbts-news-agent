@@ -1079,3 +1079,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **ARMY MADANG Singapore (tg-Crazy_Koreans_503568).** A StarNews feature reposted by the BIGHIT MUSIC account, so the source is official. Not posted because the only candidate photo is a venue shot with no BTS member, and I found no member photo for it. It may also overlap with the 16 Dec Singapore schedule post (tg-Crazy_Koreans_503000), which I could not reread in this run. Check that post before you post ARMY MADANG separately.
 - **Weverse New Jersey preview cuts (tg-koreaworld111_58535).** Seven official Weverse photos, one member per frame. The captions name no members, so I could not confirm who is pictured in each frame and did not set photo_members. Not posted. If you confirm the members, these can go out as a carousel.
 - The rest are fan photos or fan compliments, a Harper's Bazaar roundup of earlier collaborations, or Kuala Lumpur fan photos. Logged as skipped.
+
+## 2026-12-18 run, follow-up (no new posts)
+
+- **ARMY MADANG Singapore (tg-Crazy_Koreans_503568), checked against posted.json and the archive.** Not a new post. Digest tg-Crazy_Koreans_503000 (16 Dec, archived) already announced ARMY MADANG on 22-24 Dec. The official Weverse notice 41756 (HYBE) adds the venue: Cloud9 Piazza (Level 5), Jewel Changi Airport, 11:00-18:00 SGT daily, reservations through Weverse Queues. If you want a separate update post, the venue and hours are the new detail. It still needs a photo; the candidate photo shows no member.
+- **Singapore Day-1 surprise songs (tg-btsnewsru0_84420, tg-Crazy_Koreans_503552).** A second WebSearch found no setlist or outlet report for 17 Dec, so still not posted.
