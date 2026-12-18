@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58444",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502834",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502836",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502839",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502841",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502847",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502849",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502858",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
     "id": "tg-koreaworld111_58445",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-14"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_503597",
     "reason": "Fan post about new Jin photocards from the Singapore Day-1 concert: fan-taken photos with a fan-channel credit, no official or news source, and no news fact beyond a fan remark (rules 1, 5d, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503554",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503568",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503570",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503581",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503586",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-btsnewsru0_84420",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503591",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503596",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-18"
   }
 ]
