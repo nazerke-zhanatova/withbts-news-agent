@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_503580",
     "reason": "filter: not about BTS",
     "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503489",
+    "reason": "Fan-channel joke about Jin possibly acting in a Hollywood action film: speculation with no source (rules 2, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503492",
+    "reason": "Fansite photo of members sitting together with fan caption; no news fact, fan photo (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503494",
+    "reason": "Fansite photo of j-hope's gaze with fan commentary; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503495",
+    "reason": "Fan-channel note that Jung Kook sent goodnight wishes and kisses to subscribers; no official or outlet source, fan-taken material (rules 1, 2, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503501",
+    "reason": "Fansite photo roundup with fan praise; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503507",
+    "reason": "Fan commentary on a stage moment from a fansite photo; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503508",
+    "reason": "Fan commentary on Jimin's concert look from fansite photos; no news fact, the Singapore concert is already covered by official photos (rules 1, 8, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503510",
+    "reason": "Fan commentary on j-hope's stage performance from fansite photos; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503514",
+    "reason": "Fan commentary on fansite photos of V and Jung Kook; no news fact (rules 1, 12b)",
+    "run": "2026-12-18"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503516",
+    "reason": "Fan-channel transcript of a live broadcast with SUGA production remarks: date and original broadcast not confirmed, the claim is not new in the candidate, no official or second outlet (rules 1, 2)",
+    "run": "2026-12-18"
   }
 ]
