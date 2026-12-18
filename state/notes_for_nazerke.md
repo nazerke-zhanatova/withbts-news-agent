@@ -1072,3 +1072,10 @@ All 10 candidates come from the @Crazy_Koreans aggregator. Seven are fan jokes o
 ## 2026-12-18 run (candidates tg-Crazy_Koreans_503459 to 503485, 10 items): no posts queued
 
 All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos and fan compliments about members' looks, a phone-storage joke, and one fan joke about the group. None has a news fact, and the concert is already covered by the official BIGHIT photo post (tg-koreaworld111_58531, posted today). All logged as skipped. No candidate needs your action.
+
+## 2026-12-18 run (candidates tg-Crazy_Koreans_503552 to tg-Crazy_Koreans_503596, 10 items): no posts queued
+
+- **Surprise "Let Me Know" at Singapore Day-1 (tg-btsnewsru0_84420, 503552).** Only the fan channel reports it. WebSearch found no setlist or review for the 17 Dec Singapore show. Not posted. If an official or news source confirms it, it can be posted then.
+- **ARMY MADANG Singapore (tg-Crazy_Koreans_503568).** A StarNews feature reposted by the BIGHIT MUSIC account, so the source is official. Not posted because the only candidate photo is a venue shot with no BTS member, and I found no member photo for it. It may also overlap with the 16 Dec Singapore schedule post (tg-Crazy_Koreans_503000), which I could not reread in this run. Check that post before you post ARMY MADANG separately.
+- **Weverse New Jersey preview cuts (tg-koreaworld111_58535).** Seven official Weverse photos, one member per frame. The captions name no members, so I could not confirm who is pictured in each frame and did not set photo_members. Not posted. If you confirm the members, these can go out as a carousel.
+- The rest are fan photos or fan compliments, a Harper's Bazaar roundup of earlier collaborations, or Kuala Lumpur fan photos. Logged as skipped.
