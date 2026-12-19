@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503018",
-    "reason": "RM Instagram stories relay with no caption, only the member name and the word Stories; nothing can be stated beyond that stories were posted (rule 2); repeat relay of the same stories (rule 12)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "tg-Crazy_Koreans_503020",
     "reason": "RM Instagram stories relay with no caption, same as tg-Crazy_Koreans_503018 (rules 2, 12)",
     "run": "2026-12-16"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-Crazy_Koreans_504010",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504015",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503956",
+    "reason": "fan remark about ARMY enjoying the Singapore concert; no concrete news fact, aggregator text only",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503957",
+    "reason": "fan commentary on a member's outfit adjustment during a concert; no news fact, aggregator text only (rules 2, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503959",
+    "reason": "fan message to RM with no news content (rule 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503961",
+    "reason": "fan opinion on a member's physical condition from a video; not news, not an official source (rules 2, 3, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503962",
+    "reason": "fan remark on Jin and Jimin being distracted in a fan-filmed clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503968",
+    "reason": "fan fashion commentary on one of V's outfits; no source, no news fact (rules 1, 2, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503973",
+    "reason": "fan joke addressed to V with a fan-filmed clip; no news fact (rules 1, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503982",
+    "reason": "fan comment on a fan-filmed video taken very close to Jimin; private-proximity content, no news (rules 3, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503983",
+    "reason": "fan praise of Jimin's live vocals with a fan clip; opinion, no verifiable news fact (rules 1, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503985",
+    "reason": "fan joke about a fan-filmed video; no news fact (rules 1, 12b)",
     "run": "2026-12-19"
   }
 ]
