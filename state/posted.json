@@ -2777,5 +2777,25 @@
       "instagram": "18136585435830273",
       "threads": "18020670425752212"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_503673",
+    "time": "2026-12-19T15:06+05:00",
+    "headline": "V-дің 2026 жылғы образдары",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/503673",
+      "https://t.me/Crazy_Koreans/503680"
+    ],
+    "credits": [
+      "L'Officiel Singapore",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19711",
+      "instagram": "18096964286704099",
+      "threads": "18130273012905864"
+    }
   }
 ]
