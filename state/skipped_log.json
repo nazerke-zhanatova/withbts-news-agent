@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502866",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502867",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502871",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-koreaworld111_58448",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502749",
-    "reason": "aggregator digest of 13 Dec news: Japan extra dates (posted tg-koreaworld111_58423), Kuala Lumpur final concert photos (posted tg-koreaworld111_58428), speeches and member SNS items already covered (rules 8, 12a)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502750",
-    "reason": "pinned copy of tg-Crazy_Koreans_502749 (rule 11)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502756",
-    "reason": "Japan 9 extra shows already posted (tg-koreaworld111_58423, 14 Dec, from Weverse notice 41771). Remaining press details (Sapporo return, attendance estimates, Pollstar/Billboard claims) are projections or year-end claims from press; the only photo is the tour poster, already used in tg-koreaworld111_58423, so no update post (rules 2, 8, 11)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502758",
-    "reason": "fan morning greeting and mood post, no news",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502763",
-    "reason": "Code Kunst repost of a Tae story with a wordplay caption; no concrete news, personal-social repost (rule 12b)",
-    "run": "2026-12-14"
-  },
-  {
     "id": "tg-Crazy_Koreans_502764",
     "reason": "OSEN article copy on the Japan extra dates, already posted (tg-koreaworld111_58423) (rules 8, 11)",
     "run": "2026-12-14"
