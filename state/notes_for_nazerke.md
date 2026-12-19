@@ -1103,3 +1103,9 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 - All 10 are fan content from the aggregator: fan jokes and compliments about Jin, Yoongi, Taehyung and Jung Kook, fan clips with commentary, and Singapore Day-2 fan photos with no event report. Logged as skipped.
 - **RM "NORMAL" performance clip (tg-Crazy_Koreans_503884).** The only item that could be news. WebSearch for the Singapore Day-2 show (19 Dec, National Stadium) found the schedule and no setlist, review or report of RM performing NORMAL. The clip is a fan video with no official or outlet source, so it was not posted. If an official Weverse or BIGHIT MUSIC notice or two outlets report the performance, a short post can be written then.
+
+## 2026-12-19 run, fourth pass (16 candidates, tg-Crazy_Koreans_504009 to 504037, koreaworld111_58579, 58580): no posts queued
+
+- **Singapore Day-2 member speeches (504009, 504011, 504012, 504013, 504014).** Fan translations of all seven members' closing speeches. WebSearch (19 Dec) found only the 17 Dec show coverage and no report or transcript of the 19 Dec speeches. The screen frames show unidentifiable people, and no all-7 official photo was found. Not posted. A digest can go out once an official Weverse or BIGHIT MUSIC transcript, or two outlets, and an all-7 photo are available.
+- **Jin's Hwarang comment (koreaworld111_58579).** The Weverse screenshot is the only photo, and it shows a drama poster with the subject mid-wink, so it cannot be the cover. The 10-year anniversary claim is not verified. Not posted.
+- **Fan photos and comments (504017, 504027, 504037, koreaworld111_58580).** Fan concert photos, a joke, and personal advice with no news. Logged as skipped.
