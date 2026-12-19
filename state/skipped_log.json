@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58434",
-    "reason": "Jung Kook repost of a Tae story with a one-word reaction; trivial social repost, no news value, and only a screenshot (rule 3, 5)",
-    "run": "2026-12-14"
-  },
-  {
     "id": "tg-koreaworld111_58435",
     "reason": "Japan extra dates (Hypebeast Korea copy), already posted in tg-koreaworld111_58423; the attendance and record figures are press estimates and the only media is the tour poster already used (rules 2, 8, 11)",
     "run": "2026-12-14"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-koreaworld111_58570",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503669",
+    "reason": "filter: not about BTS",
     "run": "2026-12-19"
   }
 ]
