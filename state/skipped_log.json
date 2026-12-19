@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502767",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502776",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502783",
-    "reason": "fan-shot Kuala Lumpur concert photos from a fan's personal account (cr lis_lis18); fan photos are not official or news, no news fact (rules 1, 5d)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502792",
-    "reason": "part 2 of the same fan-shot Kuala Lumpur concert photo set from a fan's personal account; no news fact (rules 1, 5d)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502802",
-    "reason": "part 3 of the same fan-shot Kuala Lumpur concert photo set from a fan's personal account; no news fact (rules 1, 5d)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502812",
-    "reason": "Jung Kook repost of a Tae story with a one-word reaction; a member's trivial social repost with no news value, and the only media is a screenshot (rule 3, 5)",
-    "run": "2026-12-14"
-  },
-  {
     "id": "tg-koreaworld111_58434",
     "reason": "Jung Kook repost of a Tae story with a one-word reaction; trivial social repost, no news value, and only a screenshot (rule 3, 5)",
     "run": "2026-12-14"
@@ -2496,6 +2466,36 @@
   },
   {
     "id": "tg-Crazy_Koreans_503652",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503658",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503660",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-koreaworld111_58566",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503664",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503665",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-koreaworld111_58570",
     "reason": "filter: same story already looked at",
     "run": "2026-12-19"
   }
