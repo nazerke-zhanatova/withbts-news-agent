@@ -1,30 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMilgFBVV95cUxOT1hTa3daYl8wRXNmd1ZFMF9BRklQSnBlaVJBTGRIOGNHQ0RoMUFNclVYbU1RazVaTnZib2h0NHVDY0Q2VndLc",
-    "reason": "Middle East tour plans (second copy, Straits Times): same as above (rule 2)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMijgFBVV95cUxOby1Ya0p5NG1Na3ZwNWNEdmoyRWFWMEZVMXAwMER3a3hEOXBUdDJVMTJQd3gxb3l0QXpKME1ybDFsWW9OR1J2N",
-    "reason": "Nine Japan shows (Tempo): same news as tg-koreaworld111_58423 already posted 14 Dec (rule 8)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiW0FVX3lxTFBOWmJvYW04a1NKVkhNS1c3SFR1bG1QMlNxLUpiSlBrSW13TDA2cXVXbzhjV3R4dEFCZGlxVjFiby1ySFd1YjhMN",
-    "reason": "HYBE shares lift from tour extension (Aju Press): business and share price news (rule 3)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMilgFBVV95cUxOT1hTa3daYl8wRXNmd1ZFMF9BRklQSnBlaVJBTGRIOGNHQ0RoMUFNclVYbU1RazVaTnZib2h0NHVDY0Q2VndLc",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502990",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "tg-Crazy_Koreans_502991",
     "reason": "filter: same story already looked at",
     "run": "2026-12-16"
@@ -2497,6 +2472,81 @@
   {
     "id": "tg-Crazy_Koreans_503963",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503964",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503969",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503972",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503974",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503975",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503884",
+    "reason": "aggregator item: fan clip of RM performing NORMAL with fan comment; no official or 2-outlet confirmation of the performance found (WebSearch)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503885",
+    "reason": "fan comment on Jin's stage look, not news; no source",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503892",
+    "reason": "meme/joke about Yoongi, not news",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503894",
+    "reason": "fan joke about Jin's concert, not news",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503895",
+    "reason": "fan photo post from Singapore Day-2 with fan commentary; no official or outlet source",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503898",
+    "reason": "fan compliment about Jin, not news",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503899",
+    "reason": "fan video with fan comment (Jung Kook IDOL route), not news; fan clip",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503901",
+    "reason": "fan video repost with fan comment, not news",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503902",
+    "reason": "fan compliment and fan clip about Taehyung, not news",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503913",
+    "reason": "fan photo set from Singapore Day-2 with fan commentary; no official or outlet source",
     "run": "2026-12-19"
   }
 ]
