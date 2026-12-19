@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502870",
-    "reason": "Weverse Superfan Event HQ tour recap: the candidate says 10 winners, but the official Weverse notice (weverse.io/bts/notice/40117) says 15, so the detail conflicts (rule 2). No BTS member is in the event and the photo shows no member (rules 5, 8)",
-    "run": "2026-12-15"
-  },
-  {
     "id": "tg-Crazy_Koreans_502873",
     "reason": "CHOEAEDOL heart-voting wave: fan-run voting queue with unofficial how-to links, no official source (rules 16, 17)",
     "run": "2026-12-15"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-btsnewsru0_84459",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503686",
     "reason": "filter: not about BTS",
     "run": "2026-12-19"
   }
