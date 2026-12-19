@@ -1,15 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMiVEFVX3lxTE8zOVcySjQ5di1vM3lnV2VZNU9Pa254OG5jSkxaVFdYejc3TzNMX1gyZ0RLeW00d2FWSHN6SktEMTVKZlZUbnl6c",
-    "reason": "Rolling Stone 'Back on Top' feature: cover story from May 2026, not new, no member photo in candidate (rules 8, 5)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiT0FVX3lxTE9oS2dwMW4wbHhxSVFUYXJ0N1BHeWttQ2VFVWFMN0hXRWV3ek8yWUkzc01MVzJmendFazN0SVlZdEZub3ZvNDE3e",
-    "reason": "BTS revenue vs Beyonce / HYBE shares: business and finance news (rule 3)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "rss-Google_News_EN-CBMilgFBVV95cUxOT1hTa3daYl8wRXNmd1ZFMF9BRklQSnBlaVJBTGRIOGNHQ0RoMUFNclVYbU1RazVaTnZib2h0NHVDY0Q2VndLc",
     "reason": "Middle East tour plans (second copy, Straits Times): same as above (rule 2)",
     "run": "2026-12-16"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_503958",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503960",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503963",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-19"
   }
