@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502991",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502992",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502998",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502993",
-    "reason": "Billboard chart claim (ARIRANG #72 on Billboard 200, Love is Blind #1 Global K-Songs) from a fan channel with no chart link; WebSearch found no Billboard chart confirmation and no second outlet; no all-7 or captioned Jung Kook photo (rules 1, 2, 5, 12)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502995",
-    "reason": "Same unconfirmed Billboard Korea Global K-Songs and Digital Song Sales claim for Love is Blind as tg-Crazy_Koreans_502993; no second outlet, no captioned Jung Kook photo (rules 1, 2, 5, 12)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502997",
-    "reason": "Spotify chart positions (ARIRANG, SWIM, Love is Blind) from a fan channel; chart graphic only, no second outlet and no member photo (rules 1, 2, 5, 12)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiT0FVX3lxTE9oS2dwMW4wbHhxSVFUYXJ0N1BHeWttQ2VFVWFMN0hXRWV3ek8yWUkzc01MVzJmendFazN0SVlZdEZub3ZvNDE3e",
-    "reason": "BTS revenue vs Beyonce and HYBE shares: business and finance news (rule 3)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMijgFBVV95cUxOby1Ya0p5NG1Na3ZwNWNEdmoyRWFWMEZVMXAwMER3a3hEOXBUdDJVMTJQd3gxb3l0QXpKME1ybDFsWW9OR1J2N",
-    "reason": "Nine Japan extra shows: already posted on 14 Dec (tg-koreaworld111_58423); repeat with no new fact (rule 8)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiW0FVX3lxTFBOWmJvYW04a1NKVkhNS1c3SFR1bG1QMlNxLUpiSlBrSW13TDA2cXVXbzhjV3R4dEFCZGlxVjFiby1ySFd1YjhMN",
-    "reason": "HYBE share price after the tour extension: business and share-price news (rule 3)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMikgFBVV95cUxQY29zTDE0dUd2WlpYMHN0c0VoSVdfYms3STRScHdQN2NCZFd1TG1qdW5GUTBIdGhOSmNTY0pGcEVSZUVIM2hkV",
-    "reason": "BTS arrival in Singapore (CNA): only one outlet, WebSearch finds no arrival report and no all-7 airport photo from a permitted source; held (rules 1, 5, rule 3 exception needs all-7 airport photos)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "rss-Google_News_EN-CBMimwFBVV95cUxQeTU3QmNjSE5VU3pmZTNYM3BFWTJaVnZMQmRLVUw4MmQ1Ukg1aDJ0XzNKZXFOa0FGSWdUeWdZSEV3WGtoYUc0R",
     "reason": "Prestige Online fashion piece on concert outfits: fashion commentary, not BTS news (rule 3, rule 1)",
     "run": "2026-12-16"
