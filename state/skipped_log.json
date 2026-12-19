@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502766",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-koreaworld111_58433",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-14"
-  },
-  {
     "id": "tg-Crazy_Koreans_502767",
     "reason": "filter: same story already looked at",
     "run": "2026-12-14"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_503634",
     "reason": "Fan how-to guide for Mnet Plus MplePoints voting, not news; HMA nomination facts not confirmed by a second outlet (rules 1, 2)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503650",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503652",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-19"
   }
 ]
