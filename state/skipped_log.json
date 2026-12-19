@@ -1,80 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_502874",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502875",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502878",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502908",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502914",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502921",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-koreaworld111_58449",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502922",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502926",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502927",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502898",
-    "reason": "schedule compiled by aggregator, not verified against official ARIRANG tour notices; most dates already covered by posted tour announcements",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502899",
-    "reason": "digest of 14 Dec items, none verifiable as new: Japan 7-stadium dates already posted (14 Dec); Love is Blind 93-country iTunes claim only in one outlet (Starnews) and conflicts with TenAsia 12-country figure; Jimin 500M Spotify not confirmed (sources show 450M); Vogue Korea December issue already posted (Nov); HYBE fan tour count conflicts (15 vs 10); member SNS items have no details to write from; Singapore arrival not reported by any outlet; Golden Disc voting reminder only",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502900",
-    "reason": "duplicate repost of 502899 (pinned copy)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502873",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502876",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-15"
-  },
-  {
     "id": "tg-Crazy_Koreans_502879",
     "reason": "filter: same story already looked at",
     "run": "2026-12-15"
@@ -2496,6 +2421,81 @@
   },
   {
     "id": "tg-Crazy_Koreans_503712",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503745",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503750",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503759",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-btsnewsru0_84460",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-koreaworld111_58578",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503763",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503764",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503765",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503766",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503767",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503768",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503769",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503770",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503771",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503772",
     "reason": "filter: not about BTS",
     "run": "2026-12-19"
   }
