@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58435",
-    "reason": "Japan extra dates (Hypebeast Korea copy), already posted in tg-koreaworld111_58423; the attendance and record figures are press estimates and the only media is the tour poster already used (rules 2, 8, 11)",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502814",
-    "reason": "Melon Weekly Popularity Award for Code Kunst and Jung Kook 'Love is Blind'. The Melon graphic names two artists and does not show clearly who is pictured, so rule 5 identity check fails; no all-seven or clear Jung Kook photo found. Held, see notes",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502816",
-    "reason": "Jimin 'Set Me Free Pt.2' 500M Spotify streams: confirmed by Topstar News and Newsen (14 Dec). Not posted because no photo passes rule 5: the Topstar caption names Jimin and credits BIGHIT MUSIC but its image host (cdn.topstarnews.net) is not in photo_domains, and the candidate photo has no caption naming him. Held, see notes",
-    "run": "2026-12-14"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502817",
-    "reason": "Stylist's own post of Jung Kook Vogue Korea photos (Chanel Beauty). Not the magazine or brand account, so rule 1 confirmation fails; WebSearch found no source naming this stylist, and the Vogue Korea/Chanel shoot was already covered in November (jk-vogue-korea-graff-tokyo)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502838",
-    "reason": "Member deleted a photo from his post: speculation about why, no confirmed news (rules 2, 3)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502843",
-    "reason": "RM archive photos with art and place notes written by the fan channel. The RM post itself could not be found by WebSearch, so the claim is unconfirmed; the text is fan commentary, not news (rules 2, 6)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502860",
-    "reason": "Singapore ARIRANG merch booth hours and locations: fan-channel translation of an official-style notice. No official notice was found by WebSearch, and the booth detail is not confirmed by an outlet (rules 1, 2, 16)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502862",
-    "reason": "SWIM copyright lawsuit: legal issue, only from a producer's YouTube interview, no official statement (rules 2, 15). Lawsuit withdrawn per the interview, not confirmed elsewhere",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502864",
-    "reason": "RM repost of a Nobel poetry reading video: a member's repost of someone else's content with no BTS news; the source is only this fan channel (rules 1, 3)",
-    "run": "2026-12-15"
-  },
-  {
-    "id": "tg-koreaworld111_58447",
-    "reason": "BTS TikTok clip 'Body to Body' in Kuala Lumpur: a fan repost with no news fact or official source; the only media is a screenshot (rules 1, 5)",
-    "run": "2026-12-15"
-  },
-  {
     "id": "tg-Crazy_Koreans_502865",
     "reason": "Duplicate of tg-Crazy_Koreans_502862 (SWIM lawsuit interview), same legal issue (rules 2, 15)",
     "run": "2026-12-15"
