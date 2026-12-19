@@ -1,25 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMiyAFBVV95cUxQcGtCaEJPQkpsdFg4RkFQY2lKTXpSemczNW5QOHEtbWpiRmNxNnpvOGtza0Vrbi1QNloyZFlqZ01RNk1WMnYzT",
-    "reason": "Tokyo 7 shows at National Stadium Apr 2027: already posted 14 Dec (tg-koreaworld111_58423, Weverse notice 41771)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiV0FVX3lxTE9mTWRNVlMwaFYzbEtXUDdQT3IzMHhLbzhyWWI1MGRnRjdfUnhZNVJfMkpQV2FFMFpHeko4bE1na2x4RjVrbkZ6Y",
-    "reason": "Middle East tour plans: no confirmed dates or new announcement found by WebSearch; only early-2026 coverage (rule 2)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiuAFBVV95cUxOOThNTGhVS19MRG1ucmhCMk5yQ2JNSHk1TVhhYjFjQVFNX0stajhpeEtTbm1ia184N3lMZmRKUklmSTJpWXk2Y",
-    "reason": "RM at ILHAM Gallery (KL) during tour: single outlet, WebSearch found no report of the visit; photo does not name RM (rules 1, 5)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMimgFBVV95cUxOUHFrQ2hmM1NMdVlweDQzU0NQMl9ydVotOG1CVVctaTg1cVA1ZVhhVVRoX2NZYmpfNWxaalNqOWpqMEMtSXZHa",
-    "reason": "Japan extension, 7 shows at MUFG Stadium: same news as tg-koreaworld111_58423 already posted 14 Dec (rule 8)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "rss-Google_News_EN-CBMiVEFVX3lxTE8zOVcySjQ5di1vM3lnV2VZNU9Pa254OG5jSkxaVFdYejc3TzNMX1gyZ0RLeW00d2FWSHN6SktEMTVKZlZUbnl6c",
     "reason": "Rolling Stone 'Back on Top' feature: cover story from May 2026, not new, no member photo in candidate (rules 8, 5)",
     "run": "2026-12-16"
@@ -2496,6 +2476,26 @@
   },
   {
     "id": "tg-Crazy_Koreans_503940",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503944",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503945",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503955",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503958",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-19"
   }
