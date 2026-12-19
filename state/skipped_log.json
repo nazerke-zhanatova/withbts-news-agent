@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_503669",
     "reason": "filter: not about BTS",
     "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503635",
+    "reason": "Aggregator schedule roundup (MSK times): nearly all dates already covered by posted tour, Singapore, Jakarta, Tokyo and Golden Disc posts; the rest not checked against official notices (rules 8, 12, 16)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503636",
+    "reason": "Aggregator digest of 18 Dec items with no primary source in the candidate: NJ footage, Compose Coffee photo (no Dec 2026 report found) and The City item unverified; ARIRANG NJ shows were in August per search; HYBE chairman prosecution is legal/business news (rules 1, 2, 3, 12, 15)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503637",
+    "reason": "Repost of the same 18 Dec digest as tg-Crazy_Koreans_503636 (rules 11, 12)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-koreaworld111_58562",
+    "reason": "Condolence text repeated from bts.bighitofficial stories, event not named in the candidate; sensitive (rule 15) and no event to state without guessing. Held, see notes_for_nazerke",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-koreaworld111_58563",
+    "reason": "Duplicate of tg-koreaworld111_58562 (same condolence story) (rules 11, 15)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-koreaworld111_58564",
+    "reason": "Jimin stories repost with no text beyond a repost label; content cannot be stated (rules 2, 12b)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503647",
+    "reason": "Same bts.bighitofficial condolence update as tg-koreaworld111_58562; event unidentified, sensitive news needs an official statement with the event named (rule 15). Held, see notes_for_nazerke",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503648",
+    "reason": "Jimin repost of a bts.bighitofficial story with no stated content (rule 2)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-koreaworld111_58565",
+    "reason": "Namjoon personal tribute post to a private person, with no news fact; personal matter (rule 3)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503654",
+    "reason": "Taehyung story repost that the member deleted; no content and the deletion is speculation territory (rules 2, 3, 12b)",
+    "run": "2026-12-19"
   }
 ]
