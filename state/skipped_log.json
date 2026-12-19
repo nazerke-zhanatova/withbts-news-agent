@@ -1,35 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMimwFBVV95cUxQeTU3QmNjSE5VU3pmZTNYM3BFWTJaVnZMQmRLVUw4MmQ1Ukg1aDJ0XzNKZXFOa0FGSWdUeWdZSEV3WGtoYUc0R",
-    "reason": "Prestige Online fashion piece on concert outfits: fashion commentary, not BTS news (rule 3, rule 1)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMi0wFBVV95cUxOQ1hPOWwyZ3ZCOThWZ3pIeDk0RXhJdU5XNTExUVJnSzNHbzN6ZUczY0xleFVUc2U4NWxXT0ZBUEJWcFJ1VjU2Q",
-    "reason": "Ticketmaster extra Singapore seats: ticket availability from a news outlet, not an official ticket source (rule 16); no official notice read",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMipwFBVV95cUxPX3BNUGY0R0h4eHI3bXRiR3BRc2txNEFMQ0RJRjM4aEFXbVR5UnRfVUx3d3VHM21YWUo1VlM2cnNVeVBQaXBBV",
-    "reason": "Speculation about what members would do in Singapore (CNA lifestyle piece): not news (rules 2, 3)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_502999",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-koreaworld111_58457",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503013",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-16"
-  },
-  {
     "id": "tg-koreaworld111_58460",
     "reason": "filter: same story already looked at",
     "run": "2026-12-16"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_503913",
     "reason": "fan photo set from Singapore Day-2 with fan commentary; no official or outlet source",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503978",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503986",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503987",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503989",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503991",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-19"
+  },
+  {
+    "id": "tg-Crazy_Koreans_503996",
+    "reason": "filter: not about BTS",
     "run": "2026-12-19"
   }
 ]
