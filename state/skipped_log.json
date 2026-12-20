@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503203",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503150",
-    "reason": "product spec list of a sales package (merch/video bundle); not news, and the concert video itself is already posted",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503153",
-    "reason": "how-to instructions for a digital code product; not news",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503156",
-    "reason": "ChartMasters 168.82M sales milestone not found in a second outlet (WebSearch); unverified single-source chart claim",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503163",
-    "reason": "second Jin Instagram post with 8 photos and no caption or link; content unclear, so not posted",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-koreaworld111_58511",
-    "reason": "same 8-photo Jin Instagram post as tg-Crazy_Koreans_503163; caption unclear, not posted",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503173",
-    "reason": "fan's own visit to the Singapore fan village (fan-submitted photos and video); not an official source",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503180",
-    "reason": "OnTheLAMP Rosé restaurant collaboration: single fan-channel repost of a press release, no second outlet found (WebSearch); business/brand item",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503182",
-    "reason": "analyst estimates of Singapore tourism revenue (business news), not BTS news; the concerts are already posted",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503150",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503153",
     "reason": "filter: same story already looked at",
     "run": "2026-12-17"
