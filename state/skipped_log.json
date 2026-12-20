@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503153",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503156",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503158",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503163",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-koreaworld111_58506",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-koreaworld111_58511",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503205",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503208",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503209",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503213",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_504309",
     "reason": "Fan impression of the concert, no news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504361",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504368",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504369",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504372",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504375",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504376",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504377",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504378",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504379",
+    "reason": "filter: not about BTS",
     "run": "2026-12-20"
   }
 ]
