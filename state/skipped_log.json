@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503154",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503155",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503157",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503146",
-    "reason": "New Jersey concert video package, group version: same release as tg-Crazy_Koreans_503147 (member version), covered by that post (rule 11)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503150",
-    "reason": "Product spec sheet of the New Jersey package: same release as tg-Crazy_Koreans_503147, details used there (rule 11)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503153",
-    "reason": "How-to instructions for the New Jersey digital code (Weverse registration steps): not news, no new fact (rules 12b, 2)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503156",
-    "reason": "ChartMasters claim of 168.82M album sales passing the Bee Gees: WebSearch could not confirm the figure in any outlet, only ChartMasters estimates; the story is also a comparison with another artist (rules 1, 3, 'comparisons with other artists')",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503146",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503147",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503171",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-koreaworld111_58519",
     "reason": "filter: same story already looked at",
     "run": "2026-12-17"
@@ -2496,6 +2446,56 @@
   },
   {
     "id": "tg-Crazy_Koreans_504314",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504316",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504317",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504321",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504322",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504324",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504325",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504326",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504327",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504328",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504330",
     "reason": "filter: not about BTS",
     "run": "2026-12-20"
   }
