@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503179",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503181",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503186",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503188",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503195",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503197",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503203",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
@@ -2497,6 +2467,86 @@
   {
     "id": "tg-Crazy_Koreans_504342",
     "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504343",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504344",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504350",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504351",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504355",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504356",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84483",
+    "reason": "Fan Q&A reply with life advice: no news, original Weverse post not linked",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84484",
+    "reason": "Singapore 'Coffee' debut: no outlet or official confirmation found in two searches; clip shows one member only, no all-7 photo",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84494",
+    "reason": "Singapore 'Blood, Sweat & Tears' repeat: no confirmation found; photo shows one member only",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84504",
+    "reason": "Official Singapore day-2 photos already posted (tg-koreaworld111_58592)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-koreaworld111_58599",
+    "reason": "Fan soundcheck clip for Singapore day 3: no news, member not identifiable",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-koreaworld111_58621",
+    "reason": "j-hope soundcheck story, same type as already posted soundcheck video: no new news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84519",
+    "reason": "Instagram update contains only emojis, no content",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84535",
+    "reason": "Soundcheck song list from fan report, not confirmed; no all-7 photo",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504305",
+    "reason": "Unofficial streaming links, not allowed (rule 17)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504309",
+    "reason": "Fan impression of the concert, no news",
     "run": "2026-12-20"
   }
 ]

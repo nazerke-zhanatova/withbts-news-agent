@@ -1109,3 +1109,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **Singapore Day-2 member speeches (504009, 504011, 504012, 504013, 504014).** Fan translations of all seven members' closing speeches. WebSearch (19 Dec) found only the 17 Dec show coverage and no report or transcript of the 19 Dec speeches. The screen frames show unidentifiable people, and no all-7 official photo was found. Not posted. A digest can go out once an official Weverse or BIGHIT MUSIC transcript, or two outlets, and an all-7 photo are available.
 - **Jin's Hwarang comment (koreaworld111_58579).** The Weverse screenshot is the only photo, and it shows a drama poster with the subject mid-wink, so it cannot be the cover. The 10-year anniversary claim is not verified. Not posted.
 - **Fan photos and comments (504017, 504027, 504037, koreaworld111_58580).** Fan concert photos, a joke, and personal advice with no news. Logged as skipped.
+
+## 2026-12-20 run (10 candidates, tg-btsnewsru0_84483 to tg-Crazy_Koreans_504309): no posts queued
+
+- **Singapore day-2 setlist surprises (btsnewsru0_84484 "Coffee" debut, btsnewsru0_84494 "Blood, Sweat & Tears").** Only fan-aggregator reports. Two WebSearch passes found no outlet, review or official notice for these songs. The clips and photos show one member, not all 7, so no group photo is available. Not posted. Can go out once an official BIGHIT MUSIC or Weverse notice, two outlets, or an all-7 photo is found.
+- **Official day-2 photos (btsnewsru0_84504)** were already posted as tg-koreaworld111_58592.
