@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503117",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503062",
-    "reason": "Christmas Tree Billboard list: earlier queued post was rejected for reusing a photo (used in 501044); no fresh V photo found; rank differs between sources (29 vs 24)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "tg-Crazy_Koreans_503085",
     "reason": "Taehyung gift of a Celine charm to Hoseok: private gift between members, no brand or official confirmation (personal life)",
     "run": "2026-12-16"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_504070",
     "reason": "fan-shot concert clip and fan anecdote (lightsticks, ARMY bombs) from individual fansite accounts; no official or news source; same Singapore concert already covered with official photos (18 Dec, 20 Dec)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504177",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504178",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-20"
   }
 ]
