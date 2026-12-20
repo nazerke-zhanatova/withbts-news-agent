@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503350",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503352",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503354",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503355",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503357",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503358",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503361",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503365",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-btsnewsru0_84418",
-    "reason": "Aggregator line that BigHit published Kuala Lumpur concert photos: same news as posts already published (tg-koreaworld111_58428 on 14 Dec, tg-koreaworld111_58468 and tg-koreaworld111_58480 on 16 Dec); no new detail, and the single candidate photo is not verified as all 7 (rules 5, 8, 11). Revisit if a new official batch is announced",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503318",
-    "reason": "Fan-filmed clip with a fan comment about j-hope dancing; no news fact or official source (rules 1, 12b)",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503321",
     "reason": "Fan comment praising RM's charisma with a fan clip; no news fact (rules 1, 12b)",
     "run": "2026-12-17"
