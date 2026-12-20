@@ -2797,5 +2797,25 @@
       "instagram": "18096964286704099",
       "threads": "18130273012905864"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58592",
+    "time": "2026-12-20T06:39+05:00",
+    "headline": "ARIRANG Сингапур концертінен жаңа ресми фотолар",
+    "category": "concert",
+    "source_urls": [
+      "https://x.com/bts_bighit/status/2134307809852576034",
+      "https://t.me/koreaworld111/58592"
+    ],
+    "credits": [
+      "bts_bighit",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19713",
+      "instagram": "17915708706311271",
+      "threads": "18152164672603739"
+    }
   }
 ]

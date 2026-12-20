@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58468",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503064",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503073",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503081",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503083",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503104",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503111",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-koreaworld111_58479",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-koreaworld111_58499",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "tg-Crazy_Koreans_503113",
     "reason": "filter: same story already looked at",
     "run": "2026-12-16"
