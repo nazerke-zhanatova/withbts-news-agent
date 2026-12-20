@@ -1,20 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMijwFBVV95cUxQNDV6a2Q4Q29DSnQxRWJ3WHBFclVINnc5YngyMWVfMEJfQlY0VUZlVXZXR2c1S2ZiMWNDcThXNzZSUmV2Z1VhQ",
-    "reason": "Melbourne third date was announced 2 June 2026 (old news, resurfaced); concert dates need official source, only media found",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503105",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-koreaworld111_58480",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-16"
-  },
-  {
     "id": "tg-koreaworld111_58490",
     "reason": "filter: link already used in a post",
     "run": "2026-12-16"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_504198",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504199",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504204",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504205",
     "reason": "filter: not about BTS",
     "run": "2026-12-20"
   }
