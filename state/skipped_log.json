@@ -2498,5 +2498,10 @@
     "id": "tg-koreaworld111_58592",
     "reason": "filter: link already used in a post",
     "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504070",
+    "reason": "fan-shot concert clip and fan anecdote (lightsticks, ARMY bombs) from individual fansite accounts; no official or news source; same Singapore concert already covered with official photos (18 Dec, 20 Dec)",
+    "run": "2026-12-20"
   }
 ]
