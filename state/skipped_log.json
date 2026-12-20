@@ -1,45 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMigAFBVV95cUxQTXJiTFhpemlldUQ0b3JxNnlKMFYtbm5mRGhXWnA2eVJyNWU5cWRpaXlsRGQ5cW5mWHBJQW4xcmgwUG5XOEs3Y",
-    "reason": "Jimin 100M won donation to a South Chungcheong office: WebSearch found no current report, earlier donations were reported for other provinces; no verified Jimin photo (rules 2, 5)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiVEFVX3lxTE8zOVcySjQ5di1vM3lnV2VZNU9Pa254OG5jSkxaVFdYejc3TzNMX1gyZ0RLeW00d2FWSHN6SktEMTVKZlZUbnl6c",
-    "reason": "Headline-only Rolling Stone feature; no concrete news fact in candidate (rule 2)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiUkFVX3lxTE9XQVF2SV9zeVl3dmlnMW52ZXd1eW9qeGpTOTZfUkpSWnhZYklITEowdmVoN3RnWUl3bEZQQUM4NncyMXhmV0wwa",
-    "reason": "Same Jimin 100M won donation story as the other Jimin items; held with it (rules 2, 5, 8)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiUEFVX3lxTE5DZnN1SU5Ob045LTJPLWZ0S1c0OTIzdElHQ0VQX05OMU1RZU9FVjVScVZXWjhHRXVhcGtTc01XclRFLTNvd2Nme",
-    "reason": "Same Jimin 100M won donation story (second 'another donation' headline); held with it (rules 2, 5, 8)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMidEFVX3lxTFBVdktrNk5uX1hkTnBJMEtuMk9mNkF2ZVZhNkNLYlBtQnNpRnFvWVJLNDg2OUxGMExoQ3RTMGQ4QWE3NEdqb3lGU",
-    "reason": "Same Jimin 100M won donation story (Korea Daily headline); held with it (rules 2, 5, 8)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiiAFBVV95cUxOajVmeEFvcVh4OC02NVM2WEh1RGRINkM0RDFLX1ZiM3JMdDBYY3hBdkFoMVJlMVhieXBPbkowUEtKMEhTaTUzV",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiVEFVX3lxTFBma2pVOVJBSFhHT3BTSURkN0o1cHpELVlOV0otN05WcU9BV0Y2Z0dwOXBUdFp5RmZYbnNBWW9lTHB4M1Ytb1B1Z",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503136",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
     "id": "rss-Google_News_EN-CBMidkFVX3lxTE9jdFVtNUl6dnFWNXVaRGluYmp0YXBVRmpIWGpBOVhEMVdwREIwREg1X3hXNUxaejZld3JtZTRROFFnNV80RzNGN",
     "reason": "Jimin $73,700 donation (Kursiv copy): same Jimin donation story held in earlier runs; WebSearch found no Chungnam Office of Education donation (only Chungnam Community Chest 2024 and other provinces); no verified Jimin photo (rules 2, 5)",
     "run": "2026-12-17"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-btsnewsru0_84482",
     "reason": "Jin's Weverse reply about the Hwarang 10th anniversary: the only candidate image is a fan-account screenshot of a V poster with no usable photo of Jin (rule 5); minor news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504244",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504252",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504266",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504273",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504280",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504288",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-koreaworld111_58606",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-koreaworld111_58614",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-20"
   }
 ]
