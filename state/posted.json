@@ -2817,5 +2817,27 @@
       "instagram": "17915708706311271",
       "threads": "18152164672603739"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58596",
+    "time": "2026-12-20T15:38+05:00",
+    "headline": "BTS Channel R Radio Awards-та үш марапат алды",
+    "category": "award",
+    "source_urls": [
+      "https://x.com/channelrradio/status/2134474890782580950",
+      "https://x.com/channelrradio/status/2134478709935526103",
+      "https://x.com/channelrradio/status/2134473089039700176",
+      "https://t.me/koreaworld111/58596"
+    ],
+    "credits": [
+      "channelrradio",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19717",
+      "instagram": "18137982394813243",
+      "threads": "18103534280428511"
+    }
   }
 ]

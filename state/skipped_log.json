@@ -1,50 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMiigFBVV95cUxQTzcwd0RFY3VGdmQ1VkpsU2Jod0NmM0lXdG93dXd0V2pIbjZXUG13RnBKUldxekxRSE5SSVZ5R0l0R1Yxak9jb",
-    "reason": "HYBE quarterly results: business news (rule 3)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiUEFVX3lxTE5UbXBGYWNiSGQ1bVFrRXFvVDJ1VXU4R29WZXV1TC1zZlUxX3l3RGZrazNxSjNrMGduRmtJWUlWekh1RXJLNURtV",
-    "reason": "Billboard 200 'ninth month' claim not confirmed by a second outlet in search; chart milestone unverified (rule 1)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiW0FVX3lxTFBhQXd1U1JCdURQd2lVVGlySHVPY0pWSXRSRGplNHY4NlVZRHVLM0VvdHNPTmxRWTJKMDJzdzdkZU5pV0g3bWpEL",
-    "reason": "HYBE operating profit forecast: business news (rule 3)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiVEFVX3lxTFBvZDY5QjJvazBnZl9rUlNkWjdaS0NhQjFITlUwSXBMOWZiQkM1aExyV3JhZ2pfMUJ2dURGbng1YzhVN25pbFBfb",
-    "reason": "Weverse 'Create your own THE' item: no text or media in candidate and no matching official notice found (rules 1, 2)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503133",
-    "reason": "Schedule from a fan channel: Melbourne, Sydney, Hong Kong and Bulacan dates conflict across sources (Melbourne Feb 10 vs Feb 12-13); no official BIGHIT, HYBE or Weverse confirmation found; no all-7 photo (rules 2, 5, 16)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503134",
-    "reason": "Daily digest from a fan channel: most items already posted (Love Is Blind chart), others unverified, or personal/SNS-only (rules 3, 8, 12); no all-7 photo for group items",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503135",
-    "reason": "Duplicate of tg-Crazy_Koreans_503134 (same daily digest) (rule 11)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMi2AFBVV95cUxNV05iTkdqS2h3anNrMHJJRjhvU3dJX0I4X1RiNjJFVnl3R3NrMV9YZGtDVXhzQXMtSVp0d2RldDExazU2bmp5c",
-    "reason": "BTS first on Pollstar 2026 year-end touring chart: confirmed by Pollstar, AP and Khan, but no verified all-7 photo (Khan image is the chart graphic, no members named) (rule 5)",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMifEFVX3lxTE5INTV3cW1vLVdXODE1eWFDLWZPZGhDNVFOamhsMzVibzRBX1Z6T0dYdlpBQkljQWJza3lkWjl3V05VTjZIamxuL",
-    "reason": "Headline-only feature on Korean culture media coverage; no concrete BTS news fact in candidate (rule 2)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "rss-Google_News_EN-CBMigAFBVV95cUxQTXJiTFhpemlldUQ0b3JxNnlKMFYtbm5mRGhXWnA2eVJyNWU5cWRpaXlsRGQ5cW5mWHBJQW4xcmgwUG5XOEs3Y",
     "reason": "Jimin 100M won donation to a South Chungcheong office: WebSearch found no current report, earlier donations were reported for other provinces; no verified Jimin photo (rules 2, 5)",
     "run": "2026-12-16"
