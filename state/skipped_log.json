@@ -1,25 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMidkFVX3lxTE9jdFVtNUl6dnFWNXVaRGluYmp0YXBVRmpIWGpBOVhEMVdwREIwREg1X3hXNUxaejZld3JtZTRROFFnNV80RzNGN",
-    "reason": "Jimin $73,700 donation (Kursiv copy): same Jimin donation story held in earlier runs; WebSearch found no Chungnam Office of Education donation (only Chungnam Community Chest 2024 and other provinces); no verified Jimin photo (rules 2, 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMipwFBVV95cUxPYkhfenppS21udjJ3REZoc2czRWgwaFlFZGMyU05lb01vM2N4djFJcDhvekhXQzZtMlJIRXphSmZ2MTlmMWp0d",
-    "reason": "Jimin donation (Soompi copy): same held Jimin donation story; no second outlet confirming a Chungnam Office of Education gift and no verified Jimin photo (rules 2, 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMijgFBVV95cUxPS0JJem8wNW93NjdBM29vbGM5RHdJaUtua1VKR0JqWXl6WUpvN2R0UlRlNWg5Z2FER0QtdHJkR2ttaWJqUldGN",
-    "reason": "Jimin donation (Chosun Ilbo copy): same held Jimin donation story; province and recipient unconfirmed by WebSearch, no verified Jimin photo (rules 2, 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiUkFVX3lxTFAwWFVYRlNLaVlrdGlSTlcxRXM3X2FlM0NrMVV1cERSQzBPZUp3ekIzbURibjdGaXp5bjlnVEM3SEVIVWxpM2RkZ",
-    "reason": "Weverse BTS Media preview 'ARIRANG IN NEW JERSEY SPOT' (Weverse media item): no notice text in the candidate, WebSearch found only a July 2026 East Rutherford pickup notice and no December announcement (rules 2, 16)",
-    "run": "2026-12-17"
-  },
-  {
     "id": "rss-Google_News_EN-CBMiZ0FVX3lxTE5rMEk1dHpiS3FyZmp3dnYtQU9lTGM4T2Rrcy1jVzJETW1nWXFPTFpvVkFEaVVMaVVoQXQ2eHUzNjNDMGVDNFRlO",
     "reason": "New Jersey pre-orders 'Dec 18 11AM KST' (Complex): date not found in any official notice; WebSearch shows only a July pickup window; ticket/sale info from a single outlet (rules 2, 16)",
     "run": "2026-12-17"
@@ -2496,6 +2476,26 @@
   },
   {
     "id": "tg-koreaworld111_58614",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504300",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504303",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-koreaworld111_58622",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84509",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-20"
   }
