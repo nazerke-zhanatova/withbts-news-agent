@@ -1,55 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMiZ0FVX3lxTE5rMEk1dHpiS3FyZmp3dnYtQU9lTGM4T2Rrcy1jVzJETW1nWXFPTFpvVkFEaVVMaVVoQXQ2eHUzNjNDMGVDNFRlO",
-    "reason": "New Jersey pre-orders 'Dec 18 11AM KST' (Complex): date not found in any official notice; WebSearch shows only a July pickup window; ticket/sale info from a single outlet (rules 2, 16)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMimAFBVV95cUxPSExELVNoa3drWjhZWEZZVFhiN2NDTUdVdW5BM3VKNGV6SVhEVTZDREVFQ1JkUU00V2tFLV83VlQwUHlYZmFlX",
-    "reason": "J-Hope and V at MBS, Jungkook at Lau Pa Sat (CNA): single outlet; WebSearch found no report of these venue appearances and no member photo from a permitted source (rules 1, 2, 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMinwFBVV95cUxPd0I0YlJUQmlGZTZwWkVRRDlUNnZocmNfNWpMaWt0dFZpdzhNQ1hJQVVpSXkzVk94alZ3UWt2bEVBem1rRjF6T",
-    "reason": "Singapore ticket validity concerns (hellokpop): ticket-validity rumour from one outlet, no official ticket-site statement (rules 2, 16)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiiAFBVV95cUxPVXEyQVhhTnJuNEZuU1ZEV3FoTElEQjJMZWFKTXBtalNORVJ0Ym0wSDhzbnV1eFB0SlF4S29ZLTJnSHNLeEhBT",
-    "reason": "Middle East dates left off the final Arirang tour (IBT Australia): tour-plan report from one outlet, no official confirmation; Middle East plans already skipped on earlier runs (rules 2, 8)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiqwFBVV95cUxPdnhXV05fZ3hORVg4dTRpYzRDRmJic1FEOUdQTXpyS18xMHB0S0xKSjZmdFFudk9WT3ZBOHVDQUlaMEhGWkFIY",
-    "reason": "Singapore 'Ari-red' brand takeover (marketech APAC): marketing-industry piece about brands joining the Singapore campaign; no member news, Singapore campaign already posted (tg-Crazy_Koreans_495512) (rules 2, 8)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiWkFVX3lxTE9LT0tYeDJncU9heV9xQ0ZmWDZlekh6dkVNMXRJZzdKSi11SnVLRE40TzVlaDNuU3VIRVkyUlVWdTMxbDVjeEVoW",
-    "reason": "Weverse BTS Media Spanish-titled preview (same ARIRANG New Jersey item as above): no notice text, no December announcement found (rules 2, 16)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiUkFVX3lxTFAwWFVYRlNLaVlrdGlSTlcxRXM3X2FlM0NrMVV1cERSQzBPZUp3ekIzbURibjdGaXp5bjlnVEM3SEVIVWxpM2RkZ",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "rss-Google_News_EN-CBMiWkFVX3lxTE9LT0tYeDJncU9heV9xQ0ZmWDZlekh6dkVNMXRJZzdKSi11SnVLRE40TzVlaDNuU3VIRVkyUlVWdTMxbDVjeEVoW",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503148",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503149",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503154",
     "reason": "filter: same story already looked at",
     "run": "2026-12-17"
@@ -2497,6 +2447,56 @@
   {
     "id": "tg-btsnewsru0_84509",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84525",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504306",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504307",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504308",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504310",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504311",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504312",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84545",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504313",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504314",
+    "reason": "filter: not about BTS",
     "run": "2026-12-20"
   }
 ]
