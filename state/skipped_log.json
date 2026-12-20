@@ -1,10 +1,5 @@
 [
   {
-    "id": "rss-Google_News_EN-CBMijwFBVV95cUxQNDV6a2Q4Q29DSnQxRWJ3WHBFclVINnc5YngyMWVfMEJfQlY0VUZlVXZXR2c1S2ZiMWNDcThXNzZSUmV2Z1VhQ",
-    "reason": "third Melbourne ARIRANG date was announced on 2 June 2026, so it is not new; ticket details only from official sources (rules 8, 16)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "rss-Google_News_EN-CBMiigFBVV95cUxQTzcwd0RFY3VGdmQ1VkpsU2Jod0NmM0lXdG93dXd0V2pIbjZXUG13RnBKUldxekxRSE5SSVZ5R0l0R1Yxak9jb",
     "reason": "HYBE quarterly results: business news (rule 3)",
     "run": "2026-12-16"
@@ -2497,6 +2492,56 @@
   {
     "id": "tg-Crazy_Koreans_504233",
     "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504238",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504126",
+    "reason": "Fan-taken Singapore Day-2 photos with a photo-credit caption only; not official, and official Singapore photos are already posted (tg-koreaworld111_58592)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504156",
+    "reason": "Fan-made fancam with fan commentary; fan edit, not official or news (rules 1, 5c)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504157",
+    "reason": "Fan compilation of concert stories (part 1) with fan commentary and fan-filmed clips; no official source (rules 1, 5c)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504166",
+    "reason": "Part 2 of the same fan compilation of concert stories; no official source (rules 1, 5c)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504174",
+    "reason": "Fan-channel schedule in MSK time with several dates and presale/event items not confirmed by an official source (rule 16); the Singapore schedule was already posted",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504175",
+    "reason": "Fan daily digest: surprise songs and speech translations unconfirmed by a second outlet (rule 1); NME list and social updates have no usable verified member photo (rule 5)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504176",
+    "reason": "Pinned duplicate of tg-Crazy_Koreans_504175 (rule 11)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504183",
+    "reason": "Vogue Korea 2026 highlights reel: the only Jimin frame has the face cut off at the edge and cannot be identified 100% (rule 5); the candidate text is a personal letter translation, not news (rule 3)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-btsnewsru0_84482",
+    "reason": "Jin's Weverse reply about the Hwarang 10th anniversary: the only candidate image is a fan-account screenshot of a V poster with no usable photo of Jin (rule 5); minor news",
     "run": "2026-12-20"
   }
 ]
