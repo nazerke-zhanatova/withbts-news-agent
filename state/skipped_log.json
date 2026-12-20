@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503085",
-    "reason": "Taehyung gift of a Celine charm to Hoseok: private gift between members, no brand or official confirmation (personal life)",
-    "run": "2026-12-16"
-  },
-  {
     "id": "tg-Crazy_Koreans_503087",
     "reason": "SUGA 'Post' Kuala Lumpur part 1: fan-channel label only, no caption confirms who is pictured, no web confirmation of the post; held",
     "run": "2026-12-16"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_504178",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504187",
+    "reason": "filter: not about BTS",
     "run": "2026-12-20"
   }
 ]
