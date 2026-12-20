@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503213",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503218",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503226",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503230",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503239",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
@@ -2496,6 +2476,26 @@
   },
   {
     "id": "tg-Crazy_Koreans_504379",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504384",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504391",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504392",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504393",
     "reason": "filter: not about BTS",
     "run": "2026-12-20"
   }
