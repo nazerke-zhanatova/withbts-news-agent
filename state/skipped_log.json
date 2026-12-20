@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503265",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503283",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503284",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503183",
-    "reason": "fan report about VIP gift recipients; no news about members",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503184",
-    "reason": "fan crowd update at stadium; no news about members, no member photo",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503187",
-    "reason": "fan greeting repost; no news",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503189",
-    "reason": "summary of a fan-filmed soundcheck clip; member in it not verifiable, no official source",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503190",
-    "reason": "short quote from a fan clip without context; no official source",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503191",
-    "reason": "fan commentary on a soundcheck clip; member in it not verifiable, no official source",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-koreaworld111_58520",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-koreaworld111_58521",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
