@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58497",
-    "reason": "j-hope Instagram stories with only 'unexpectedly touching' text; no stated facts about what is shown",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-koreaworld111_58500",
-    "reason": "Same Vogue Korea 'A NEW CODE with JIN' post as Crazy_Koreans 503105; merged into tg-Crazy_Koreans_503105",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503116",
-    "reason": "Weverse notice on BTS WORLD TOUR ARIRANG IN NEW JERSEY: product type, date and price not stated; no official copy found, search shows no NJ edition. Check Weverse manually",
-    "run": "2026-12-16"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503121",
-    "reason": "Hairstylist's stories about members' hair, not official or BTS news; no fact beyond a repost",
-    "run": "2026-12-16"
-  },
-  {
     "id": "rss-Google_News_EN-CBMijwFBVV95cUxQNDV6a2Q4Q29DSnQxRWJ3WHBFclVINnc5YngyMWVfMEJfQlY0VUZlVXZXR2c1S2ZiMWNDcThXNzZSUmV2Z1VhQ",
     "reason": "Melbourne third date was announced 2 June 2026 (old news, resurfaced); concert dates need official source, only media found",
     "run": "2026-12-16"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_504099",
     "reason": "Aggregator (12b): fan admiration of stage photos with fan-taken images; no news fact, not official (rules 1, 5)",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504189",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504195",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504197",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504198",
+    "reason": "filter: not about BTS",
     "run": "2026-12-20"
   }
 ]
