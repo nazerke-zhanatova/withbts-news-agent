@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503349",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503350",
     "reason": "filter: not about BTS",
     "run": "2026-12-17"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-koreaworld111_58623",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-koreaworld111_58627",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504413",
+    "reason": "aggregator item: fan joke about a bike clip, no official or verified news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504418",
+    "reason": "aggregator item: fan clip with opinion only, no verifiable news fact",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504419",
+    "reason": "aggregator item: fan reaction, not news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504420",
+    "reason": "aggregator item: fan clip with fan comment, no verifiable news fact",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504421",
+    "reason": "aggregator item: fan clip with fan comment, no verifiable news fact",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504422",
+    "reason": "aggregator item: fan reaction to a clip, not news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504426",
+    "reason": "aggregator item: joke/meme about members, not news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504428",
+    "reason": "aggregator item: fan commentary, not news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504433",
+    "reason": "aggregator item: fan sentiment about a past concert moment, not news",
+    "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504444",
+    "reason": "aggregator item: fan report of surprise songs; WebFetch of bandwagon.asia gig report names different songs (Let Me Know, I'm Fine for 17 Dec), so the claim is unverified and no official source found",
     "run": "2026-12-20"
   }
 ]
