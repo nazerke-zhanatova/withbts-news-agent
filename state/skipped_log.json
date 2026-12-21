@@ -2498,5 +2498,45 @@
     "id": "tg-Crazy_Koreans_504628",
     "reason": "filter: not about BTS",
     "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504584",
+    "reason": "Fan-channel schedule roundup (MSK times) of 2026-2027 events: dates and times need official notices (rule 16); most dates already covered by posted tour, Singapore, Golden Disc and Jakarta posts (rules 8, 12)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504585",
+    "reason": "Aggregator daily recap of 20 Dec: Singapore Day-3 already covered by official photos; surprise songs, speech translations and Hanteo ranking not confirmed by a second outlet; member SNS updates have no stated content (rules 1, 2, 12a, 12b)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504586",
+    "reason": "Repeat of tg-Crazy_Koreans_504585 (rules 11, 12)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504604",
+    "reason": "Channel R Radio Awards 2026 wins (Best Album, Best Song, Best Group) already posted as tg-koreaworld111_58596 on 20 Dec (rule 8)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504588",
+    "reason": "HYBE MERCH MIC Drop per-member direct cam teasers (ARIRANG NJ): official, but no all-7 photo can be verified; still frames show single members not named in any caption, and Korea Herald NJ captions do not name the members (rule 5). Held, see notes_for_nazerke",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504595",
+    "reason": "bts.bighitofficial repost of the same HYBE MERCH teasers; same story as tg-Crazy_Koreans_504588, held (rules 5, 11)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-koreaworld111_58634",
+    "reason": "Weverse update of the same MIC Drop direct cam teasers; same story as tg-Crazy_Koreans_504588, held (rules 5, 11)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-koreaworld111_58635",
+    "reason": "Repeat of tg-koreaworld111_58634 (rules 11, 12)",
+    "run": "2026-12-21"
   }
 ]

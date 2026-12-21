@@ -1114,3 +1114,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 - **Singapore day-2 setlist surprises (btsnewsru0_84484 "Coffee" debut, btsnewsru0_84494 "Blood, Sweat & Tears").** Only fan-aggregator reports. Two WebSearch passes found no outlet, review or official notice for these songs. The clips and photos show one member, not all 7, so no group photo is available. Not posted. Can go out once an official BIGHIT MUSIC or Weverse notice, two outlets, or an all-7 photo is found.
 - **Official day-2 photos (btsnewsru0_84504)** were already posted as tg-koreaworld111_58592.
+
+**Run 2026-12-21**
+
+- **HYBE MERCH "MIC Drop" per-member direct cam teasers (tg-Crazy_Koreans_504588, 504595, tg-koreaworld111_58634 and 58635).** Official teasers from ARIRANG IN NEW JERSEY, with the teaser videos on t.me/Crazy_Koreans/504588. Not posted: no all-7 photo could be verified. The still frames show single members, not named in any caption, and the Korea Herald NJ captions do not name all seven. A WebSearch snippet of the Weverse Member Ver. notice (weverse.io/bts/notice/41894) mentions per-member direct cams and a 28 Dec release; not opened. Can go out as a video post once an all-7 photo is chosen.
+- **instax SQUARE 2 merch (tg-Crazy_Koreans_504602, merged with 504603) posted.** Source is the fan channel, which reports a Weverse Shop sales-start notice and a BTS JAPAN OFFICIAL post. The photo is the official product visual (Weverse Shop mark, no members pictured), so photo_members is empty. WebSearch found no second outlet, and the sale date and price are not in the candidate, so they are left out. Please check the Weverse Shop notice when it is up.
