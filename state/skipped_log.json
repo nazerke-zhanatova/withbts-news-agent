@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_504467",
     "reason": "filter: same story already looked at",
     "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504460",
+    "reason": "aggregator item: fan translation of SUGA's concert speech in Singapore; WebSearch found no official or news-media report of the 20 Dec speeches, so unverified (same as 504459)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504463",
+    "reason": "aggregator item: fan translation of RM's concert speech in Singapore; no official or news-media report found, so unverified",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504464",
+    "reason": "aggregator item: fan translation of Jin's concert speech in Singapore; no official or news-media report found, so unverified",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504465",
+    "reason": "aggregator item: fan translation of j-hope's concert speech in Singapore; no official or news-media report found, so unverified",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504466",
+    "reason": "aggregator item: fan translation of Jung Kook's concert speech in Singapore; no official or news-media report found, so unverified",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504462",
+    "reason": "aggregator item: fan report of surprise songs at the 20 Dec Singapore show; unverified, same claim as 504444 and 504445, no official or 2-outlet confirmation",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504471",
+    "reason": "aggregator item: fan photo with joke caption about a member, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504473",
+    "reason": "aggregator item: fan photo with fan comment about a member, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504478",
+    "reason": "same news as tg-Crazy_Koreans_504477 (BreadTalk joining BTS THE CITY); covered by that one post",
+    "run": "2026-12-21"
   }
 ]
