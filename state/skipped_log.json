@@ -2498,5 +2498,40 @@
     "id": "tg-Crazy_Koreans_504558",
     "reason": "filter: not about BTS",
     "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504483",
+    "reason": "fan account of a staff member's chat with Taehyung; personal interaction, unverified, no official or news source",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504484",
+    "reason": "aggregator item: fan photos and fan comment about Jung Kook's expressions, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504489",
+    "reason": "aggregator item: fan photos with fan opinion about Jimin, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504491",
+    "reason": "aggregator item: fan photos with fan opinion about Min Yoongi, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504495",
+    "reason": "aggregator item: fan joke about a challenge, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504497",
+    "reason": "aggregator item: fan photos of a member with fan comment, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504501",
+    "reason": "aggregator item: fan photo set with fan comment, not news",
+    "run": "2026-12-21"
   }
 ]
