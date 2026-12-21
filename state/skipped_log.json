@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_504488",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-20"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504445",
+    "reason": "aggregator item: fan report of surprise songs in Singapore, unverified; earlier run found gig reports naming different songs and no official or 2-outlet confirmation",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504446",
+    "reason": "aggregator item: fan clip of a member's dance, fan edit, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504447",
+    "reason": "aggregator item: fan-recorded dance challenge clip, no official source, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504449",
+    "reason": "aggregator item: fan clip with fan caption, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504450",
+    "reason": "aggregator item: fansite concert photos relayed by fan channel; no official or news-media source for the photos, and not a news fact",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504452",
+    "reason": "aggregator item: fan interpretation of a gesture toward fans, not a news fact",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504453",
+    "reason": "aggregator item: fan joke/meme about members, not news",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504454",
+    "reason": "aggregator item: fan sentiment with a fan photo, no concrete news fact",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504455",
+    "reason": "aggregator item: duplicate of tg-Crazy_Koreans_504449 (same fan clip and caption)",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504459",
+    "reason": "aggregator item: fan transcript of V's speech at the Singapore concert; WebSearch found no official or news-media report of this speech or the 73rd-performance claim, so unverified",
+    "run": "2026-12-21"
   }
 ]
