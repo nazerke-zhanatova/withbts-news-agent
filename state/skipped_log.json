@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503387",
-    "reason": "held: Jin speech translation from first Singapore concert; no identifiable member photo from a permitted source (rule 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503388",
-    "reason": "held: Suga speech translation from first Singapore concert; no identifiable member photo from a permitted source (rule 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503390",
-    "reason": "held: RM speech translation from first Singapore concert; the candidate frame does not clearly name RM (rule 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503391",
-    "reason": "held: surprise songs (Let Me Know, I'm Fine) from first Singapore concert; only a wide stadium shot with unidentifiable members, no post-show coverage found (rule 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503392",
-    "reason": "fan-filmed clip of Taehyung and Jung Kook; members not verifiable in the frame (rule 5c)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503393",
-    "reason": "held: Jung Kook speech translation from first Singapore concert; no identifiable member photo from a permitted source (rule 5)",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503382",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503387",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-17"
-  },
-  {
     "id": "tg-Crazy_Koreans_503388",
     "reason": "filter: same story already looked at",
     "run": "2026-12-17"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_504478",
     "reason": "same news as tg-Crazy_Koreans_504477 (BreadTalk joining BTS THE CITY); covered by that one post",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504460",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504463",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504464",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504465",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504466",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504477",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504478",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-21"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504479",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-21"
   }
 ]
