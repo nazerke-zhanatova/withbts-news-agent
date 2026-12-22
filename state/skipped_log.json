@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503829",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-btsnewsru0_84481",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-koreaworld111_58571",
-    "reason": "Singapore D2 soundcheck: same news as already posted j-hope soundcheck video (tg-btsnewsru0_84404); aggregator only, no new detail (rules 8, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-btsnewsru0_84470",
-    "reason": "Singapore soundcheck with setlist hints, Russian aggregator repeat of already posted soundcheck news (tg-btsnewsru0_84404); no new official detail (rules 8, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-btsnewsru0_84480",
-    "reason": "j-hope story update with no readable caption, only a clip titled Summer; content unclear, aggregator only (rules 2, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503797",
-    "reason": "fan commentary and fan edit reaction, not news (rule 12b)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503798",
-    "reason": "fan joke about a fight in a clip, fan commentary, not news (rule 12b)",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503799",
     "reason": "fan reaction post, not news (rule 12b)",
     "run": "2026-12-19"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_504943",
     "reason": "one-line unverified teaser (Kim Seokjin), no details or second source",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504990",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504991",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504996",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504997",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504998",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505007",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505008",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-22"
   }
 ]
