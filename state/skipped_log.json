@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503769",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503770",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503771",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503772",
     "reason": "filter: not about BTS",
     "run": "2026-12-19"
@@ -2497,6 +2482,71 @@
   {
     "id": "tg-Crazy_Koreans_504980",
     "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504982",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504985",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504986",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58644",
+    "reason": "no news: fan joke dialogue about a card choice",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58645",
+    "reason": "no news: fan joke dialogue about a card choice (duplicate of 58644)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-btsnewsru0_84605",
+    "reason": "body-focused fan content about a member, not news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58675",
+    "reason": "fan-shot soundcheck photos/video (credit dianesjavier), not official; no official source",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58682",
+    "reason": "member stories screenshot shows only shoes; no usable member photo or verified caption",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58683",
+    "reason": "no news: joke about a TikTok, no verifiable source",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58684",
+    "reason": "member stories repost with no caption; content not verifiable, cannot confirm who is pictured",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58685",
+    "reason": "member stories repost featuring a non-member celebrity; personal-meeting type content, no official news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58686",
+    "reason": "backstage photo with a non-member celebrity from member stories; members pictured not confirmed, personal-type content",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504943",
+    "reason": "one-line unverified teaser (Kim Seokjin), no details or second source",
     "run": "2026-12-22"
   }
 ]
