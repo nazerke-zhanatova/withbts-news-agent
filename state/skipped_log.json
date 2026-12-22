@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503568",
-    "reason": "ARMY MADANG Singapore: StarNews feature reposted by BIGHIT, but candidate photo is a venue shot with no BTS member and no all-7 or member photo available (rule 5); possible overlap with 16 Dec Singapore schedule post",
-    "run": "2026-12-18"
-  },
-  {
-    "id": "tg-koreaworld111_58535",
-    "reason": "Weverse New Jersey preview cuts: individual member shots with no name captions, so pictured members cannot be confirmed 100% (rule 5); no all-7 frame",
-    "run": "2026-12-18"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503570",
-    "reason": "Fan-captured Singapore Day-1 stills; fan photos, no official source (rules 5, 12b)",
-    "run": "2026-12-18"
-  },
-  {
     "id": "tg-Crazy_Koreans_503581",
     "reason": "Harper's Bazaar Singapore roundup of collaborations already covered in earlier posts; no new news (rule 8)",
     "run": "2026-12-18"
@@ -2497,6 +2482,56 @@
   {
     "id": "tg-Crazy_Koreans_504689",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-btsnewsru0_84609",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504714",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504718",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58644",
+    "reason": "personal chat clip between members, no news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58645",
+    "reason": "duplicate of 58644, personal chat clip",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58646",
+    "reason": "official Instagram teaser with only a guessing caption and emojis, no facts to report",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58647",
+    "reason": "São Paulo video link with no text, content not verifiable",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58648",
+    "reason": "duplicate of 58647, São Paulo video link with no text",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504660",
+    "reason": "fan channel announcement about moving to another app, not BTS news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504672",
+    "reason": "Jakarta Central Park purple lights from one fan source, no second outlet found; official Purple Jakarta program names other sites",
     "run": "2026-12-22"
   }
 ]
