@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503604",
-    "reason": "Fan-site photo repost with a fan remark, no news fact beyond fan photos (rules 5d, 12b)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-btsnewsru0_84443",
-    "reason": "BIGHIT MUSIC official Singapore Day-1 photos already posted (ARIRANG Сингапур концертінен ресми кадрлар, run 2026-12-18) (rule 8)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503607",
-    "reason": "Fan comment about a fan-taken Jung Kook photo, no news fact (rule 12b)",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-btsnewsru0_84448",
     "reason": "Jung Kook and V dancing to BESTie 'Love Options' at Singapore concert: single aggregator with a video, no second reliable outlet found (rule 1, 12)",
     "run": "2026-12-19"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_504793",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504804",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504813",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504819",
     "reason": "filter: not about BTS",
     "run": "2026-12-22"
   }
