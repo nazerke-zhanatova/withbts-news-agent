@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84448",
-    "reason": "Jung Kook and V dancing to BESTie 'Love Options' at Singapore concert: single aggregator with a video, no second reliable outlet found (rule 1, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503608",
-    "reason": "HYBE chairman prosecution probe over stock-listing case: business and legal news about the company, not member news (rules 3, 15)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-koreaworld111_58542",
-    "reason": "Fan photos of ARIRANG Singapore Day-1; official concert photos of the same show already posted (tg-koreaworld111_58531, 18 Dec), no new news (rules 8, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-koreaworld111_58552",
-    "reason": "Duplicate of tg-koreaworld111_58542: fan photos of ARIRANG Singapore Day-1, already covered by official photos (rules 8, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503610",
-    "reason": "Paid advertisement (#Реклама) for a private Japan travel blog, not BTS news (rules 1, 3)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503621",
-    "reason": "Fan-shot Singapore Day-1 concert picture, same concert already covered by official photos, no new news (rules 8, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503622",
-    "reason": "Fan commentary and fan photo of V's dance at Singapore Day-1, no new fact, concert already covered (rules 8, 12)",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503624",
     "reason": "Fan photos of V from Singapore Day-1, no new fact, concert already covered (rules 8, 12)",
     "run": "2026-12-19"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_504819",
     "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504849",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504850",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504852",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504854",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-btsnewsru0_84635",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504856",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504860",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-22"
   }
 ]
