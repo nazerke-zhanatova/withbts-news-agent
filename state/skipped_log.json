@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503624",
-    "reason": "Fan photos of V from Singapore Day-1, no new fact, concert already covered (rules 8, 12)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503630",
-    "reason": "Hanteo Music Awards 2026 nominations: only Sports Kyunghyang confirms BTS in WhosFandom voting; main-category nominations and the claimed Top 40/Top 16 status lack a second reliable outlet (rules 1, 2)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503632",
-    "reason": "Fan how-to guide for earning and spending voting tickets in the Coogoong app, not news; HMA nomination facts not confirmed by a second outlet (rules 1, 2)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503633",
-    "reason": "Fan how-to guide for WhosFan voting tickets, not news; Top 16 status not confirmed by a reliable source (rules 1, 2)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503634",
-    "reason": "Fan how-to guide for Mnet Plus MplePoints voting, not news; HMA nomination facts not confirmed by a second outlet (rules 1, 2)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503650",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503652",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503658",
     "reason": "filter: same story already looked at",
     "run": "2026-12-19"
@@ -2497,6 +2462,61 @@
   {
     "id": "tg-Crazy_Koreans_504860",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504869",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504872",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504874",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504876",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504880",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504882",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504883",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-btsnewsru0_84605",
+    "reason": "body-focused photo post, no news (objectifying, not news)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58650",
+    "reason": "link-only J-hope Instagram repost, no caption text; photos show private gatherings of other people",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-koreaworld111_58660",
+    "reason": "duplicate of 58650, link-only J-hope Instagram repost; photos show private gatherings of other people",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-btsnewsru0_84619",
+    "reason": "J-hope Instagram photo dump of private life (family birthday, third-party faces, meals), not news; aggregator item",
     "run": "2026-12-22"
   }
 ]
