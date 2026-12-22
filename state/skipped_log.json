@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503631",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-18"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503552",
-    "reason": "Fan daily digest: Singapore concert already posted; surprise songs and member speech translations not confirmed by any second outlet (WebSearch found none, rule 1)",
-    "run": "2026-12-18"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503554",
-    "reason": "Fan greeting with Kuala Lumpur Day-2 fan photos; no news fact (rules 1, 12b)",
-    "run": "2026-12-18"
-  },
-  {
     "id": "tg-Crazy_Koreans_503568",
     "reason": "ARMY MADANG Singapore: StarNews feature reposted by BIGHIT, but candidate photo is a venue shot with no BTS member and no all-7 or member photo available (rule 5); possible overlap with 16 Dec Singapore schedule post",
     "run": "2026-12-18"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_504684",
     "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504685",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504688",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504689",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-22"
   }
 ]
