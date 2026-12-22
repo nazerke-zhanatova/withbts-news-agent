@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84449",
-    "reason": "Condolences over the death of Jacky Liang: sensitive news (rule 15) and the candidate's 'all members, group account' claim conflicts with WebSearch (RM's personal Story, 9 Dec). No photo of all 7 for it. Held, see notes",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503712",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503745",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503750",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503759",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-btsnewsru0_84460",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-koreaworld111_58578",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503763",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-19"
@@ -2496,6 +2461,41 @@
   },
   {
     "id": "tg-Crazy_Koreans_504924",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504927",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504932",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504933",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504939",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504941",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504942",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504947",
     "reason": "filter: not about BTS",
     "run": "2026-12-22"
   }
