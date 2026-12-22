@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505046",
     "reason": "filter: not about BTS",
     "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504971",
+    "reason": "aggregator: fan concert photos (Singapore Day-4) with no named member, no event report, no official source",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504977",
+    "reason": "aggregator: fan joke about ARMY creativity, no news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504978",
+    "reason": "aggregator: fan-filmed dance clip with fan comment, no official source, not news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504981",
+    "reason": "aggregator: fan comment about Yoongi on stage, no news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504984",
+    "reason": "aggregator: fan comment with emoji only, no news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504987",
+    "reason": "aggregator: fan photos of a new hairstyle; WebSearch found no outlet or official report, single-source fan photos",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504994",
+    "reason": "aggregator: fan remark about surprise songs with no content, no news",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504995",
+    "reason": "aggregator: fan photo of one member performing, no news, no official source",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505001",
+    "reason": "aggregator: fan photos of one member backstage-style joke, no news, no official source",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505009",
+    "reason": "surprise song My Universe with Coldplay: single fan source; WebSearch found outlets reporting surprise songs on 17 Dec but none naming My Universe at Singapore, nothing for 22 Dec",
+    "run": "2026-12-22"
   }
 ]

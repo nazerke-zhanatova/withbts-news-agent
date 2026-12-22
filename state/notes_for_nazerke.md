@@ -1130,3 +1130,9 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 - All 10 items are fan-filmed clips or fan comments from the Crazy_Koreans aggregator, with no official source, no news detail and no all-7 photo. One item (504951) is an ARMY complaint about a member, so it was dropped under the negativity rule. The rest were logged as skipped.
 - The Singapore "today's concert" remark (504955) is only a fan comment. No official notice for a 22 Dec show was in this run, so nothing was posted. If an official BIGHIT MUSIC or Weverse notice for that show appears, it can go out with official photos.
+
+## 2026-12-22 run (11 candidates, Crazy_Koreans_504971 to 505009, Singapore Day-4): no posts queued
+
+- **"My Universe" surprise with Coldplay (tg-Crazy_Koreans_505009).** Fan-filmed clip, single source. WebSearch found reports of surprise songs at the 17 Dec opening night (The Star, Bandwagon), but none name My Universe for Singapore, and no report of the 22 Dec show was found. Not posted. Can go out as a video post if an official BIGHIT MUSIC or Weverse notice, or two outlets, confirm the song.
+- **SUGA new hairstyle (tg-Crazy_Koreans_504987).** Fan photos only. WebSearch found no 2026 report of a hairstyle change. Not posted.
+- **Fan photos, clips and comments (504971, 504977, 504978, 504981, 504984, 504994, 504995, 505001).** No news detail, no official source, or no all-7 photo. Logged as skipped.
