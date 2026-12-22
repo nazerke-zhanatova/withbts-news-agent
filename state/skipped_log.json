@@ -1,60 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58569",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-btsnewsru0_84459",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503686",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503656",
-    "reason": "Taehyung repost of a Namjoon story with no stated content (rule 2, 12b)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503662",
-    "reason": "Taehyung repost of a bts.bighitofficial story with no stated content (rule 2, 12b)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503666",
-    "reason": "Jung Kook repost of a bts.bighitofficial story with no stated content (rule 2, 12b)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503668",
-    "reason": "NME ARIRANG ranking (34th, year-end list) not confirmed: WebSearch found only the June 2026 midyear NME list; official repost covers the mention, not the rank. Held, see notes (rule 2)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503670",
-    "reason": "Starbucks BTS THE CITY collab already covered by waiting post tg-Crazy_Koreans_498271; sticker detail is minor (rule 8)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503671",
-    "reason": "Taehyung birthday display at a Bangkok mall is a fan project; no official or news confirmation (rule 1)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503672",
-    "reason": "Fan post about Singapore day-2 soundcheck with no news fact (rule 2, 12b)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503680",
-    "reason": "Part 2 of the L'Officiel Singapore V post, covered by tg-Crazy_Koreans_503673 (rule 8)",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-btsnewsru0_84449",
     "reason": "Condolences over the death of Jacky Liang: sensitive news (rule 15) and the candidate's 'all members, group account' claim conflicts with WebSearch (RM's personal Story, 9 Dec). No photo of all 7 for it. Held, see notes",
     "run": "2026-12-19"
@@ -2497,6 +2442,61 @@
   {
     "id": "tg-Crazy_Koreans_504901",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504906",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504908",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504911",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504912",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504915",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504917",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504919",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504920",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504921",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504922",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-22"
+  },
+  {
+    "id": "tg-Crazy_Koreans_504924",
+    "reason": "filter: not about BTS",
     "run": "2026-12-22"
   }
 ]
