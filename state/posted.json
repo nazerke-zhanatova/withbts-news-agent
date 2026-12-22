@@ -2882,5 +2882,44 @@
       "instagram": "17971831677211333",
       "threads": "17980395647940567"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_504661",
+    "time": "2026-12-22T15:44+05:00",
+    "headline": "BTS THE CITY: Far East Malls қосылды",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/504661"
+    ],
+    "credits": [
+      "HYBE MERCH",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19722",
+      "instagram": "18123212863797512",
+      "threads": "18124966760090801"
+    }
+  },
+  {
+    "id": "tg-Crazy_Koreans_504667",
+    "time": "2026-12-22T15:46+05:00",
+    "headline": "Jung Kook: Сингапур концерті, 20 желтоқсан",
+    "category": "concert",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/504667"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "protagonistjjk",
+      "mniani"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19724",
+      "instagram": "18156782707514722",
+      "threads": "18010732574795458"
+    }
   }
 ]
