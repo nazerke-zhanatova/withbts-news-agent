@@ -2921,5 +2921,27 @@
       "instagram": "18156782707514722",
       "threads": "18010732574795458"
     }
+  },
+  {
+    "id": "digest-tg-btsnewsru0_84601",
+    "time": "2026-12-22T18:45+05:00",
+    "headline": "RUN BTS: Бразилиядағы арнайы эпизодтар",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/btsnewsru0/84601",
+      "https://t.me/btsnewsru0/84602",
+      "https://t.me/koreaworld111/58670",
+      "https://t.me/btsnewsru0/84629"
+    ],
+    "credits": [
+      "btsnewsru0",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19727",
+      "instagram": "18088295762543717",
+      "threads": "18439735516146095"
+    }
   }
 ]
