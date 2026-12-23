@@ -1142,3 +1142,9 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **Singapore final-show speeches (505030 J-hope, 505031 all seven, 22 Dec).** Fan translations only. WebSearch on 23 Dec found coverage of the 17 Dec opening night and the schedule, but no report or transcript of the 19, 20 or 22 Dec speeches. The candidate photo is a crowd frame with members not identifiable. Not posted. If an official BIGHIT MUSIC or Weverse notice, or two outlets, confirm the speeches, a short post can follow with official photos of the speakers (rule 5).
 - **Personal speculation (505010).** Rumor about a member's private life. Dropped under rule 3.
 - **Fan clips and comments (505011, 505014, 505015, 505016, 505018, 505033, 505034).** No news detail, no official source. Logged as skipped.
+
+## 2026-12-23 run (10 candidates, Crazy_Koreans_505135 to 505164, Singapore final show 22 Dec and return to Korea): no posts queued
+
+- **Aggregator digest 505135 (and repeat 505136).** Final Singapore show is already covered by the official photo posts of 18, 20 and 23 Dec. Left after filtering: speeches and surprise songs (fan translation only, no official or two-outlet confirmation), Kaka meeting (WebSearch found no report), Japan Weverse content and Spotify chart positions (unverified), member SNS items (no content shared). Nothing verified, so no digest. Not posted.
+- **Return to Korea and airport doorsteps (505137, 505138, 505142, 505149, 505150, 505151, 505164).** Private travel and doorstep chatter. Only concert-city arrivals are news under the exception in rule 3. Logged as skipped.
+- **Fan photos of V at the Singapore show (505153).** Fan-taken photos with an emotional essay, no official source. Logged as skipped.

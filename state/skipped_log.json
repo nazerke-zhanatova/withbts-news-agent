@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505188",
     "reason": "filter: not about BTS",
     "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505136",
+    "reason": "Repeat of the same aggregator digest as tg-Crazy_Koreans_505135 (rule 12a)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505135",
+    "reason": "Aggregator digest of 22 Dec: final Singapore show already covered by posted official photo posts; speeches and surprise songs unconfirmed (fan translation only); Kaka meeting not found in WebSearch; Japan Weverse and Spotify chart items unverified; member SNS items without content (rules 2, 12c)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505137",
+    "reason": "Private travel: SUGA flying alone to Jakarta from Singapore, single fan-channel repost of Dispatch, no official source or airport photos (rule 3)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505138",
+    "reason": "Members returning home to South Korea after the concerts: not arrival in a concert city, private travel (rule 3)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505142",
+    "reason": "Airport doorstep remark with new-year greeting; no news content (rules 2, 3)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505149",
+    "reason": "Airport doorstep video exchange ('Santa V'); no news content (rule 3)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505150",
+    "reason": "Airport doorstep video of Jin with staff greeting; no news content, private travel (rule 3)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505151",
+    "reason": "Jimin Incheon Airport photos on return to Korea: private travel, not a concert city (rule 3)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505153",
+    "reason": "Fan-taken Singapore concert photos of V with an emotional fan essay; no official source or news detail beyond a concert already covered (rules 1, 5, 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505164",
+    "reason": "Jimin Incheon Airport photos with fan comment: private travel, not a concert city (rule 3)",
+    "run": "2026-12-23"
   }
 ]
