@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503982",
-    "reason": "fan comment on a fan-filmed video taken very close to Jimin; private-proximity content, no news (rules 3, 12b)",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503983",
     "reason": "fan praise of Jimin's live vocals with a fan clip; opinion, no verifiable news fact (rules 1, 12b)",
     "run": "2026-12-19"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_505143",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505158",
     "reason": "filter: not about BTS",
     "run": "2026-12-23"
   }
