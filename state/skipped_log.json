@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504178",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504187",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504071",
-    "reason": "Aggregator (12b): fan commentary about the Singapore concert with fan-taken photo; no news fact, official Singapore photos already posted (tg-koreaworld111_58592, tg-koreaworld111_58531)",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504072",
-    "reason": "Aggregator (12b): fan admiration of Taehyung and Jung Kook with fan-taken Singapore Day-2 photos credited to individual fan accounts; not official or news photos (rules 1, 5)",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504076",
-    "reason": "Aggregator (12b): fan-taken Singapore Day-2 photos of Jin with fan teaser text; no news fact, photographers are anonymous fan accounts (rules 1, 2, 5)",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504084",
-    "reason": "Same fan-taken Jin photo set as tg-Crazy_Koreans_504076 (video repost); no news fact, not official (rules 1, 5, 11)",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504085",
-    "reason": "Aggregator (12b): claim that Jin borrowed lightsticks from ARMY for Butter is a fan-channel anecdote; WebSearch found no news outlet reporting it (rule 1); clip and photo are fan-taken",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504086",
-    "reason": "Aggregator (12b): fan commentary on Jimin's charisma with fan-taken Singapore Day-2 photos; no news fact (rules 1, 5)",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504088",
-    "reason": "Aggregator (12b): fan reaction to fan-taken Min Yoongi photos; no news fact, not official (rules 1, 5)",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504091",
-    "reason": "Aggregator (12b): fan admiration of Taehyung with fan-taken photos; no news fact, not official (rules 1, 5)",
-    "run": "2026-12-20"
-  },
-  {
     "id": "tg-Crazy_Koreans_504093",
     "reason": "Aggregator (12b): fan thank-you line to Busan with fan-taken photos; no news fact, not official (rules 1, 5)",
     "run": "2026-12-20"
