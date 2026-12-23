@@ -1136,3 +1136,9 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **"My Universe" surprise with Coldplay (tg-Crazy_Koreans_505009).** Fan-filmed clip, single source. WebSearch found reports of surprise songs at the 17 Dec opening night (The Star, Bandwagon), but none name My Universe for Singapore, and no report of the 22 Dec show was found. Not posted. Can go out as a video post if an official BIGHIT MUSIC or Weverse notice, or two outlets, confirm the song.
 - **SUGA new hairstyle (tg-Crazy_Koreans_504987).** Fan photos only. WebSearch found no 2026 report of a hairstyle change. Not posted.
 - **Fan photos, clips and comments (504971, 504977, 504978, 504981, 504984, 504994, 504995, 505001).** No news detail, no official source, or no all-7 photo. Logged as skipped.
+
+## 2026-12-23 run (10 candidates, Crazy_Koreans_505010 to 505034): no posts queued
+
+- **Singapore final-show speeches (505030 J-hope, 505031 all seven, 22 Dec).** Fan translations only. WebSearch on 23 Dec found coverage of the 17 Dec opening night and the schedule, but no report or transcript of the 19, 20 or 22 Dec speeches. The candidate photo is a crowd frame with members not identifiable. Not posted. If an official BIGHIT MUSIC or Weverse notice, or two outlets, confirm the speeches, a short post can follow with official photos of the speakers (rule 5).
+- **Personal speculation (505010).** Rumor about a member's private life. Dropped under rule 3.
+- **Fan clips and comments (505011, 505014, 505015, 505016, 505018, 505033, 505034).** No news detail, no official source. Logged as skipped.

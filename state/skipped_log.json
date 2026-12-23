@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505066",
     "reason": "filter: not about BTS",
     "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505010",
+    "reason": "speculation about a member's personal life (rule 3); no official source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505011",
+    "reason": "aggregator: fan-filmed reaction clip with fan comment, no news",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505014",
+    "reason": "aggregator: fan clip of a member performing with fan comment, no news, no official source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505015",
+    "reason": "aggregator: fan-taken clip with fan comment about a Spring Day moment, no news",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505016",
+    "reason": "aggregator: fan comment on a member's New Year look, no news",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505018",
+    "reason": "aggregator: fansite video with fan commentary, not official, no news fact",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505030",
+    "reason": "aggregator: fan translation of j-hope's Singapore closing speech; WebSearch on 23 Dec found no official or news-media report of the speech (rules 1, 2); quote too long for rule 6; candidate photo is a crowd frame, not a usable photo of the speaker (rule 5)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505031",
+    "reason": "aggregator: fan translation of all members' final Singapore speeches (22 Dec); WebSearch found no official or news-media report; candidate photo is a fan frame with members not identifiable (rule 5)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505033",
+    "reason": "aggregator: ARMY-shared fan clip with fan comment, no news",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505034",
+    "reason": "aggregator: fan comment on a member's beard during the concert, no news",
+    "run": "2026-12-23"
   }
 ]
