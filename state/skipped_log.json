@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505098",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58697",
+    "reason": "repost of official bts_bighit X post (Singapore Day 4 concert photos); same official concert photos already posted this run (tg-Crazy_Koreans_505048), rule 8",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505052",
+    "reason": "aggregator: fan concert photos (Singapore Day 4), fan photographer credits only, no news detail; no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505054",
+    "reason": "reaction video from a non-BTS businessman's stories about IShowSpeed; not BTS news, personal content",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505055",
+    "reason": "aggregator: fan photos from Singapore Day 4 with a fan comment; no news detail, no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505059",
+    "reason": "aggregator: fan photos from Singapore Day 4 with a fan comment; no news detail, no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505062",
+    "reason": "aggregator: fan photo from Singapore Day 4 with a fan comment; no news detail, no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505063",
+    "reason": "aggregator: fan photos from Singapore Day 4, no news detail; no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505067",
+    "reason": "aggregator: fan photos from Singapore Day 4 with a fan joke caption; no news detail, no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-btsnewsru0_84646",
+    "reason": "claim that IShowSpeed joined BTS on stage at Singapore Day 4 not confirmed: the only IShowSpeed-BTS meeting found is a backstage meeting after the July 2026 World Cup performance; single trusted_fanbase source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-btsnewsru0_84661",
+    "reason": "New Year costume and Butter/Dynamite New Year remix claims not confirmed by any second source; the Day 4 Santa set is already covered by the official post (rule 8)",
+    "run": "2026-12-23"
   }
 ]
