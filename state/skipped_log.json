@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_505175",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505104",
+    "reason": "Fan-shot clip of a Spring Day surprise at the Singapore final show; WebSearch found no Singapore setlist or outlet report confirming it, and the clip is fan-filmed (rules 1, 5c, 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505105",
+    "reason": "Fan joke about a member's looks at a fan sign; gossip-like remark about a member's body, no news (rules 3, 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505107",
+    "reason": "Fan observation that Jimin hummed his own song during a speech; unverifiable fan impression, no official or news source (rules 1, 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505108",
+    "reason": "Members' return flight and Incheon arrival time relayed from a fan livestream notice; private travel, not a concert-city arrival (rule 3)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505110",
+    "reason": "Fan meme clip of two members at a stage costume change; no news fact (rule 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505112",
+    "reason": "Fan joke over a fan-taken Singapore Day-4 photo; no news fact, not official (rules 1, 5, 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505113",
+    "reason": "Fan-taken concert photo and clip collection from an individual fan photographer; not official or news, no news fact (rules 1, 5, 5c, 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505123",
+    "reason": "Part 2 of the same fan-taken concert photo and clip collection; not official or news (rules 1, 5, 5c, 12b)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505134",
+    "reason": "Fan-channel schedule roundup in MSK time with concert dates and events not confirmed by an official source (rule 16); same type as earlier skipped roundups",
+    "run": "2026-12-23"
   }
 ]
