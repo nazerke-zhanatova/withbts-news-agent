@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503899",
-    "reason": "fan video with fan comment (Jung Kook IDOL route), not news; fan clip",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503901",
     "reason": "fan video repost with fan comment, not news",
     "run": "2026-12-19"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_505047",
     "reason": "aggregator: fan reaction clip to a song, no news; no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505098",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
   }
 ]
