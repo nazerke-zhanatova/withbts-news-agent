@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505133",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505071",
+    "reason": "fan quiz and concert photos from individual fan accounts, no news; no official or news source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58701",
+    "reason": "TikTok link only, no text; content of the video unclear and no official or news source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505074",
+    "reason": "fan repost of a TikTok clip with a fan caption; no news; tags a private individual",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58702",
+    "reason": "TikTok link only, no text; content of the video unclear and no official or news source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505075",
+    "reason": "fan repost of a story clip with a fan caption; no news; tags a third-party account",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505077",
+    "reason": "fan concert photos with fan commentary only; no news; no official or news source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505083",
+    "reason": "fan concert photos with fan commentary only; the member is not clearly identified; no official or news source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505086",
+    "reason": "fan concert photos with fan commentary only; no news; no official or news source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505089",
+    "reason": "fan concert photos with fan commentary only; no news; no official or news source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-btsnewsru0_84668",
+    "reason": "claim of first-ever My Universe performance at Singapore day 4 from one aggregator only; two web searches found no second outlet or setlist confirming it",
+    "run": "2026-12-23"
   }
 ]
