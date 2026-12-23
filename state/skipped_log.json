@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_505034",
     "reason": "aggregator: fan comment on a member's beard during the concert, no news",
     "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58687",
+    "reason": "aggregator: fan photo of Singapore Day 4 show; same concert covered by official BTS_official post in this run (rule 12a)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58688",
+    "reason": "aggregator: fan photo of Singapore Day 4 show; same concert covered by official BTS_official post in this run (rule 12a)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58689",
+    "reason": "aggregator: fan photos and clips of Singapore Day 4 show; covered by official BTS_official post in this run (rule 12a)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58692",
+    "reason": "aggregator: fan clip of Singapore Day 4 show; covered by official BTS_official post in this run (rule 12a)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58694",
+    "reason": "aggregator: fan clip of Singapore Day 4 show; covered by official BTS_official post in this run (rule 12a)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-koreaworld111_58696",
+    "reason": "aggregator: fan sound check clip, no news detail; no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505039",
+    "reason": "aggregator: fan art with a member's comment; fan content, no official or news-media source",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505043",
+    "reason": "aggregator: fan photo of the Santa set from Singapore Day 4; covered by official BTS_official post in this run (rule 12a)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505047",
+    "reason": "aggregator: fan reaction clip to a song, no news; no official or news-media source",
+    "run": "2026-12-23"
   }
 ]
