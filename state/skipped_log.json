@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504013",
-    "reason": "fan-translated Singapore Day-2 speech (Jung Kook); no second outlet; photo frame unidentifiable (rules 1, 5)",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_504014",
     "reason": "summary of all seven fan-translated speeches; no all-7 photo that can be confirmed from a permitted source; no second outlet (rules 1, 5)",
     "run": "2026-12-19"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-btsnewsru0_84697",
     "reason": "j-hope TikTok with Andre 3000: collab not confirmed by any search, members in the frame not identifiable with certainty, no usable photo",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505175",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
   }
 ]
