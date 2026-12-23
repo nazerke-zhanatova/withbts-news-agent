@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503998",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503999",
     "reason": "filter: not about BTS",
     "run": "2026-12-19"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-btsnewsru0_84661",
     "reason": "New Year costume and Butter/Dynamite New Year remix claims not confirmed by any second source; the Day 4 Santa set is already covered by the official post (rule 8)",
+    "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505133",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
   }
 ]
