@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_503972",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503974",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503975",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503884",
-    "reason": "aggregator item: fan clip of RM performing NORMAL with fan comment; no official or 2-outlet confirmation of the performance found (WebSearch)",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503885",
-    "reason": "fan comment on Jin's stage look, not news; no source",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503892",
-    "reason": "meme/joke about Yoongi, not news",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503894",
-    "reason": "fan joke about Jin's concert, not news",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503895",
-    "reason": "fan photo post from Singapore Day-2 with fan commentary; no official or outlet source",
-    "run": "2026-12-19"
-  },
-  {
-    "id": "tg-Crazy_Koreans_503898",
-    "reason": "fan compliment about Jin, not news",
-    "run": "2026-12-19"
-  },
-  {
     "id": "tg-Crazy_Koreans_503899",
     "reason": "fan video with fan comment (Jung Kook IDOL route), not news; fan clip",
     "run": "2026-12-19"
