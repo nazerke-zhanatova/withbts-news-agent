@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_505287",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505236",
+    "reason": "fan-subbed video dialogue transcript, original source unknown, not an official or brand video",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505237",
+    "reason": "fan-subbed video dialogue transcript, original source unknown, not an official or brand video",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505238",
+    "reason": "fan-subbed video dialogue transcript, original source unknown, not an official or brand video",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505239",
+    "reason": "fan-subbed video dialogue transcript, original source unknown, not an official or brand video",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505241",
+    "reason": "user-rating site ranking (Album of the Year), not a news event from an established outlet",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505244",
+    "reason": "achievements digest: 5.8B Spotify streams and 92M subscribers not found in any outlet; comparison with other artists in text",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505247",
+    "reason": "duplicate: iShowSpeed and BTS Hooligan news already posted (tg-btsnewsru0_84720)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505248",
+    "reason": "fan-shared concert photos of one member, photographer unknown, no official news",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505250",
+    "reason": "BT21 pop-up: only one outlet found (not on the reliable list), needs a second outlet; photo has no members",
+    "run": "2026-12-24"
   }
 ]
