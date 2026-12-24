@@ -3005,5 +3005,31 @@
       "instagram": "18397291663224403",
       "threads": "17887063857629787"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_505195",
+    "time": "2026-12-24T10:16+05:00",
+    "headline": "ARIRANG Billboard 200 чартында әлі тұр",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/505195",
+      "https://t.me/Crazy_Koreans/505198",
+      "https://t.me/Crazy_Koreans/505199",
+      "https://t.me/Crazy_Koreans/505200",
+      "https://t.me/Crazy_Koreans/505201",
+      "https://t.me/Crazy_Koreans/505202"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "yesasiatop_news",
+      "valipa",
+      "Weverse"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19733",
+      "instagram": "18112753925341775",
+      "threads": "18083877887773926"
+    }
   }
 ]
