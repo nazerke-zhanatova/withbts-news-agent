@@ -2498,5 +2498,25 @@
     "id": "tg-Crazy_Koreans_505219",
     "reason": "filter: not about BTS",
     "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505193",
+    "reason": "IShowSpeed vlog teaser: BTS appearance unconfirmed (source says 'we do not know'); Hooligan post already covers the IShowSpeed link",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505194",
+    "reason": "channel announcement (move to MAX), not BTS news",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505196",
+    "reason": "consumer-group complaint and possible lawsuit against local organizer over Bangkok screen fault; no member news, negative tone",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505197",
+    "reason": "repost of 505193 (IShowSpeed vlog teaser), duplicate",
+    "run": "2026-12-24"
   }
 ]
