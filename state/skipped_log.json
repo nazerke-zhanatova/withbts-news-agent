@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_505203",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505183",
+    "reason": "Étrangers à Paris exhibition confirmed by several outlets, but the RM link (his story text, painting from his collection, Felix audio guide) was not found in search; no RM photo for this news (rules 1, 2, 5)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505184",
+    "reason": "Billboard chart figures do not match search (search: 72nd on Billboard 200, 38th week; candidate: 81st, 39th week); chart news has no all-7 photo (rules 2, 5)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-btsnewsru0_84710",
+    "reason": "Return to Korea and one member's flight to Jakarta: private travel of one member, no all-7 arrival photos (rule 3)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505185",
+    "reason": "Official TikTok update confirming the IShowSpeed clip: merged into queue/tg-btsnewsru0_84720.json (rule 11)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505186",
+    "reason": "1.5B Spotify milestone for Like Crazy not confirmed: Aug 2026 report says 1.47B, only one outlet (Sports Kyunghyang) for the 1.5B claim (rules 1, 2)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505187",
+    "reason": "Spotify Korea weekly chart positions for 4-10 Dec: stale, minor chart data (rule 12b)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505189",
+    "reason": "Jakarta city decorations and welcome messages: fan-filmed, no official source or second outlet (rule 1)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505190",
+    "reason": "Paid travel company advertisement (#Реклама), not BTS news",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505191",
+    "reason": "Producer Code Kunst reposting fan clips of Love Is Blind live: no official news, fan clips (rules 3, 12b)",
+    "run": "2026-12-24"
   }
 ]
