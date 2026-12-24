@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505264",
     "reason": "filter: same story already looked at",
     "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505226",
+    "reason": "aggregator: fan-subtitled soundcheck banter clip, no official source or news (rules 1, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505227",
+    "reason": "aggregator: fan-subtitled soundcheck banter clip, no official source or news (rules 1, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505228",
+    "reason": "aggregator: fan-subtitled backstage snack chatter, private/meme content, no news (rules 3, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505229",
+    "reason": "aggregator: fan remark about members drinking between concert segments, private moment, no news (rules 3, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505230",
+    "reason": "aggregator: fan commentary on a stage moment, no news, no official source (rule 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505231",
+    "reason": "aggregator: group photo with no date, city or official source; fan repost, no news text (rules 1, 2, 5, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505232",
+    "reason": "aggregator: fan meme about honorifics, no news (rule 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505233",
+    "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news (rules 1, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505234",
+    "reason": "aggregator: members returning to hotel and eating, private schedule and place (rule 3)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505235",
+    "reason": "aggregator: backstage rest moment and fan commentary, private, no news (rules 3, 12)",
+    "run": "2026-12-24"
   }
 ]
