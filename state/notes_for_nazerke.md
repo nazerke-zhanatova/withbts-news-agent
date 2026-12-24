@@ -1153,3 +1153,10 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 1. **Queued: BTS and iShowSpeed "Hooligan" TikTok (tg-btsnewsru0_84720, queue/tg-btsnewsru0_84720.json).** The official bts_official_bighit TikTok update (Crazy_Koreans_505185) confirms the joint clip, which yesterday's run could not confirm. Cover is frame _0 (seven BTS members and iShowSpeed, no closed eyes, image_credit bts_official_bighit). The Telegram post has three videos and I could not tell which one is the TikTok clip, so the post uses the still instead of a video. If you want the clip, set tg_video_from to https://t.me/btsnewsru0/84720 once you confirm which video is right. Please check that the cover really shows all seven members, since I matched them by eye.
 2. **Skipped:** Étrangers à Paris exhibition (505183). The exhibition is confirmed, but the RM link is not in search. Jimin "Like Crazy" 1.5B (505186): the only source is one outlet and the August 2026 count was 1.47B. Billboard week 39 (505184): figures do not match search. The rest are logged in state/skipped_log.json.
+
+## 2026-12-24 run (10 candidates, Crazy_Koreans_505236 to 505252, 23 Dec): no posts queued
+
+- **Achievements digest (505244).** WebSearch confirms the 5 billion Spotify milestone for ARIRANG (BIGHIT MUSIC, 14 Oct) but not the 5.8 billion figure, the "fastest to 5.8B" claim, or Love is Blind on Billboard Korea Global K-Songs. Only Digital Song Sales and iTunes results were found. Dropped as unverified.
+- **BT21 10th anniversary LOVE HOUSE pop-up (505250).** Two outlets (insight.co.kr, 17 Dec; merahputih.com) report the pop-up and the original drawings by members. The only candidate photo is a BT21 shop wall with a Hankyung watermark and no members, so no all-member or member photo was usable. Not posted. A post can follow if an official BIGHIT MUSIC or IPX photo with the members shows up.
+- **Fan-subtitled member clips (505236, 505237, 505238, 505239).** Original source unknown, so not posted. Logged as skipped.
+- **Airport look (505252).** Private travel and fashion commentary, no news event. Logged as skipped.
