@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504307",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504308",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-20"
-  },
-  {
     "id": "tg-Crazy_Koreans_504310",
     "reason": "filter: not about BTS",
     "run": "2026-12-20"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_505225",
     "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505251",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505264",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-24"
   }
 ]
