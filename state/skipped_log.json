@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505294",
     "reason": "filter: not about BTS",
     "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505259",
+    "reason": "Aggregator (12b): HYBE performance director and choreographer posting Be Mine choreography; no second outlet found for the new post, not from the posting account itself, and the Be Mine choreography was already public in Sept 2026 (rules 1, 8, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505260",
+    "reason": "Aggregator (12b): MTV account quote is opinion, not its own work with a member; the US vinyl record was reported in March 2026 (Rolling Stone, NPR), so no new news (rules 1, 8)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505261",
+    "reason": "Fan-channel schedule roundup (MSK times): dates need official notices (rule 16); most events already covered by earlier posts (rules 8, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505262",
+    "reason": "Aggregator (12b) daily recap: Singapore return and SNS updates have no concrete news, Like Crazy 1.5B streams not confirmed (latest found: 1.47B in Aug 2026), AOTY nominations unverified, Bangkok screen lawsuit is negative/legal (rules 2, 3, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505263",
+    "reason": "Repeat of tg-Crazy_Koreans_505262 (rules 11, 12)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505266",
+    "reason": "IShowSpeed SWIM joint video: no second outlet or official source found; an influencer's personal account is not a brand or official source (rule 1)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505267",
+    "reason": "IShowSpeed Singapore vlog: the Hooligan appearance is already covered by tg-btsnewsru0_84720 (rule 8)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505268",
+    "reason": "Translated dialogue from an IShowSpeed vlog relayed by a fan channel: not official, quotes unverified (rules 1, 2)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505269",
+    "reason": "Fan commentary on an IShowSpeed clip, no concrete news (rule 12b)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505273",
+    "reason": "Fan reaction to an IShowSpeed clip, no concrete news (rule 12b)",
+    "run": "2026-12-24"
   }
 ]
