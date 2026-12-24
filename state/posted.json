@@ -3031,5 +3031,24 @@
       "instagram": "18112753925341775",
       "threads": "18083877887773926"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_505242",
+    "time": "2026-12-24T22:18+05:00",
+    "headline": "Jimin: KGMA қазан айының үздік артисі",
+    "category": "award",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/505242"
+    ],
+    "credits": [
+      "coogoong",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19734",
+      "instagram": "18113357348260550",
+      "threads": "18087613583345192"
+    }
   }
 ]
