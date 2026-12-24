@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504252",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504266",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504273",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-20"
-  },
-  {
     "id": "tg-Crazy_Koreans_504280",
     "reason": "filter: same story already looked at",
     "run": "2026-12-20"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_505213",
     "reason": "aggregator: fan-subtitled banter clip about members' private daily habits, no official source or news",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505240",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505245",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505246",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-24"
   }
 ]
