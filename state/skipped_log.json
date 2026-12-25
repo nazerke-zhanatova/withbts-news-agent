@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505593",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505562",
+    "reason": "BTS in São Paulo EP.1 on BANGTANTV (confirmed by Korea Times and a second outlet): held, no verified photo of all 7 members for this group news (rule 5); Korea Times photo is BigHit-credited but members are not named. Retry with an all-7 official photo",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-koreaworld111_58809",
+    "reason": "same BTS in São Paulo EP.1 link as tg-Crazy_Koreans_505562, held for the same photo reason (rule 5); repeat (rule 11)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505564",
+    "reason": "Run BTS episode clip (Namjoon asks who is best player): part of the same held São Paulo EP.1 digest, no all-7 photo (rules 5, 12)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505565",
+    "reason": "fan comment on the Run BTS episode, no news fact (rule 12b)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505566",
+    "reason": "fan joke about ball control with a clip, no news fact (rule 12b)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505567",
+    "reason": "BTS meeting Kaka in the São Paulo episode: same held digest as tg-Crazy_Koreans_505562, no all-7 photo (rules 5, 12)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505568",
+    "reason": "V's remark from the São Paulo episode clip: same held digest, no all-7 photo; clip-level detail only (rules 5, 12)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505569",
+    "reason": "V's remark about j-hope and football in the São Paulo episode clip: same held digest, no all-7 photo (rules 5, 12)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505570",
+    "reason": "j-hope and V marseille turn moment in the São Paulo episode clip: same held digest, no all-7 photo (rules 5, 12)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505571",
+    "reason": "Jung Kook entrance joke in the São Paulo episode clip: same held digest, no all-7 photo (rules 5, 12)",
+    "run": "2026-12-25"
   }
 ]

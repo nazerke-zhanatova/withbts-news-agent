@@ -1168,3 +1168,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **OnTheLAMP photo of Jin (505424).** Brand account (OnTheLAMP, Jini's Lamp rice wine). WebSearch found the 3 Dec StarNews report on the rice wine award and the Rosé edition, which is the campaign already posted on 17 Dec. This is one more photo from the same campaign, so not posted. A new product or event from the brand would be a new post.
 - **IShowSpeed "SWIM" dance (btsnewsru0 84727).** WebSearch found the 22 Dec surprise opening with IShowSpeed and a Hooligan dance challenge (already posted as tg-btsnewsru0_84720). No outlet mentions a SWIM dance, so not posted.
 - **Park Hyung-sik cover of V's "Christmas Tree" (koreaworld111 58752)**, the vague emoji post (58712) and the Jakarta live-viewing promo (58713) were skipped earlier today; no change.
+
+## 2026-12-25 evening run (10 candidates, tg-Crazy_Koreans_505562 to 505571 and tg-koreaworld111_58809): no posts queued
+
+- **BTS in São Paulo EP.1 (Crazy_Koreans 505562, koreaworld111 58809)** is real: the Korea Times (22 Dec) says the Run BTS 2.0 São Paulo episodes premiere on BANGTANTV on Friday 25 Dec at 8 p.m. KST (15:00 Almaty), with Kaká. It is held, not posted: the only photo in the candidate shows Jin, Kaká and Jung Kook, and the Korea Times photo ("Courtesy of BigHit Music") does not name the members. Group news needs a photo of all 7 (rule 5). **To post it:** send an official all-7 photo, or approve, and a post can follow.
+- The clip-level items (505564–505571) were held with it. They are fan-channel translations of single clips, not posted on their own.
