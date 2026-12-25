@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504509",
-    "reason": "aggregator item: fan-taken Singapore Day-3 photo with fan remark about the members' looks; no news fact, not official (rules 1, 5, 12b)",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504511",
     "reason": "aggregator item: thanks to fansites for member photos, fan commentary only; no news fact (rules 1, 12b)",
     "run": "2026-12-21"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_505581",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505582",
     "reason": "filter: not about BTS",
     "run": "2026-12-25"
   }
