@@ -2498,5 +2498,20 @@
     "id": "tg-Crazy_Koreans_505337",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505293",
+    "reason": "Official bts_official_bighit TikTok holiday clip, but the only text is 'holiday gift' and the still frame is too small to confirm which members are in it (rule 5, rule 2)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505302",
+    "reason": "In The SOOP 2 closing from 2027 only via fan repost and a travel agency reply; WebSearch found no closure announcement or second outlet (rules 1, 2)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505307",
+    "reason": "Official bts_official_bighit TikTok holiday clip, no text beyond the caption; the still frame is too small to confirm which members are in it (rule 5, rule 2)",
+    "run": "2026-12-25"
   }
 ]
