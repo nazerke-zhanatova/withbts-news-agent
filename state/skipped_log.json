@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504450",
-    "reason": "aggregator item: fansite concert photos relayed by fan channel; no official or news-media source for the photos, and not a news fact",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504452",
-    "reason": "aggregator item: fan interpretation of a gesture toward fans, not a news fact",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504453",
-    "reason": "aggregator item: fan joke/meme about members, not news",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504454",
     "reason": "aggregator item: fan sentiment with a fan photo, no concrete news fact",
     "run": "2026-12-21"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_505483",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505485",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505487",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-koreaworld111_58789",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-25"
   }
 ]
