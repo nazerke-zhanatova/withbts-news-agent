@@ -1,0 +1,30 @@
+{
+  "id": "bts-jakarta-departure-1225",
+  "category": "concert",
+  "source_tier": "news_media",
+  "publish_after": "2026-12-25T00:00:00+00:00",
+  "source_urls": [
+    "https://www.instagram.com/reel/DhXK-Y_iK68/",
+    "https://www.starnewskorea.com/music/2026/12/25/2026122515220321014",
+    "https://www.medcom.id/hiburan/konserphoria/3NOxQP2b-otw-jakarta-bts-berangkat-dari-korea-selatan-untuk-konser-arirang-di-gbk",
+    "https://t.me/Crazy_Koreans/505137"
+  ],
+  "credits": ["kpopit_official"],
+  "video_file": "media/1568548842555843092.MP4",
+  "image": null,
+  "image_url": null,
+  "image_credit": "kpopit_official",
+  "photo_members": ["RM", "Jin", "j-hope", "Jimin", "V", "Jung Kook"],
+  "carousel": [],
+  "carousel_urls": [],
+  "card": {
+    "tag": "ТУР",
+    "headline": "BTS Джакартаға ұшты",
+    "subline": "ARIRANG концерттері: 26, 27 және 29 желтоқсан"
+  },
+  "telegram": "BTS Джакартаға жол тартты ✈️💜\n\nБүгін, 25 желтоқсанда RM, Jin, j-hope, Jimin, V және Jung Kook Инчхон әуежайынан Индонезияға ұшты. Ал SUGA, Dispatch тілшісінің айтуынша, Джакартаға Сингапурден тікелей барады.\n\nARIRANG әлемдік турының Джакартадағы концерттері 26, 27 және 29 желтоқсанда Gelora Bung Karno стадионында өтеді.\n\nМемберлерге сәт сапар тілейміз!\n\nARMY, бүгінгі әуежай образдарының қайсысы ұнады?",
+  "instagram": "BTS Джакартаға жол тартты ✈️💜\n\nБүгін, 25 желтоқсанда RM, Jin, j-hope, Jimin, V және Jung Kook Инчхон әуежайынан Индонезияға ұшты. Ал SUGA, Dispatch тілшісінің айтуынша, Джакартаға Сингапурден тікелей барады.\n\nARIRANG әлемдік турының Джакартадағы концерттері 26, 27 және 29 желтоқсанда Gelora Bung Karno стадионында өтеді.\n\nМемберлерге сәт сапар тілейміз!\n\nARMY, бүгінгі әуежай образдарының қайсысы ұнады?",
+  "threads": "BTS Джакартаға жол тартты ✈️💜 Бүгін RM, Jin, j-hope, Jimin, V және Jung Kook Инчхоннан ұшты. ARIRANG концерттері 26, 27 және 29 желтоқсанда өтеді. ARMY, кімнің әуежай образы ұнады?",
+  "x": "BTS Джакартаға жол тартты ✈️💜 ARMY, кімнің әуежай образы ұнады?",
+  "only_platforms": ["telegram", "instagram", "threads"]
+}
