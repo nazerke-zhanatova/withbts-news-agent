@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504354",
-    "reason": "fan channel announcement about moving to another messenger, not BTS news",
-    "run": "2026-12-20"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504412",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-20"
-  },
-  {
     "id": "tg-Crazy_Koreans_504414",
     "reason": "filter: not about BTS",
     "run": "2026-12-20"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_505307",
     "reason": "Official bts_official_bighit TikTok holiday clip, no text beyond the caption; the still frame is too small to confirm which members are in it (rule 5, rule 2)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505342",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505347",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-25"
   }
 ]
