@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504511",
-    "reason": "aggregator item: thanks to fansites for member photos, fan commentary only; no news fact (rules 1, 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504513",
-    "reason": "aggregator item: fan joke over Singapore Day-3 photos; no news fact (rule 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504515",
-    "reason": "aggregator item: fan opinion about fansite group photos from Singapore Day-3; no news fact, fan-taken photos (rules 1, 5, 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504518",
-    "reason": "aggregator item: fan compliment on a gesture and look in fan-taken Singapore Day-3 photos; no news fact (rules 1, 5, 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504520",
-    "reason": "aggregator item: fan praise of fan-taken Singapore Day-3 photos; no news fact (rules 1, 5, 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504524",
-    "reason": "aggregator item: fan remark on a quiet moment in fan-taken Singapore Day-3 photos; no news fact (rules 1, 5, 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504527",
-    "reason": "aggregator item: fan comment on cinematic fan-taken Singapore Day-3 photos; no news fact (rules 1, 5, 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504529",
-    "reason": "aggregator item: fan comment on a member's look in fan-taken Singapore Day-3 photos; no news fact (rules 1, 5, 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504531",
-    "reason": "aggregator item: fan joke with fan-taken Singapore Day-3 photos; no news fact (rule 12b)",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-koreaworld111_58642",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-21"
