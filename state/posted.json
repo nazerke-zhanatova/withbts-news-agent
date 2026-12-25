@@ -3091,5 +3091,26 @@
       "instagram": "18011521650040995",
       "threads": "18178218010462178"
     }
+  },
+  {
+    "id": "bts-jakarta-departure-1225",
+    "time": "2026-12-25T14:01+05:00",
+    "headline": "BTS Джакартаға ұшты",
+    "category": "concert",
+    "source_urls": [
+      "https://www.instagram.com/reel/DhXK-Y_iK68/",
+      "https://www.starnewskorea.com/music/2026/12/25/2026122515220321014",
+      "https://www.medcom.id/hiburan/konserphoria/3NOxQP2b-otw-jakarta-bts-berangkat-dari-korea-selatan-untuk-konser-arirang-di-gbk",
+      "https://t.me/Crazy_Koreans/505137"
+    ],
+    "credits": [
+      "kpopit_official"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19740",
+      "instagram": "18385402054209932",
+      "threads": "17910794169350980"
+    }
   }
 ]
