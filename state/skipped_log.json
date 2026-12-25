@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504495",
-    "reason": "aggregator item: fan joke about a challenge, not news",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504497",
-    "reason": "aggregator item: fan photos of a member with fan comment, not news",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504501",
-    "reason": "aggregator item: fan photo set with fan comment, not news",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504587",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504509",
     "reason": "aggregator item: fan-taken Singapore Day-3 photo with fan remark about the members' looks; no news fact, not official (rules 1, 5, 12b)",
     "run": "2026-12-21"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_505499",
     "reason": "airport interview clip (gloves joke); no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505574",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505577",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505580",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505581",
+    "reason": "filter: not about BTS",
     "run": "2026-12-25"
   }
 ]
