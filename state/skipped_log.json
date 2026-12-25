@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504478",
-    "reason": "same news as tg-Crazy_Koreans_504477 (BreadTalk joining BTS THE CITY); covered by that one post",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504460",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504463",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504464",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504465",
     "reason": "filter: same story already looked at",
     "run": "2026-12-21"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_505454",
     "reason": "V airport outfit photos (personal travel content); departure already posted, no new news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505536",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505553",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-koreaworld111_58807",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505554",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-25"
   }
 ]
