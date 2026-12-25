@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504455",
-    "reason": "aggregator item: duplicate of tg-Crazy_Koreans_504449 (same fan clip and caption)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504459",
-    "reason": "aggregator item: fan transcript of V's speech at the Singapore concert; WebSearch found no official or news-media report of this speech or the 73rd-performance claim, so unverified",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504467",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504460",
     "reason": "aggregator item: fan translation of SUGA's concert speech in Singapore; WebSearch found no official or news-media report of the 20 Dec speeches, so unverified (same as 504459)",
     "run": "2026-12-21"
@@ -2497,6 +2482,61 @@
   {
     "id": "tg-koreaworld111_58791",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505504",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505526",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505532",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-btsnewsru0_84730",
+    "reason": "aggregator item: IShowSpeed backstage video, no 2nd reliable outlet; overlaps already posted Singapore IShowSpeed news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-btsnewsru0_84750",
+    "reason": "member Stories screenshots from a fan account (uarmyhope), no caption content, private home scene; not usable news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505433",
+    "reason": "airport/reporter greeting clip; departure for Jakarta already posted (bts-jakarta-departure-1225), no new news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505434",
+    "reason": "Jin-only airport photos; departure already posted with all 7; personal travel content, no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505440",
+    "reason": "airport chat clip, birthday greeting only; no official birthday news; already covered departure",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505448",
+    "reason": "airport greeting clip, single member, no new news beyond posted departure",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505449",
+    "reason": "airport greeting clip, single member, no new news beyond posted departure",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505454",
+    "reason": "V airport outfit photos (personal travel content); departure already posted, no new news",
     "run": "2026-12-25"
   }
 ]
