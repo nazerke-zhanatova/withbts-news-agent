@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505554",
     "reason": "filter: same story already looked at",
     "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505457",
+    "reason": "airport interview greeting clip (Namjoon, Christmas wishes); no official news, personal travel content",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505458",
+    "reason": "Jin airport photos at Incheon, personal travel content; no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505464",
+    "reason": "V airport interview clip (hat chat); no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505465",
+    "reason": "Jimin airport photos (hair color comment); personal travel content, no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505468",
+    "reason": "claims Herald Muse Korea account update with Jin, but fan repost has no link and WebSearch found no Herald Muse Jin pictorial; only photo is an airport still; unverified, no second outlet",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505469",
+    "reason": "airport interview clip (Namjoon, Pokemon GO remark); no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505470",
+    "reason": "V airport photos from fan account, personal travel content; no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505489",
+    "reason": "V airport photos (styling comment), personal travel content; no official news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505498",
+    "reason": "airport interview clip (Hoseok, season greetings, Louis Vuitton Instagram gift remark); no official news, gift mention only",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505499",
+    "reason": "airport interview clip (gloves joke); no official news",
+    "run": "2026-12-25"
   }
 ]
