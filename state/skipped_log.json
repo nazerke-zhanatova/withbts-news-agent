@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_505324",
     "reason": "filter: not about BTS",
     "run": "2026-12-24"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505274",
+    "reason": "Aggregator (12b): fan video of a concert view spot; no news, location claim unverified, no official or second-outlet source",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505276",
+    "reason": "Aggregator (12b): fan anecdote about a tattoo with a non-member; personal, unverified, no news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505277",
+    "reason": "Aggregator (12b): meme/joke post, not news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505279",
+    "reason": "Aggregator (12b): fan joke about a member, not news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505280",
+    "reason": "Aggregator (12b): fan Christmas greeting with fan-account photos, no news",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505288",
+    "reason": "Aggregator (12b): fan-made Army bomb installation in Jakarta; not official, no second reliable outlet found (rule 1)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-koreaworld111_58709",
+    "reason": "Aggregator (12b): holiday promo asking for likes, reposts and comments; no clear news, engagement bait",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505289",
+    "reason": "PUMA ambassador poll and speculation from a brand account; no announcement, rumor-level (rule 3)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505290",
+    "reason": "ELLE Korea year-end feature only via fan repost without link; original not found, no second outlet confirms a new publication; quotes are from older interviews (rules 1, 2)",
+    "run": "2026-12-25"
   }
 ]
