@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58642",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-koreaworld111_58643",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504609",
     "reason": "filter: not about BTS",
     "run": "2026-12-21"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-koreaworld111_58798",
     "reason": "same SUGA Singapore Instagram post as tg-Crazy_Koreans_505544: caption and member identity of all slides not verifiable",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505591",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505593",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-25"
   }
 ]
