@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_505582",
     "reason": "filter: not about BTS",
     "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505500",
+    "reason": "Jimin Incheon airport photos on 25 Dec: same departure news as bts-jakarta-departure-1225 (already posted); fan account only, personal travel photos",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505503",
+    "reason": "airport clip (Christmas gift remark) from Herald Muse Korea repost: same departure news already posted; not the magazine's own work",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505514",
+    "reason": "Hoseok Incheon airport photos on 25 Dec: same departure news already posted; personal travel photos, fan commentary",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505516",
+    "reason": "Namjoon profile picture change: no news content, no verifiable event",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505517",
+    "reason": "Herald Muse Korea airport look comment: not the magazine's own work, same departure news already posted",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505518",
+    "reason": "Jimin Incheon airport photos (fan commentary): same departure news already posted; personal travel photos",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505531",
+    "reason": "actor Park Hyung-sik YouTube cover of a V song: not a BTS official item, no second outlet checked, no photo of the news itself",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505544",
+    "reason": "SUGA Instagram post from Singapore: caption text not available and photo identity not confirmed for every slide (rule 5, never confuse members); skipped as unverifiable",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-koreaworld111_58798",
+    "reason": "same SUGA Singapore Instagram post as tg-Crazy_Koreans_505544: caption and member identity of all slides not verifiable",
+    "run": "2026-12-25"
   }
 ]
