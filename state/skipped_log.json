@@ -2498,5 +2498,30 @@
     "id": "tg-Crazy_Koreans_505401",
     "reason": "filter: same story already looked at",
     "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505412",
+    "reason": "second part of the V Christmas photo set from fan account alkznn; source post not official and member identity not verifiable (rules 1, 5, 12b), same as 505405",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505418",
+    "reason": "V story repost from fan channel, no news detail and no official source (rules 1, 12)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505420",
+    "reason": "V story tagging a florist's account, personal detail with no news (rule 3)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505424",
+    "reason": "OnTheLAMP photo of Jin is a new photo of the same rice wine campaign already posted (17 Dec, Rosé); no new product or event, brand post link not in candidate (rules 1, 8)",
+    "run": "2026-12-25"
+  },
+  {
+    "id": "tg-btsnewsru0_84727",
+    "reason": "IShowSpeed dancing to SWIM not confirmed by any outlet found (WebSearch 25 Dec found only a Hooligan dance challenge, already covered by tg-btsnewsru0_84720) (rules 1, 2, 8)",
+    "run": "2026-12-25"
   }
 ]

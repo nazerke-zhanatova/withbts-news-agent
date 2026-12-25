@@ -1160,3 +1160,11 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **BT21 10th anniversary LOVE HOUSE pop-up (505250).** Two outlets (insight.co.kr, 17 Dec; merahputih.com) report the pop-up and the original drawings by members. The only candidate photo is a BT21 shop wall with a Hankyung watermark and no members, so no all-member or member photo was usable. Not posted. A post can follow if an official BIGHIT MUSIC or IPX photo with the members shows up.
 - **Fan-subtitled member clips (505236, 505237, 505238, 505239).** Original source unknown, so not posted. Logged as skipped.
 - **Airport look (505252).** Private travel and fashion commentary, no news event. Logged as skipped.
+
+## 2026-12-25 run (10 candidates, tg-koreaworld111_58712 to tg-btsnewsru0_84727): no posts queued
+
+- **Jakarta departure (58714)** is the same news as the posted bts-jakarta-departure-1225 (14:01 Almaty). Skipped as a duplicate.
+- **V Christmas photos (Crazy_Koreans 505405, 505412, 505418, 505420).** Fan-channel reposts with no official caption or link, and the member in the photos cannot be confirmed from the pictures. The florist-tag story is personal detail. Not posted. If an official V Instagram or Weverse link appears, a post with the photos can follow.
+- **OnTheLAMP photo of Jin (505424).** Brand account (OnTheLAMP, Jini's Lamp rice wine). WebSearch found the 3 Dec StarNews report on the rice wine award and the Rosé edition, which is the campaign already posted on 17 Dec. This is one more photo from the same campaign, so not posted. A new product or event from the brand would be a new post.
+- **IShowSpeed "SWIM" dance (btsnewsru0 84727).** WebSearch found the 22 Dec surprise opening with IShowSpeed and a Hooligan dance challenge (already posted as tg-btsnewsru0_84720). No outlet mentions a SWIM dance, so not posted.
+- **Park Hyung-sik cover of V's "Christmas Tree" (koreaworld111 58752)**, the vague emoji post (58712) and the Jakarta live-viewing promo (58713) were skipped earlier today; no change.
