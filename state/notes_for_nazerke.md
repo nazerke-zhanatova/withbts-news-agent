@@ -1184,3 +1184,10 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **BTS in São Paulo clips (Crazy_Koreans 505587, 505588, 505589, 505590, 505592, 505594, 505595, 505596, 505598).** Same held Run BTS 2.0 São Paulo episode as above. A WebSearch found the Korea Times (22 Dec) photo with Kaká credited "Courtesy of BigHit Music", but its caption does not name all seven, and the frame in 505595 shows seven people without names. Not posted under rule 5. Logged as skipped.
 - **505597** is a fan-channel notice about moving to MAX, not BTS news. Logged as skipped.
 - **To post it:** same as above, an official all-7 still with names, or approval of a photo.
+
+## 2026-12-26 run #3 (10 candidates, tg-Crazy_Koreans_505619 to 505629 and tg-btsnewsru0_84763 to 84784): no posts queued
+
+- **Member Instagram and story updates (btsnewsru0 84763, 84767, 84779, 84784; Crazy_Koreans 505619).** Posts by V, Jin and RM (and a profile-picture change by RM). Under rule 5 the local photos cannot be confirmed as the named member (cake, gift wrapping, an unidentifiable person, and one unrelated Pokemon image), and no outlet covered them. Not posted. If the official Instagram or Weverse links, or a photo with a caption naming the member, come in, a post can follow.
+- **Tour schedule (Crazy_Koreans 505623).** The aggregator list has dates in MSK. WebSearch confirms Melbourne, Sydney and the Asia legs in outlet reports, but I found no official BIGHIT MUSIC or Weverse schedule, and Hong Kong and Sapporo appear in no source. Rule 16 needs official dates, so not posted.
+- **ARIRANG IN NEW JERSEY release on 28 Dec (in 505623).** The official Weverse notices (weverse.io/bts/notice/41891 and 41894) give 28 Dec (KST) as the release date. The 17 Dec post already covered this release, and I could not confirm a time in Almaty, so no update post. If Nazerke wants a "release tomorrow" reminder, the notice is the source, and the time must be converted from the Weverse notice.
+- **Elle Korea SWIM list (505629)** is a magazine's year-end song list, not news about member work. Not posted.

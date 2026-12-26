@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505671",
     "reason": "filter: not about BTS",
     "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505619",
+    "reason": "member profile-picture change; photo cannot be confirmed as Namjoon from the local file, no outlet found (rule 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505620",
+    "reason": "meme repost, not news",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505623",
+    "reason": "aggregator tour schedule; dates not confirmed by official sources (rule 16), Hong Kong and Sapporo not found in any source",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505624",
+    "reason": "aggregator daily recap; items already posted or held (Jakarta departure posted, Sao Paulo EP.1 held for all-7 photo)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505625",
+    "reason": "duplicate of 505624 recap",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505629",
+    "reason": "Elle Korea year-end song list, not about member work; no official or second-outlet confirmation of a BTS news event",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84763",
+    "reason": "member Instagram update (V, 'Summer' caption); the local photos cannot be confirmed as V, no outlet found covering this post (rule 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84767",
+    "reason": "member Instagram story update (V); photos cannot be confirmed as V from the local files, no outlet coverage found (rule 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84779",
+    "reason": "member Instagram update (Jin); no identifiable photo of Jin in the local files and no outlet coverage found (rule 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84784",
+    "reason": "member Instagram story update (RM); local photo is an unrelated image (Pokemon artwork), no identifiable RM photo, no outlet coverage (rule 5)",
+    "run": "2026-12-26"
   }
 ]
