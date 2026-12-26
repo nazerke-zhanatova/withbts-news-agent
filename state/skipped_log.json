@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58687",
-    "reason": "aggregator: fan photo of Singapore Day 4 show; same concert covered by official BTS_official post in this run (rule 12a)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58688",
-    "reason": "aggregator: fan photo of Singapore Day 4 show; same concert covered by official BTS_official post in this run (rule 12a)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58689",
-    "reason": "aggregator: fan photos and clips of Singapore Day 4 show; covered by official BTS_official post in this run (rule 12a)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58692",
-    "reason": "aggregator: fan clip of Singapore Day 4 show; covered by official BTS_official post in this run (rule 12a)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58694",
-    "reason": "aggregator: fan clip of Singapore Day 4 show; covered by official BTS_official post in this run (rule 12a)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58696",
-    "reason": "aggregator: fan sound check clip, no news detail; no official or news-media source",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505039",
-    "reason": "aggregator: fan art with a member's comment; fan content, no official or news-media source",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505043",
-    "reason": "aggregator: fan photo of the Santa set from Singapore Day 4; covered by official BTS_official post in this run (rule 12a)",
-    "run": "2026-12-23"
-  },
-  {
     "id": "tg-Crazy_Koreans_505047",
     "reason": "aggregator: fan reaction clip to a song, no news; no official or news-media source",
     "run": "2026-12-23"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_505952",
     "reason": "three members on stage, caption does not name the one pictured; cannot identify the member (rule 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58823",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58824",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58825",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58827",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505954",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505956",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505958",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505960",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-26"
   }
 ]
