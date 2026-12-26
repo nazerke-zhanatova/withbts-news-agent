@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504685",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504688",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504689",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84609",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504714",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504718",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58644",
-    "reason": "personal chat clip between members, no news",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58645",
-    "reason": "duplicate of 58644, personal chat clip",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58646",
-    "reason": "official Instagram teaser with only a guessing caption and emojis, no facts to report",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58647",
-    "reason": "São Paulo video link with no text, content not verifiable",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-koreaworld111_58648",
     "reason": "duplicate of 58647, São Paulo video link with no text",
     "run": "2026-12-22"
