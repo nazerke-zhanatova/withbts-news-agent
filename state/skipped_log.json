@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504915",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504917",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504919",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504920",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504921",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504922",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504924",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504927",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504932",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-Crazy_Koreans_504933",
     "reason": "filter: not about BTS",
     "run": "2026-12-22"
@@ -2497,6 +2452,101 @@
   {
     "id": "tg-Crazy_Koreans_505800",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505804",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505805",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505806",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505809",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505810",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505814",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505815",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505816",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505817",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84811",
+    "reason": "Suga Jakarta arrival: only 'reportedly' in detik; no verified Suga photo (airport photos show unidentified members, no captions)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84821",
+    "reason": "fan account (uarmyhope) Instagram story screenshot 'Welcome to Indonesia', no member content",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58813",
+    "reason": "Jimin Instagram stories video: no caption or content description, still frame is a photo-booth image, member not confirmed",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58814",
+    "reason": "Jakarta D1 soundcheck: fan-watermarked frames, no photo shows all 7 members for group news, identities unclear",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505770",
+    "reason": "fan chant remark, no media of substance, duplicate of 505779 topic",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505772",
+    "reason": "fan-filmed concert clip; still does not clearly confirm Jimin, no official source",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505776",
+    "reason": "fan banter/meme about ARMY, not news",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505777",
+    "reason": "fan-filmed concert clip; still too small to confirm Jin, no official source",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505779",
+    "reason": "fan-filmed fanchant clip, no substance beyond concert mood",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505780",
+    "reason": "fan-made clip of Jin's part, fan edit style, not news",
     "run": "2026-12-26"
   }
 ]
