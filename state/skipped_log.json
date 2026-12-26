@@ -1,65 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504872",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504874",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504876",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504880",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504882",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504883",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84605",
-    "reason": "body-focused photo post, no news (objectifying, not news)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58650",
-    "reason": "link-only J-hope Instagram repost, no caption text; photos show private gatherings of other people",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58660",
-    "reason": "duplicate of 58650, link-only J-hope Instagram repost; photos show private gatherings of other people",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84619",
-    "reason": "J-hope Instagram photo dump of private life (family birthday, third-party faces, meals), not news; aggregator item",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84601",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84602",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-koreaworld111_58650",
     "reason": "filter: same story already looked at",
     "run": "2026-12-22"
@@ -2496,6 +2436,66 @@
   },
   {
     "id": "tg-Crazy_Koreans_505741",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505746",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505750",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505752",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505756",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505757",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505759",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505762",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505765",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505767",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505768",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505769",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505771",
     "reason": "filter: not about BTS",
     "run": "2026-12-26"
   }
