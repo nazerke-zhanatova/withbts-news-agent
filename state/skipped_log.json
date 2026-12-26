@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504951",
-    "reason": "rule 3/negativity: ARMY complaint about a member's stage behaviour, criticism",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504952",
-    "reason": "aggregator: fan video of stadium staff pass, fan moment, no news",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504953",
-    "reason": "aggregator: fancam with fan opinion about a member's outfit, no news",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504955",
-    "reason": "aggregator: fan view of a Singapore concert moment, no official news; concert-day claim unverified",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504956",
-    "reason": "aggregator: fancam of a performance with fan commentary, not official news",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504967",
-    "reason": "aggregator: fan clip with fan reaction, no news",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-Crazy_Koreans_504968",
     "reason": "aggregator: fan clip with fan comment, no news",
     "run": "2026-12-22"
@@ -2497,6 +2467,71 @@
   {
     "id": "tg-Crazy_Koreans_505890",
     "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505893",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505897",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505898",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505899",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505900",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505902",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505849",
+    "reason": "fan comment about ARMY and the stadium area, no news detail (rule 1)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505852",
+    "reason": "fan reaction to a fan-filmed Fake Love moment, no official source or news detail (rules 1, 2)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505854",
+    "reason": "fan personal post, not news",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505855",
+    "reason": "fan remark about outfits, not news; no official source (rule 1)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505859",
+    "reason": "unverified rumor of an attempted abduction of a member at a parade, no official or second outlet; sasaeng-type content (rules 1, 3)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505860",
+    "reason": "fan reaction to a member's outfit and stage, not news",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505862",
+    "reason": "fan-filmed Come Over performance with a fan remark; no official source or second outlet (rule 1)",
     "run": "2026-12-26"
   }
 ]

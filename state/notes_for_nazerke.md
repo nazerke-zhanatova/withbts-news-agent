@@ -1191,3 +1191,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **Tour schedule (Crazy_Koreans 505623).** The aggregator list has dates in MSK. WebSearch confirms Melbourne, Sydney and the Asia legs in outlet reports, but I found no official BIGHIT MUSIC or Weverse schedule, and Hong Kong and Sapporo appear in no source. Rule 16 needs official dates, so not posted.
 - **ARIRANG IN NEW JERSEY release on 28 Dec (in 505623).** The official Weverse notices (weverse.io/bts/notice/41891 and 41894) give 28 Dec (KST) as the release date. The 17 Dec post already covered this release, and I could not confirm a time in Almaty, so no update post. If Nazerke wants a "release tomorrow" reminder, the notice is the source, and the time must be converted from the Weverse notice.
 - **Elle Korea SWIM list (505629)** is a magazine's year-end song list, not news about member work. Not posted.
+
+## 2026-12-26 run (candidates in state/candidates.json: btsnewsru0 84811, koreaworld111 58813 and 58814, Crazy_Koreans 505849 to 505862): no posts queued
+
+- **Suga Jakarta arrival (btsnewsru0 84811), Jimin Instagram stories (koreaworld111 58813) and Jakarta soundcheck (koreaworld111 58814)** were already skipped earlier today; the reasons still hold. Only one outlet reports Suga's arrival, and the rule 3 arrival exception needs airport photos of all 7. The departure is already posted (bts-jakarta-departure-1225).
+- **Crazy_Koreans 505849 to 505862** are fan remarks, a fan-filmed performance clip and one unverified abduction rumor (505859). None has an official source or a second outlet. Logged as skipped.
