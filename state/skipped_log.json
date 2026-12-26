@@ -2498,5 +2498,55 @@
     "id": "rss-Google_News_EN-CBMirAFBVV95cUxNWWdjOFZlMmxHUFFPR2VKYnhFT2d1YmhlMEdkQi0xZHhnbFF6Y0l5eXhCRGVXYmFOOG5HaXVBS29lVWtYY3JWR",
     "reason": "filter: same story already looked at",
     "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505587",
+    "reason": "BTS in São Paulo Run BTS 2.0 (Kaká) clip, same held story as 505562-505586: no official still naming all 7 members (rules 5, 8, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505588",
+    "reason": "Jung Kook bowling clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505589",
+    "reason": "j-hope and Kaká clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505590",
+    "reason": "Jung Kook and Kaká clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505592",
+    "reason": "Jin team vs Kaká clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505594",
+    "reason": "Jin signed football prize clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505595",
+    "reason": "Team-picking clip from BTS in São Paulo episode: same held story; the frame shows seven people but no caption names them (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505596",
+    "reason": "Jimin and j-hope football clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505597",
+    "reason": "Fan channel announcement about moving to MAX messenger, not BTS news (rule 12a)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505598",
+    "reason": "Episode-end gift exchange clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
   }
 ]

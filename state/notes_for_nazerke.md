@@ -1178,3 +1178,9 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 - **BTS in São Paulo EP.1 clips (Crazy_Koreans 505572, 505573, 505575, 505576, 505578, 505579, 505583, 505584, 505585, 505586).** All are fan-translated moments from the same Run BTS 2.0 São Paulo episode held on 25 Dec (see the entry above). WebSearch (Korea Times 22 Dec, Newsis, OSEN, IBTimes) confirms the episode and the Kaká futsal segment, but found no official still with all seven members. The only all-7 description is secondhand, from a trailer frame. Group news needs an all-7 photo (rule 5), so not posted. Logged as skipped.
 - **To post it:** send an official all-7 still from BANGTANTV or Weverse (or approve a photo), and one post can follow. The second episode is due 1 Jan.
+
+## 2026-12-26 run #2 (10 candidates, tg-Crazy_Koreans_505587 to 505598): no posts queued
+
+- **BTS in São Paulo clips (Crazy_Koreans 505587, 505588, 505589, 505590, 505592, 505594, 505595, 505596, 505598).** Same held Run BTS 2.0 São Paulo episode as above. A WebSearch found the Korea Times (22 Dec) photo with Kaká credited "Courtesy of BigHit Music", but its caption does not name all seven, and the frame in 505595 shows seven people without names. Not posted under rule 5. Logged as skipped.
+- **505597** is a fan-channel notice about moving to MAX, not BTS news. Logged as skipped.
+- **To post it:** same as above, an official all-7 still with names, or approval of a photo.
