@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504633",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84559",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84561",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84570",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84596",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504634",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84604",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-Crazy_Koreans_504679",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-22"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_505616",
     "reason": "Chart and streaming figures (57B YouTube, Billboard 81st/39th week, 200M and 800K milestones) not found in any source read (rule 2)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58811",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505655",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505656",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505657",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505659",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505661",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505662",
+    "reason": "filter: not about BTS",
     "run": "2026-12-26"
   }
 ]
