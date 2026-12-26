@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84549",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-btsnewsru0_84580",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-btsnewsru0_84586",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504606",
     "reason": "BANGTAN TV vlog update notice from aggregator; no official upload or second outlet found (WebSearch), the video itself is not in the candidate; no usable photo (rules 1, 5, 12)",
     "run": "2026-12-21"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_505586",
     "reason": "Kaká celebration dance clip from BTS in São Paulo EP.1: same held story, no all-7 official photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505618",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505626",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMirAFBVV95cUxNWWdjOFZlMmxHUFFPR2VKYnhFT2d1YmhlMEdkQi0xZHhnbFF6Y0l5eXhCRGVXYmFOOG5HaXVBS29lVWtYY3JWR",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-26"
   }
 ]
