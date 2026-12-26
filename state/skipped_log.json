@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504563",
-    "reason": "Fan joke about a stage moment with a meme clip; no news fact (rule 12b)",
-    "run": "2026-12-21"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504564",
-    "reason": "Concert clips posted by an individual fan account with fan commentary; fan-taken videos, not official (rules 1, 5c, 12b)",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504574",
     "reason": "Part 2 of the fan-account concert clips with fan commentary; fan-taken videos, not official (rules 1, 5c, 12b)",
     "run": "2026-12-21"
@@ -2498,5 +2488,15 @@
     "id": "tg-Crazy_Koreans_505571",
     "reason": "Jung Kook entrance joke in the São Paulo episode clip: same held digest, no all-7 photo (rules 5, 12)",
     "run": "2026-12-25"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505606",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505609",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
   }
 ]
