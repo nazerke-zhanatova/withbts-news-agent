@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58648",
-    "reason": "duplicate of 58647, São Paulo video link with no text",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504660",
-    "reason": "fan channel announcement about moving to another app, not BTS news",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504672",
-    "reason": "Jakarta Central Park purple lights from one fan source, no second outlet found; official Purple Jakarta program names other sites",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58646",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58647",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58648",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-koreaworld111_58649",
     "reason": "filter: same story already looked at",
     "run": "2026-12-22"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-btsnewsru0_84784",
     "reason": "member Instagram story update (RM); local photo is an unrelated image (Pokemon artwork), no identifiable RM photo, no outlet coverage (rule 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505619",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84763",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84767",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84779",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84784",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84791",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-26"
   }
 ]
