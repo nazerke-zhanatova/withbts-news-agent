@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504619",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504620",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504622",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504623",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-Crazy_Koreans_504624",
     "reason": "filter: same story already looked at",
     "run": "2026-12-22"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_505627",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84753",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84769",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505631",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84801",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-26"
   }
 ]
