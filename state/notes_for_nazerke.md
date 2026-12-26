@@ -1173,3 +1173,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 - **BTS in São Paulo EP.1 (Crazy_Koreans 505562, koreaworld111 58809)** is real: the Korea Times (22 Dec) says the Run BTS 2.0 São Paulo episodes premiere on BANGTANTV on Friday 25 Dec at 8 p.m. KST (15:00 Almaty), with Kaká. It is held, not posted: the only photo in the candidate shows Jin, Kaká and Jung Kook, and the Korea Times photo ("Courtesy of BigHit Music") does not name the members. Group news needs a photo of all 7 (rule 5). **To post it:** send an official all-7 photo, or approve, and a post can follow.
 - The clip-level items (505564–505571) were held with it. They are fan-channel translations of single clips, not posted on their own.
+
+## 2026-12-26 run (10 candidates, tg-Crazy_Koreans_505572 to 505586): no posts queued
+
+- **BTS in São Paulo EP.1 clips (Crazy_Koreans 505572, 505573, 505575, 505576, 505578, 505579, 505583, 505584, 505585, 505586).** All are fan-translated moments from the same Run BTS 2.0 São Paulo episode held on 25 Dec (see the entry above). WebSearch (Korea Times 22 Dec, Newsis, OSEN, IBTimes) confirms the episode and the Kaká futsal segment, but found no official still with all seven members. The only all-7 description is secondhand, from a trailer frame. Group news needs an all-7 photo (rule 5), so not posted. Logged as skipped.
+- **To post it:** send an official all-7 still from BANGTANTV or Weverse (or approve a photo), and one post can follow. The second episode is due 1 Jan.
