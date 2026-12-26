@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504624",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-Crazy_Koreans_504625",
     "reason": "filter: same story already looked at",
     "run": "2026-12-22"
@@ -2497,6 +2492,61 @@
   {
     "id": "tg-btsnewsru0_84801",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505653",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505599",
+    "reason": "Episode-2 spoiler clip from the held Run BTS São Paulo story: no official all-7 photo (rules 5, 12)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505600",
+    "reason": "Fan reaction to a Jin moment in Run BTS episode: no concrete news, fan channel only (rule 1)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505601",
+    "reason": "Fan gathering in Jakarta before the show: not member news, concert already covered (rule 8)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505602",
+    "reason": "Fan streaming campaign with Spotify Premium promo link: not news, unofficial promo (rules 12b, 17)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505603",
+    "reason": "Fan voting instructions for CHOEAEDOL: not BTS news (rule 12b)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505604",
+    "reason": "Christmas gifts exchanged between a member and a friend actor: personal life (rule 3)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58810",
+    "reason": "j-hope Instagram stories: caption gives no content, frame shows only a venue screen with no member; content unverified (rules 2, 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505608",
+    "reason": "Sound-check setlist guess (Yet to Come) from fan channel: speculation (rule 3)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505610",
+    "reason": "Singapore concert fan photos: concert already covered with official photos; fan photos not usable (rules 1, 5)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505616",
+    "reason": "Chart and streaming figures (57B YouTube, Billboard 81st/39th week, 200M and 800K milestones) not found in any source read (rule 2)",
     "run": "2026-12-26"
   }
 ]
