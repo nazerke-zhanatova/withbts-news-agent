@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504980",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504982",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504985",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-Crazy_Koreans_504986",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58644",
-    "reason": "no news: fan joke dialogue about a card choice",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58645",
-    "reason": "no news: fan joke dialogue about a card choice (duplicate of 58644)",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-btsnewsru0_84605",
-    "reason": "body-focused fan content about a member, not news",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58675",
-    "reason": "fan-shot soundcheck photos/video (credit dianesjavier), not official; no official source",
-    "run": "2026-12-22"
-  },
-  {
-    "id": "tg-koreaworld111_58682",
-    "reason": "member stories screenshot shows only shoes; no usable member photo or verified caption",
-    "run": "2026-12-22"
-  },
-  {
     "id": "tg-koreaworld111_58683",
     "reason": "no news: joke about a TikTok, no verifiable source",
     "run": "2026-12-22"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_505780",
     "reason": "fan-made clip of Jin's part, fan edit style, not news",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-btsnewsru0_84821",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505820",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505822",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505823",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505824",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505825",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505829",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505836",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505838",
+    "reason": "filter: not about BTS",
     "run": "2026-12-26"
   }
 ]
