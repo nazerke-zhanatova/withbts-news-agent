@@ -2498,5 +2498,35 @@
     "id": "tg-Crazy_Koreans_505999",
     "reason": "filter: not about BTS",
     "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58822",
+    "reason": "RM Instagram story link only; the photo is a photo-booth card with no caption detail and members cannot be identified",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58823",
+    "reason": "fan-filmed Jakarta Day-1 frame, too small to identify the member; fan footage not used as video (rule 5c)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58824",
+    "reason": "fan-filmed Jakarta Day-1 frame, too small to identify the member; fan footage not used as video (rule 5c)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58825",
+    "reason": "fan-filmed Jakarta Day-1 frame, member not identifiable; fan footage not used as video (rule 5c)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58827",
+    "reason": "fan-filmed Jakarta Day-1 frame, member not identifiable; fan footage not used as video (rule 5c)",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505952",
+    "reason": "three members on stage, caption does not name the one pictured; cannot identify the member (rule 5)",
+    "run": "2026-12-26"
   }
 ]

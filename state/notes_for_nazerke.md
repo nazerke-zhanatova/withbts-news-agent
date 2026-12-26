@@ -1196,3 +1196,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 - **Suga Jakarta arrival (btsnewsru0 84811), Jimin Instagram stories (koreaworld111 58813) and Jakarta soundcheck (koreaworld111 58814)** were already skipped earlier today; the reasons still hold. Only one outlet reports Suga's arrival, and the rule 3 arrival exception needs airport photos of all 7. The departure is already posted (bts-jakarta-departure-1225).
 - **Crazy_Koreans 505849 to 505862** are fan remarks, a fan-filmed performance clip and one unverified abduction rumor (505859). None has an official source or a second outlet. Logged as skipped.
+
+## 2026-12-26 run (candidates: koreaworld111 58822 to 58827, Crazy_Koreans 505952 to 505960): one digest queued
+
+- **Digest "ARIRANG Джакарта 1-күні" (queue/digest-tg-Crazy_Koreans_505954.json).** Four Crazy_Koreans posts, one fan photo per member: Jimin (505954), V (505956), Jung Kook (505958), j-hope (505960). Trusted fanbase, so no second outlet needed. The member in each photo was matched by the post caption and by looking at the file; there is no official caption. If any of the four is wrong, tell me and I will note it. The photos are fan shots with photographer watermarks (asiaresilience, binarystar_v, dearmyday_jk, btsforeva96), all credited. The venue (Gelora Bung Karno) and date (26 Dec) come from the candidate's Day-1 caption and a photo-card in koreaworld111 58822. No times given because none are in the candidates.
+- **koreaworld111 58822 to 58827 and Crazy_Koreans 505952** logged as skipped: the frames are too small or do not show an identifiable member, and the RM story has no readable caption. Crazy_Koreans 505952 shows three members, and its caption does not name the one pictured.
