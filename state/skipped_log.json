@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_504649",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-21"
-  },
-  {
     "id": "tg-Crazy_Koreans_504619",
     "reason": "filter: same story already looked at",
     "run": "2026-12-22"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "rss-Google_News_EN-CBMiqAFBVV95cUxPVlVoWmxLRTNzUDE1YTBLWW1IdHJSYTcyTUc5d0FlTG1xOTYwazJyMGNOcmg1OGZTQlROemNFVzNJaUxCVXVsa",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-26"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505627",
     "reason": "filter: same story already looked at",
     "run": "2026-12-26"
   }
