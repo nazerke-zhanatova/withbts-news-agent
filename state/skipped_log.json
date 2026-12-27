@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505290",
-    "reason": "ELLE Korea year-end feature only via fan repost without link; original not found, no second outlet confirms a new publication; quotes are from older interviews (rules 1, 2)",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505280",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505289",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58710",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505331",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505333",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505337",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505293",
-    "reason": "Official bts_official_bighit TikTok holiday clip, but the only text is 'holiday gift' and the still frame is too small to confirm which members are in it (rule 5, rule 2)",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505302",
-    "reason": "In The SOOP 2 closing from 2027 only via fan repost and a travel agency reply; WebSearch found no closure announcement or second outlet (rules 1, 2)",
-    "run": "2026-12-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_505307",
     "reason": "Official bts_official_bighit TikTok holiday clip, no text beyond the caption; the still frame is too small to confirm which members are in it (rule 5, rule 2)",
     "run": "2026-12-25"
@@ -2496,6 +2451,51 @@
   },
   {
     "id": "tg-Crazy_Koreans_506489",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506509",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506510",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506512",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506520",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506521",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506522",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506529",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506531",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506544",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
