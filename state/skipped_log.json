@@ -1,95 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505263",
-    "reason": "Repeat of tg-Crazy_Koreans_505262 (rules 11, 12)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505266",
-    "reason": "IShowSpeed SWIM joint video: no second outlet or official source found; an influencer's personal account is not a brand or official source (rule 1)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505267",
-    "reason": "IShowSpeed Singapore vlog: the Hooligan appearance is already covered by tg-btsnewsru0_84720 (rule 8)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505268",
-    "reason": "Translated dialogue from an IShowSpeed vlog relayed by a fan channel: not official, quotes unverified (rules 1, 2)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505269",
-    "reason": "Fan commentary on an IShowSpeed clip, no concrete news (rule 12b)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505273",
-    "reason": "Fan reaction to an IShowSpeed clip, no concrete news (rule 12b)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505317",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505318",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505322",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505324",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505274",
-    "reason": "Aggregator (12b): fan video of a concert view spot; no news, location claim unverified, no official or second-outlet source",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505276",
-    "reason": "Aggregator (12b): fan anecdote about a tattoo with a non-member; personal, unverified, no news",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505277",
-    "reason": "Aggregator (12b): meme/joke post, not news",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505279",
-    "reason": "Aggregator (12b): fan joke about a member, not news",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505280",
-    "reason": "Aggregator (12b): fan Christmas greeting with fan-account photos, no news",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505288",
-    "reason": "Aggregator (12b): fan-made Army bomb installation in Jakarta; not official, no second reliable outlet found (rule 1)",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58709",
-    "reason": "Aggregator (12b): holiday promo asking for likes, reposts and comments; no clear news, engagement bait",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505289",
-    "reason": "PUMA ambassador poll and speculation from a brand account; no announcement, rumor-level (rule 3)",
-    "run": "2026-12-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_505290",
     "reason": "ELLE Korea year-end feature only via fan repost without link; original not found, no second outlet confirms a new publication; quotes are from older interviews (rules 1, 2)",
     "run": "2026-12-25"
@@ -2496,6 +2406,96 @@
   },
   {
     "id": "tg-Crazy_Koreans_506455",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506461",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506463",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506467",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506469",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506470",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506472",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506474",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506478",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506479",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506481",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506482",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506483",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506484",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506485",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506486",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506487",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506488",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506489",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
