@@ -1208,6 +1208,11 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **Digest "ARIRANG Джакарта 1-күні" (queue/digest-tg-Crazy_Koreans_505954.json).** Four Crazy_Koreans posts, one fan photo per member: Jimin (505954), V (505956), Jung Kook (505958), j-hope (505960). Trusted fanbase, so no second outlet needed. The member in each photo was matched by the post caption and by looking at the file; there is no official caption. If any of the four is wrong, tell me and I will note it. The photos are fan shots with photographer watermarks (asiaresilience, binarystar_v, dearmyday_jk, btsforeva96), all credited. The venue (Gelora Bung Karno) and date (26 Dec) come from the candidate's Day-1 caption and a photo-card in koreaworld111 58822. No times given because none are in the candidates.
 - **koreaworld111 58822 to 58827 and Crazy_Koreans 505952** logged as skipped: the frames are too small or do not show an identifiable member, and the RM story has no readable caption. Crazy_Koreans 505952 shows three members, and its caption does not name the one pictured.
 
+## 2026-12-27 run (10 candidates: koreaworld111 58843, Crazy_Koreans 506563 to 506574): no posts queued
+
+1. **Weverse live link (tg-koreaworld111_58843).** The live is on the official Weverse channel, but the candidate has only the link. The New Year quotes come from fan reposts, and WebSearch found no outlet coverage of a 27 Dec live. The frames in the fan reposts (Crazy_Koreans 506563 and 506572) show seven people at a table under a "2026 2027" balloon sign, but no caption names them, so the all-7 photo rule cannot be met. Held. If a Weverse caption names the seven, or an official all-7 photo is supplied, a short New Year post can go out.
+2. **Other items skipped:** a health check-up chat (personal and health detail), a members' age talk with criticism of a member (negativity), a V birthday greeting whose timing cannot be verified (V's birthday is 30 Dec), and banter about dental floss and the NORMAL clip. All logged as skipped.
+
 ## 2026-12-27 run (candidates: Crazy_Koreans 506054 to 506078): no posts queued
 
 - All 10 candidates are fan remarks from the Crazy_Koreans aggregator, mostly about Jakarta Day-1 fan photos (jokes, admiration, a scene comment). None has a news fact or an official or second-outlet source. All logged as skipped under rule 12b.
