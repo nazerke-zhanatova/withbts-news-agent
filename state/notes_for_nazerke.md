@@ -838,6 +838,12 @@ Skipped in this run (AP MUSIC SESSIONS reposts, all covered by `tg-Crazy_Koreans
 2. **V TikTok year-end highlight (tg-Crazy_Koreans_501770).** The StarNews piece (cited as the source) is the only outlet I found. The 117.9M views and the top-5 claim are not confirmed. Worth a re-check on the TikTok "Year on TikTok 2026" page; if a second outlet confirms it, it can be posted.
 3. **ARIRANG IN LONDON bonus interview (tg-Crazy_Koreans_501776 to 501779).** Weverse notices list the CITY INTERVIEW: LONDON item in the release contents, so it is covered by the posted edition post (tg-Crazy_Koreans_501475). The text is a fan translation of the journalists' remarks, which I did not quote.
 
+## 2026-12-27 run (prompts/run.md, 10 candidates, all aggregators via @Crazy_Koreans / @koreaworld111): 0 posts queued
+
+1. **Jakarta Day-2 soundcheck (tg-koreaworld111_58835).** Photos and clips from individual fan accounts (gees.eyes, dianesjavier, 7cosmos_bts). No official or news source, and no verifiable photo of all 7. Same as the earlier soundcheck items. If BIGHIT MUSIC or a news outlet posts Day-2 photos, they can be posted.
+2. **Merry go Round fancams (tg-Crazy_Koreans_506392, 506393, 506395, 506398, 506400, 506403, 506405).** Fan-filmed stage clips with no official confirmation, posted by the fan channel. Not posted, and no digest made, because they are fan footage rather than news. The official Jakarta photo post (tg-Crazy_Koreans_506009) already covers the concert.
+3. **Fan commentary (tg-Crazy_Koreans_506401, 506402).** RM stage-look praise and an ARMY cheering clip: opinion and fan commentary, no news fact.
+
 ## 2026-12-11 run 2 (prompts/run.md, 11 candidates, all via @Crazy_Koreans): 1 digest queued
 
 1. **Queued: digest-tg-Crazy_Koreans_501781 (ДАЙДЖЕСТ, 3 items).** (a) J-Hope video from the WWD official account at the Louis Vuitton Visionary Journeys Hong Kong event, 10 Dec (candidate 501786, video via `tg_video_from`). WWD's own post is the source under rule 1; I could not find the WWD article by search, so please check the video post if in doubt. (b) ARIRANG IN LONDON Weverse bonus clips (501781 to 501783); Weverse notice 40740 confirms the clip titles, and the surprise songs match the London setlist reports. (c) 360° stage ready at TM National Stadium, Kuala Lumpur (501795, btsdaily77 via Crazy_Koreans), no dates or times stated.

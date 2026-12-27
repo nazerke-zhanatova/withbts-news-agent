@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505264",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505226",
-    "reason": "aggregator: fan-subtitled soundcheck banter clip, no official source or news (rules 1, 12)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505227",
-    "reason": "aggregator: fan-subtitled soundcheck banter clip, no official source or news (rules 1, 12)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505228",
-    "reason": "aggregator: fan-subtitled backstage snack chatter, private/meme content, no news (rules 3, 12)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505229",
-    "reason": "aggregator: fan remark about members drinking between concert segments, private moment, no news (rules 3, 12)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505230",
-    "reason": "aggregator: fan commentary on a stage moment, no news, no official source (rule 12)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505231",
-    "reason": "aggregator: group photo with no date, city or official source; fan repost, no news text (rules 1, 2, 5, 12)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505232",
-    "reason": "aggregator: fan meme about honorifics, no news (rule 12)",
-    "run": "2026-12-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_505233",
     "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news (rules 1, 12)",
     "run": "2026-12-24"
@@ -2497,6 +2457,96 @@
   {
     "id": "tg-Crazy_Koreans_506410",
     "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506416",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506417",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506422",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506423",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506424",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506425",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506427",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506428",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-koreaworld111_58835",
+    "reason": "aggregator (12b): soundcheck Jakarta D2 photos and clips from individual fan accounts (gees.eyes, dianesjavier, 7cosmos_bts); no official or news source, soundcheck not news in itself, no verifiable all-7 photo (rules 1, 5, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506392",
+    "reason": "aggregator (12b): fan-filmed fancam of Yoongi solo in Merry go Round, Jakarta D2; no official or news source, fan video (rules 1, 5c, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506393",
+    "reason": "aggregator (12b): fan-filmed fancam of V on screens during Merry go Round; no official or news source, fan video (rules 1, 5c, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506395",
+    "reason": "aggregator (12b): fan-filmed fancam of V vocals; no news fact, no official source (rules 1, 5c, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506398",
+    "reason": "aggregator (12b): fan-filmed close-up of V outfit and dance; fan commentary, no news fact (rules 1, 5c, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506400",
+    "reason": "aggregator (12b): fan-filmed fancam of Jimin vocals in Merry go Round; no official or news source (rules 1, 5c, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506401",
+    "reason": "aggregator (12b): fan praise of RM stage look with fan clip; opinion, no news fact (rules 1, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506402",
+    "reason": "aggregator (12b): fan-filmed clip of ARMY cheering at intermission; fan commentary, no news fact (rules 1, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506403",
+    "reason": "aggregator (12b): fan-filmed fancam of Jung Kook to Fake Love; no official or news source (rules 1, 5c, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506405",
+    "reason": "aggregator (12b): fan-filmed fancam of Jimin with fan joke; no official or news source (rules 1, 5c, 12)",
     "run": "2026-12-27"
   }
 ]
