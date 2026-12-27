@@ -1201,3 +1201,7 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 
 - **Digest "ARIRANG Джакарта 1-күні" (queue/digest-tg-Crazy_Koreans_505954.json).** Four Crazy_Koreans posts, one fan photo per member: Jimin (505954), V (505956), Jung Kook (505958), j-hope (505960). Trusted fanbase, so no second outlet needed. The member in each photo was matched by the post caption and by looking at the file; there is no official caption. If any of the four is wrong, tell me and I will note it. The photos are fan shots with photographer watermarks (asiaresilience, binarystar_v, dearmyday_jk, btsforeva96), all credited. The venue (Gelora Bung Karno) and date (26 Dec) come from the candidate's Day-1 caption and a photo-card in koreaworld111 58822. No times given because none are in the candidates.
 - **koreaworld111 58822 to 58827 and Crazy_Koreans 505952** logged as skipped: the frames are too small or do not show an identifiable member, and the RM story has no readable caption. Crazy_Koreans 505952 shows three members, and its caption does not name the one pictured.
+
+## 2026-12-27 run (candidates: Crazy_Koreans 506054 to 506078): no posts queued
+
+- All 10 candidates are fan remarks from the Crazy_Koreans aggregator, mostly about Jakarta Day-1 fan photos (jokes, admiration, a scene comment). None has a news fact or an official or second-outlet source. All logged as skipped under rule 12b.
