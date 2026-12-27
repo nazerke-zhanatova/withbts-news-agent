@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505216",
-    "reason": "aggregator: fan-subtitled rehearsal banter clip (translator credits), no official source or news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505218",
-    "reason": "aggregator: fan-subtitled rehearsal clip with video, no official source or news value",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505220",
-    "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505221",
-    "reason": "aggregator: fan-subtitled backstage teaser text, no official source or news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505222",
-    "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505223",
-    "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505224",
-    "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505225",
-    "reason": "aggregator: fan-subtitled rehearsal banter clip, no official source or news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505251",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_505264",
     "reason": "filter: same story already looked at",
     "run": "2026-12-24"
@@ -2496,6 +2451,51 @@
   },
   {
     "id": "tg-Crazy_Koreans_506387",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506394",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506396",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506397",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506399",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506404",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506407",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506408",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506409",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506410",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
