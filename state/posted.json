@@ -3160,5 +3160,27 @@
       "instagram": "18125003327105043",
       "threads": "18139071473486177"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_506009",
+    "time": "2026-12-27T08:24+05:00",
+    "headline": "Джакарта концерті: ресми суреттер",
+    "category": "concert",
+    "source_urls": [
+      "https://x.com/bts_bighit/status/2136872375115509970",
+      "https://t.me/Crazy_Koreans/506009",
+      "https://t.me/koreaworld111/58831"
+    ],
+    "credits": [
+      "bts_bighit",
+      "Crazy_Koreans",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19747",
+      "instagram": "18083959667727982",
+      "threads": "18118704014147471"
+    }
   }
 ]
