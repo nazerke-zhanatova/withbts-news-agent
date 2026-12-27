@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505371",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505373",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505375",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505382",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58715",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58722",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
     "id": "tg-koreaworld111_58729",
     "reason": "filter: same story already looked at",
     "run": "2026-12-25"
@@ -2497,6 +2467,86 @@
   {
     "id": "tg-Crazy_Koreans_506560",
     "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506562",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506567",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506569",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506573",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506576",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506577",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506541",
+    "reason": "fan meme (POV about Jimin cooling by fans), no news fact (rule 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506542",
+    "reason": "held: Taehyung final-speech translation from Jakarta day 2 is news, but the only still shows a partly visible member at the edge and no all-7 or confirmed official photo was found; retry with a verified photo (rules 1, 5, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506543",
+    "reason": "held: final speeches of all 7 members at Jakarta day 2 are group news, but the only still is a wide stadium shot with no identifiable members, and WebSearch found no second outlet or official all-7 photo (rules 1, 5, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506545",
+    "reason": "fan-level quip from the concert, minor, no official source (rules 1, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506546",
+    "reason": "Jung Kook singing Arirang at Jakarta day 2: fan-filmed, watermarked and blurred frame where the member cannot be confirmed; not usable as cover or video (rules 5, 5c)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506547",
+    "reason": "outfit gossip/meme about Jin, not news (rule 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506548",
+    "reason": "fan joke about a Into the Sun moment with no official source or photo (rules 1, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506550",
+    "reason": "held: Weverse live start relayed by a fan channel is group news, but no all-7 photo is available and no official source is in this run (rules 1, 5, 12)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506555",
+    "reason": "Weverse live chat remarks that refer to a member's private home (rule 3)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506557",
+    "reason": "Weverse live chat about members' personal search and recommendation habits, private chatter (rule 3)",
     "run": "2026-12-27"
   }
 ]
