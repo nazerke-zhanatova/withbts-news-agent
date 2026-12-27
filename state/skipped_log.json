@@ -2498,5 +2498,15 @@
     "id": "tg-koreaworld111_58831",
     "reason": "filter: link already used in a post",
     "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506044",
+    "reason": "aggregator (12b): fan comment with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted (digest-tg-Crazy_Koreans_505954)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506048",
+    "reason": "aggregator (12b): fan joke with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted (digest-tg-Crazy_Koreans_505954)",
+    "run": "2026-12-27"
   }
 ]
