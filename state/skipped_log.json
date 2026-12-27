@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84700",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505188",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-23"
-  },
-  {
     "id": "tg-Crazy_Koreans_505136",
     "reason": "Repeat of the same aggregator digest as tg-Crazy_Koreans_505135 (rule 12a)",
     "run": "2026-12-23"
@@ -2496,6 +2486,16 @@
   },
   {
     "id": "tg-Crazy_Koreans_506248",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506263",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506266",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
