@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_505960",
     "reason": "filter: link already used in a post",
     "run": "2026-12-26"
+  },
+  {
+    "id": "tg-koreaworld111_58822",
+    "reason": "RM Instagram story share link only, no caption text; photo frame does not show an identifiable member or readable context; same decision as the 26 Dec run (rule 5, rule 2)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505952",
+    "reason": "aggregator: fan-taken Jakarta Day-1 photos, three members in frame and caption does not name the one pictured; fan photographer credits only, no news fact (rules 1, 5, 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505962",
+    "reason": "aggregator: fan commentary on a member's headwear with fan photos of Jakarta Day-1; no news fact, no official source (rules 1, 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505965",
+    "reason": "aggregator: fan commentary on Jin's stage presence with fan photos of Jakarta Day-1; no news fact, no official source (rules 1, 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505971",
+    "reason": "aggregator: fan commentary on Jung Kook's expression with fan photos of Jakarta Day-1; no news fact, no official source (rules 1, 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505973",
+    "reason": "aggregator: fan commentary on Namjoon laughing in fan photos of Jakarta Day-1; no news fact, no official source (rules 1, 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505980",
+    "reason": "aggregator: fan joke about a member's shirt with fan photos of Jakarta Day-1; no news fact, no official source (rules 1, 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505982",
+    "reason": "aggregator: fan commentary with fan photos of Jin on stage, Jakarta Day-1; no news fact, no official source (rules 1, 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505988",
+    "reason": "member story repost (Hoseok reposting Jimin's story) with no caption content; empty repost, no news (rule 12b)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_505993",
+    "reason": "fan-edited fancam compilation of Jung Kook from Jakarta Day-1 with fan commentary; fan edits are not allowed (rules 5, 12b)",
+    "run": "2026-12-27"
   }
 ]
