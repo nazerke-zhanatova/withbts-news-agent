@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505108",
-    "reason": "Members' return flight and Incheon arrival time relayed from a fan livestream notice; private travel, not a concert-city arrival (rule 3)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505110",
-    "reason": "Fan meme clip of two members at a stage costume change; no news fact (rule 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505112",
-    "reason": "Fan joke over a fan-taken Singapore Day-4 photo; no news fact, not official (rules 1, 5, 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505113",
-    "reason": "Fan-taken concert photo and clip collection from an individual fan photographer; not official or news, no news fact (rules 1, 5, 5c, 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505123",
-    "reason": "Part 2 of the same fan-taken concert photo and clip collection; not official or news (rules 1, 5, 5c, 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505134",
-    "reason": "Fan-channel schedule roundup in MSK time with concert dates and events not confirmed by an official source (rule 16); same type as earlier skipped roundups",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58707",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-23"
-  },
-  {
     "id": "tg-btsnewsru0_84700",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-23"
@@ -2496,6 +2461,41 @@
   },
   {
     "id": "tg-Crazy_Koreans_506231",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506233",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506240",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506241",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506243",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506246",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506247",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506248",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
