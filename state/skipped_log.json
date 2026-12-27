@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505139",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505143",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505158",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505095",
-    "reason": "fan-account concert photos (credits ethereal__jimin, alkznn), not official; official Singapore photos already posted",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505099",
-    "reason": "Jimin TikTok repost via fan channel; routine dance clip, low news value, member account not verified",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505100",
-    "reason": "empty repost (Jimin Stories, no content)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505102",
-    "reason": "empty repost (Namjoon story repost of Hoseok, no content)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58703",
-    "reason": "duplicate link-only repost of Jimin TikTok",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58704",
-    "reason": "duplicate link-only repost of Jimin TikTok",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-btsnewsru0_84678",
-    "reason": "repeat: BigHit 4th Singapore concert photos already posted (tg-Crazy_Koreans_505048, same Santa group photo)",
-    "run": "2026-12-23"
-  },
-  {
     "id": "tg-btsnewsru0_84683",
     "reason": "Jimin TikTok dance clip via trusted fan channel; low news value, no official confirmation, no all-7 or verified photo",
     "run": "2026-12-23"
