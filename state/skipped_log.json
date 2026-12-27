@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84683",
-    "reason": "Jimin TikTok dance clip via trusted fan channel; low news value, no official confirmation, no all-7 or verified photo",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-btsnewsru0_84687",
-    "reason": "Spring Day encore at Singapore 4th show: single fan-filmed clip, not confirmed by a second outlet; no official photo of the members for this news",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-btsnewsru0_84697",
-    "reason": "j-hope TikTok with Andre 3000: collab not confirmed by any search, members in the frame not identifiable with certainty, no usable photo",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505175",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505104",
-    "reason": "Fan-shot clip of a Spring Day surprise at the Singapore final show; WebSearch found no Singapore setlist or outlet report confirming it, and the clip is fan-filmed (rules 1, 5c, 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505105",
-    "reason": "Fan joke about a member's looks at a fan sign; gossip-like remark about a member's body, no news (rules 3, 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505107",
-    "reason": "Fan observation that Jimin hummed his own song during a speech; unverifiable fan impression, no official or news source (rules 1, 12b)",
-    "run": "2026-12-23"
-  },
-  {
     "id": "tg-Crazy_Koreans_505108",
     "reason": "Members' return flight and Incheon arrival time relayed from a fan livestream notice; private travel, not a concert-city arrival (rule 3)",
     "run": "2026-12-23"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_506078",
     "reason": "aggregator (12b): fan joke about a filmed scene with fan photos of Jakarta Day-1; no news fact, no official source",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506135",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506137",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506148",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506157",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506191",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506199",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506231",
+    "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
 ]
