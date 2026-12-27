@@ -1,65 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505187",
-    "reason": "Spotify Korea weekly chart positions for 4-10 Dec: stale, minor chart data (rule 12b)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505189",
-    "reason": "Jakarta city decorations and welcome messages: fan-filmed, no official source or second outlet (rule 1)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505190",
-    "reason": "Paid travel company advertisement (#Реклама), not BTS news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505191",
-    "reason": "Producer Code Kunst reposting fan clips of Love Is Blind live: no official news, fan clips (rules 3, 12b)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505217",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505219",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505193",
-    "reason": "IShowSpeed vlog teaser: BTS appearance unconfirmed (source says 'we do not know'); Hooligan post already covers the IShowSpeed link",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505194",
-    "reason": "channel announcement (move to MAX), not BTS news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505196",
-    "reason": "consumer-group complaint and possible lawsuit against local organizer over Bangkok screen fault; no member news, negative tone",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505197",
-    "reason": "repost of 505193 (IShowSpeed vlog teaser), duplicate",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505204",
-    "reason": "aggregator: fan-subtitled rehearsal banter clip (translator credits), no official source or event, not news",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505205",
-    "reason": "aggregator: fan-subtitled backstage rehearsal clip with video, no official source or news value",
-    "run": "2026-12-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_505206",
     "reason": "aggregator: fan-subtitled banter about stage floor markings, no official source or news",
     "run": "2026-12-24"
@@ -2496,6 +2436,66 @@
   },
   {
     "id": "tg-btsnewsru0_84822",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506347",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506348",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506350",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506351",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506354",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506356",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506357",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506359",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506362",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506363",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506365",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506366",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
