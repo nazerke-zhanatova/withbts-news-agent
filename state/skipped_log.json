@@ -1,70 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505176",
-    "reason": "IShowSpeed joint video with BTS under Hooligan not confirmed: search finds only a chance meeting at the World Cup final (rules 1, 2)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505177",
-    "reason": "Fan montage of dancing with BTS, no news (rule 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505178",
-    "reason": "Official bts.bighitofficial video 'Watch this, watch this': content unclear, members in the still not verifiable, no announcement detail (rules 2, 5, 5c)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505179",
-    "reason": "Streamer's reaction to a Jimin dance video: not official, no second reliable outlet (rule 1)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505180",
-    "reason": "Jakarta merch pickup guide: official Weverse notice 42011 exists (times 09:00-16:00 Almaty), but no verified fitting photo; candidate image is an unidentified graphic (rule 5). Worth a manual post",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-koreaworld111_58705",
-    "reason": "Only TikTok and Instagram links, no news (rule 12b)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505181",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505203",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505183",
-    "reason": "Étrangers à Paris exhibition confirmed by several outlets, but the RM link (his story text, painting from his collection, Felix audio guide) was not found in search; no RM photo for this news (rules 1, 2, 5)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505184",
-    "reason": "Billboard chart figures do not match search (search: 72nd on Billboard 200, 38th week; candidate: 81st, 39th week); chart news has no all-7 photo (rules 2, 5)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-btsnewsru0_84710",
-    "reason": "Return to Korea and one member's flight to Jakarta: private travel of one member, no all-7 arrival photos (rule 3)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505185",
-    "reason": "Official TikTok update confirming the IShowSpeed clip: merged into queue/tg-btsnewsru0_84720.json (rule 11)",
-    "run": "2026-12-24"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505186",
-    "reason": "1.5B Spotify milestone for Like Crazy not confirmed: Aug 2026 report says 1.47B, only one outlet (Sports Kyunghyang) for the 1.5B claim (rules 1, 2)",
-    "run": "2026-12-24"
-  },
-  {
     "id": "tg-Crazy_Koreans_505187",
     "reason": "Spotify Korea weekly chart positions for 4-10 Dec: stale, minor chart data (rule 12b)",
     "run": "2026-12-24"
@@ -2496,6 +2431,71 @@
   },
   {
     "id": "tg-Crazy_Koreans_506329",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506333",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506334",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506336",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506337",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506338",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506339",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506340",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506341",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506342",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506343",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506344",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506345",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-btsnewsru0_84822",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
   }
