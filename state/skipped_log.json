@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505083",
-    "reason": "fan concert photos with fan commentary only; the member is not clearly identified; no official or news source",
-    "run": "2026-12-23"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505086",
-    "reason": "fan concert photos with fan commentary only; no news; no official or news source",
-    "run": "2026-12-23"
-  },
-  {
     "id": "tg-Crazy_Koreans_505089",
     "reason": "fan concert photos with fan commentary only; no news; no official or news source",
     "run": "2026-12-23"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_506041",
     "reason": "aggregator (12b): fan commentary on Jung Kook with fan photos of Jakarta Day-1; no news fact, no official source",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506009",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-27"
+  },
+  {
+    "id": "tg-koreaworld111_58831",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-27"
   }
 ]
