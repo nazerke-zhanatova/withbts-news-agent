@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_506712",
     "reason": "filter: not about BTS",
     "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506627",
+    "reason": "aggregator (12b): fan-shot photos of members on stage at Jakarta Day-2, credited to fansite accounts; no news fact from official or trusted source (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506632",
+    "reason": "aggregator (12b): fan remark with fan-shot photo of RM; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506636",
+    "reason": "aggregator (12b): fan remark with fan-shot photo of V; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506640",
+    "reason": "aggregator (12b): fan photos of V credited to fansite account; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506642",
+    "reason": "aggregator (12b): fan-shot photo of a member smiling, fan remark only; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506644",
+    "reason": "aggregator (12b): fan photo cards of RM credited to fansite account; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506646",
+    "reason": "aggregator (12b): fan-shot photos of Jung Kook under stage light, fan remark only; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506649",
+    "reason": "aggregator (12b): fan photos of Jimin credited to fansite account, fan remark only; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506651",
+    "reason": "aggregator (12b): fan photos of Jimin credited to fansite account, fan joke only; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506653",
+    "reason": "aggregator (12b): single fan-shot photo of Jin with fan remark; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
   }
 ]
