@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58848",
     "reason": "filter: same story already looked at",
     "run": "2026-12-27"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506575",
+    "reason": "aggregator (12b): casual group chat transcript (2027 remark, health and medical check remarks); no news fact, no official source; health content needs official statement (rules 1, 12b, 15)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506578",
+    "reason": "aggregator (12b): banter from a clip (pain and back-ache joke); no news fact, no official source (rules 1, 12b, 15)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506579",
+    "reason": "aggregator (12b): fan-remembered chat about the NORMAL clip making; no official or outlet confirmation of a release event (rules 1, 2, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506580",
+    "reason": "aggregator (12b): joke chat with a short clip; no news fact (rule 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506581",
+    "reason": "aggregator: members' birthday greetings to V in a chat clip; WebSearch found no 2026 official broadcast or outlet report, only 2025 coverage; unverified, no second outlet (rules 1, 2, 12)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506582",
+    "reason": "aggregator (12b): banter about health and money with clip; no news fact, health remark needs official statement (rules 12b, 15)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506584",
+    "reason": "duplicate text of 506582 (same banter, no clip) (rules 11, 12)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506585",
+    "reason": "aggregator (12b): member remark about not getting sick during tour, with clip; health remark, no official statement (rules 12b, 15)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506586",
+    "reason": "aggregator (12b): joke chat about birthday and milk-tea style remarks with clip; no news fact (rule 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506587",
+    "reason": "aggregator (12b): short chat clip about a drink-opening moment; no news fact, personal everyday moment (rules 3, 12b)",
+    "run": "2026-12-28"
   }
 ]
