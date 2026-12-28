@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505516",
-    "reason": "Namjoon profile picture change: no news content, no verifiable event",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505517",
-    "reason": "Herald Muse Korea airport look comment: not the magazine's own work, same departure news already posted",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505518",
-    "reason": "Jimin Incheon airport photos (fan commentary): same departure news already posted; personal travel photos",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505531",
-    "reason": "actor Park Hyung-sik YouTube cover of a V song: not a BTS official item, no second outlet checked, no photo of the news itself",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505544",
-    "reason": "SUGA Instagram post from Singapore: caption text not available and photo identity not confirmed for every slide (rule 5, never confuse members); skipped as unverifiable",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58798",
-    "reason": "same SUGA Singapore Instagram post as tg-Crazy_Koreans_505544: caption and member identity of all slides not verifiable",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505591",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505593",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505562",
-    "reason": "BTS in São Paulo EP.1 on BANGTANTV (confirmed by Korea Times and a second outlet): held, no verified photo of all 7 members for this group news (rule 5); Korea Times photo is BigHit-credited but members are not named. Retry with an all-7 official photo",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58809",
-    "reason": "same BTS in São Paulo EP.1 link as tg-Crazy_Koreans_505562, held for the same photo reason (rule 5); repeat (rule 11)",
-    "run": "2026-12-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_505564",
     "reason": "Run BTS episode clip (Namjoon asks who is best player): part of the same held São Paulo EP.1 digest, no all-7 photo (rules 5, 12)",
     "run": "2026-12-25"
