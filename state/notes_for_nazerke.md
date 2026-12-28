@@ -1216,3 +1216,10 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 ## 2026-12-27 run (candidates: Crazy_Koreans 506054 to 506078): no posts queued
 
 - All 10 candidates are fan remarks from the Crazy_Koreans aggregator, mostly about Jakarta Day-1 fan photos (jokes, admiration, a scene comment). None has a news fact or an official or second-outlet source. All logged as skipped under rule 12b.
+
+## 2026-12-28 run (candidates: Crazy_Koreans 506726 to 506729 and 506735 to 506739, koreaworld111 58855): no posts queued
+
+1. **ARIRANG IN NEW JERSEY release-day Weverse update (Crazy_Koreans 506735, plus the RM, V and V-variant clips 506737 to 506739).** This is official Weverse content relayed by a fan channel, and it looks like the release day for the New Jersey member versions. I did not post because the only local still (media/tg-Crazy_Koreans_506735_0.jpg) is a title card with no member in it, and WebSearch found no December photo of all 7 credited to BIGHIT MUSIC. Rule 5 cannot be met. To post it, send an official all-7 photo (or a member-version still with a caption that names the member) and I will write it. The release time in Almaty is not in the candidates; the Weverse notice (notice 41891 / 41894, per the 17 Dec note) gives 28 Dec KST.
+2. **Jakarta Day-2 recap (Crazy_Koreans 506727, duplicate 506728).** Surprise songs and speech translations. WebSearch found no outlet confirming the setlist for 27 Dec, so nothing posted. Official Jakarta photos were already posted (506592).
+3. **SUGA Instagram stories (koreaworld111 58855).** The caption is only "Шуга stories inst" with a link. I could not confirm from the frames which member is pictured, so I did not use them. If a caption naming the member and the story text can be found, it is a valid member-post item.
+4. **Schedule list (Crazy_Koreans 506726).** Mostly unconfirmed future dates and presale items with no official source (rule 16). Not posted.

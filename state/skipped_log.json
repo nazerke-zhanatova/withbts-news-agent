@@ -2498,5 +2498,55 @@
     "id": "tg-btsnewsru0_84831",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506726",
+    "reason": "aggregator schedule list (12): mostly unconfirmed future dates and ticket/presale-type items with no official source (rule 16); the Jakarta cinema live was already posted",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506727",
+    "reason": "aggregator recap (12): Jakarta Day-2 surprise songs and member speech translations; no official source and no second outlet found (WebSearch 28 Dec); fan-shot photos only",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506728",
+    "reason": "duplicate recap of 506727 (rule 11/12)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506729",
+    "reason": "holiday greeting with a fan video and photo; no news fact (rule 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-koreaworld111_58855",
+    "reason": "caption only 'Шуга stories inst' with a link; no content of the stories known, and the two local frames cannot be confirmed as SUGA from a caption (rule 5)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506735",
+    "reason": "Weverse release-day update (New Jersey) is official, but the only local still is a title card with no members and no all-7 photo was found (WebSearch 28 Dec); held, see notes_for_nazerke.md",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506736",
+    "reason": "Weverse City Interview video relay with no text; content unverified and no member photo (rules 2, 5)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506737",
+    "reason": "single-member (RM) Weverse variant clip of the same New Jersey release; held with the release post for the same photo reason (rules 5, 5c)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506738",
+    "reason": "single-member (V) Weverse variant clip of the same New Jersey release; held with the release post (rules 5, 5c)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506739",
+    "reason": "single-member (V) Weverse variant clip of the same New Jersey release; held with the release post (rules 5, 5c)",
+    "run": "2026-12-28"
   }
 ]
