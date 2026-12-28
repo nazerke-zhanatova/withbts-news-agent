@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505485",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505487",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58789",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-koreaworld111_58791",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505504",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505526",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505532",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-btsnewsru0_84730",
-    "reason": "aggregator item: IShowSpeed backstage video, no 2nd reliable outlet; overlaps already posted Singapore IShowSpeed news",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-btsnewsru0_84750",
-    "reason": "member Stories screenshots from a fan account (uarmyhope), no caption content, private home scene; not usable news",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505433",
-    "reason": "airport/reporter greeting clip; departure for Jakarta already posted (bts-jakarta-departure-1225), no new news",
-    "run": "2026-12-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_505434",
     "reason": "Jin-only airport photos; departure already posted with all 7; personal travel content, no official news",
     "run": "2026-12-25"
