@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505604",
-    "reason": "Christmas gifts exchanged between a member and a friend actor: personal life (rule 3)",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-koreaworld111_58810",
     "reason": "j-hope Instagram stories: caption gives no content, frame shows only a venue screen with no member; content unverified (rules 2, 5)",
     "run": "2026-12-26"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_506835",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506838",
     "reason": "filter: not about BTS",
     "run": "2026-12-28"
   }
