@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505489",
-    "reason": "V airport photos (styling comment), personal travel content; no official news",
-    "run": "2026-12-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_505498",
     "reason": "airport interview clip (Hoseok, season greetings, Louis Vuitton Instagram gift remark); no official news, gift mention only",
     "run": "2026-12-25"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_506731",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506733",
     "reason": "filter: same story already looked at",
     "run": "2026-12-28"
   }
