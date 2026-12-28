@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505596",
-    "reason": "Jimin and j-hope football clip from BTS in São Paulo episode: same held story, no all-7 official photo (rules 5, 12)",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_505597",
     "reason": "Fan channel announcement about moving to MAX messenger, not BTS news (rule 12a)",
     "run": "2026-12-26"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_506770",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506792",
+    "reason": "filter: not about BTS",
     "run": "2026-12-28"
   }
 ]
