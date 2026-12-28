@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58844",
     "reason": "filter: link already used in a post",
     "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506588",
+    "reason": "aggregator (12b): fan-captioned clip of Jung Kook and V joking about photoshoot photos on an iPad; no news fact, no official source, speculation about a shoot (rules 1, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506590",
+    "reason": "V personal story about a past crush who married; personal life, not news (rule 3)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506596",
+    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a fan joke caption; no news fact, concert already covered by the official Jakarta photos post tg-Crazy_Koreans_506592 (rules 1, 8, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506598",
+    "reason": "aggregator (12b): fan photos of members from Jakarta Day-2 with fan commentary; no news fact, concert already covered (rules 1, 8, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506602",
+    "reason": "aggregator (12b): fan photo set from Jakarta Day-2 with a fan comment on a member's eyes; no news fact, concert already covered (rules 1, 8, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506610",
+    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a fan reaction caption; no news fact, concert already covered (rules 1, 8, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506614",
+    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a joke caption; no news fact, concert already covered (rules 1, 8, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506618",
+    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a fan remark about Jung Kook; no news fact, concert already covered (rules 1, 8, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506624",
+    "reason": "fan caption claims a stylist-of-the-year award for BTS stylists; WebSearch found no such award and no second outlet (rule 1, rule 2)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506626",
+    "reason": "aggregator (12b): single fan photo of Jin from Jakarta Day-2 with a fan remark; no news fact (rules 1, 12b)",
+    "run": "2026-12-28"
   }
 ]
