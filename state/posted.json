@@ -3204,5 +3204,24 @@
       "instagram": "18122285788817398",
       "threads": "18123213478797492"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_506757",
+    "time": "2026-12-29T03:26+05:00",
+    "headline": "V Compose Coffee постерінде",
+    "category": "other",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/506757"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "Compose Coffee"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19756",
+      "instagram": "17920343958667307",
+      "threads": "17915363283600687"
+    }
   }
 ]
