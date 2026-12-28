@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505479",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505481",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505483",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-25"
-  },
-  {
     "id": "tg-Crazy_Koreans_505485",
     "reason": "filter: same story already looked at",
     "run": "2026-12-25"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_506614",
     "reason": "aggregator: joke remark with individual fan photos from Jakarta Day-2; no news fact (rules 5, 12b)",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506591",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506592",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-28"
+  },
+  {
+    "id": "tg-koreaworld111_58844",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-28"
   }
 ]
