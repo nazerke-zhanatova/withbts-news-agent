@@ -1230,3 +1230,7 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 - **GQ Korea AP Music Sessions with j-hope (Crazy_Koreans 506801).** Same event as the 9 Dec post (tg-Crazy_Koreans_501201). Not reposted.
 - **Other items:** a fan-shot Jimin photo dump, a Jung Kook fan clip, a MAX channel promo, a giveaway, a fan project for V's birthday, and HYBE chairman prosecution news (business/legal). Logged as skipped.
 - The Jakarta cinema reminder (506815, 506817) matches the 16 Dec post (tg-Crazy_Koreans_502960).
+
+## 2026-12-29 run (candidates: Crazy_Koreans 506890 to 506905, 10 items, all aggregator): no posts queued
+
+All 10 items are fan commentary, fancams or soundcheck clips from one fan channel. None has an official or news source, so under rule 12b none becomes a digest. Logged as skipped. Nothing else to report.
