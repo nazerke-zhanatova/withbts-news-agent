@@ -1223,3 +1223,10 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 2. **Jakarta Day-2 recap (Crazy_Koreans 506727, duplicate 506728).** Surprise songs and speech translations. WebSearch found no outlet confirming the setlist for 27 Dec, so nothing posted. Official Jakarta photos were already posted (506592).
 3. **SUGA Instagram stories (koreaworld111 58855).** The caption is only "Шуга stories inst" with a link. I could not confirm from the frames which member is pictured, so I did not use them. If a caption naming the member and the story text can be found, it is a valid member-post item.
 4. **Schedule list (Crazy_Koreans 506726).** Mostly unconfirmed future dates and presale items with no official source (rule 16). Not posted.
+
+## 2026-12-29 run (candidates: Crazy_Koreans 506801 to 506828): no posts queued
+
+- **Agust D "Haegeum" 900M Spotify (Crazy_Koreans 506807).** Only a fan repost says 900M. WebSearch found the 500M (Mar 2025) and 800M (Mar 2026) milestones, and a tracker showing about 890.7M on 4 Dec 2026, but no report of 900M. Also the only local frame has no caption naming who is pictured, so the member rule cannot be met. If a reliable outlet or an official post confirms 900M, a post with an official SUGA photo can go out.
+- **GQ Korea AP Music Sessions with j-hope (Crazy_Koreans 506801).** Same event as the 9 Dec post (tg-Crazy_Koreans_501201). Not reposted.
+- **Other items:** a fan-shot Jimin photo dump, a Jung Kook fan clip, a MAX channel promo, a giveaway, a fan project for V's birthday, and HYBE chairman prosecution news (business/legal). Logged as skipped.
+- The Jakarta cinema reminder (506815, 506817) matches the 16 Dec post (tg-Crazy_Koreans_502960).
