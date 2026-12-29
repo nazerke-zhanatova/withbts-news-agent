@@ -3268,5 +3268,25 @@
       "instagram": "18097273670686423",
       "threads": "18082732208745980"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58866",
+    "time": "2026-12-29T21:28+05:00",
+    "headline": "V-дің туған күні: соло әндері",
+    "category": "birthday",
+    "source_urls": [
+      "https://t.me/koreaworld111/58866",
+      "https://www.instagram.com/share/GzlHpV4MZ"
+    ],
+    "credits": [
+      "koreaworld111",
+      "Billboard Korea"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19759",
+      "instagram": "18087123980752083",
+      "threads": "18403658269164887"
+    }
   }
 ]
