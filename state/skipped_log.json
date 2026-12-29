@@ -2498,5 +2498,40 @@
     "id": "tg-Crazy_Koreans_506800",
     "reason": "Spotify Korea weekly chart placement: not confirmed by a second source",
     "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506801",
+    "reason": "aggregator repost of GQ Korea AP Music Sessions with j-hope; same event already posted (tg-Crazy_Koreans_501201)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506802",
+    "reason": "aggregator (12b): member story repost with no caption content; empty repost",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506807",
+    "reason": "aggregator: Agust D Haegeum 900M Spotify streams not confirmed; search found only the 500M milestone (Mar 2025), no second source",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506808",
+    "reason": "aggregator (12b): fan photo dump of Jimin from Jakarta Day-2, no news; official Jakarta photos already posted",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506811",
+    "reason": "aggregator (12b): fan-filmed clip of Jung Kook's reaction with fan commentary; no news fact, fan video",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506812",
+    "reason": "channel promo (move to MAX messenger), not news",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506815",
+    "reason": "HYBE MERCH reminder of ARIRANG cinema broadcast on 29 Dec; already posted (tg-Crazy_Koreans_502960, cinema broadcast post)",
+    "run": "2026-12-29"
   }
 ]
