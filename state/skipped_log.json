@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505735",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_505736",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-26"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-btsnewsru0_84878",
     "reason": "filter: link already used in a post",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506884",
+    "reason": "filter: not about BTS",
     "run": "2026-12-29"
   }
 ]
