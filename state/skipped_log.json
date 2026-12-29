@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_506843",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506767",
+    "reason": "photo-only repost of a brand photo (IGIN) with no details; brand origin not confirmed",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506768",
+    "reason": "fan photo/fancam content from Jakarta concert, fan edits not allowed",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506771",
+    "reason": "Melon weekly popularity award: only one outlet (StarNews AI translation) found, no second source",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506772",
+    "reason": "V Spotify 23M followers: no second reliable outlet found, figure unconfirmed",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506773",
+    "reason": "giveaway advertisement (#Реклама), unofficial",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506774",
+    "reason": "fan edit fancam compilation, fan edits not allowed",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506783",
+    "reason": "fan edit fancam compilation part 2, fan edits not allowed",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506798",
+    "reason": "fan-organized Jakarta motorcade: single outlet, no second source found",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506799",
+    "reason": "alcohol brand pop-up with member (no alcohol promotion); single outlet; Japan version already posted",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506800",
+    "reason": "Spotify Korea weekly chart placement: not confirmed by a second source",
+    "run": "2026-12-29"
   }
 ]
