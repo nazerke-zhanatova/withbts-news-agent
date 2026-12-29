@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505729",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505730",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505731",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505733",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505734",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_505735",
     "reason": "filter: not about BTS",
     "run": "2026-12-26"
@@ -2497,6 +2472,31 @@
   {
     "id": "tg-Crazy_Koreans_506847",
     "reason": "MURI record not confirmed by a second source; fan installation, no member news",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506836",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506837",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506840",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506844",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-btsnewsru0_84878",
+    "reason": "filter: link already used in a post",
     "run": "2026-12-29"
   }
 ]
