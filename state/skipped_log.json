@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505885",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505886",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505888",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505889",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505890",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505893",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505897",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505898",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_505899",
     "reason": "filter: not about BTS",
     "run": "2026-12-26"
@@ -2497,6 +2457,91 @@
   {
     "id": "tg-Crazy_Koreans_507058",
     "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507061",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507062",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507065",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507066",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507067",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507068",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507070",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507071",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58858",
+    "reason": "J-hope soundcheck stories; no verifiable member photo (only a crowd shot), low news value",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58859",
+    "reason": "soundcheck photos are fan-watermarked; members not identifiable, no confirmed group photo",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58870",
+    "reason": "duplicate of tg-koreaworld111_58858 (same J-hope soundcheck story)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507021",
+    "reason": "fan-filmed clip of members chatting with ARMY; no event or date named, trivial",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507022",
+    "reason": "speculation about Jimin's new look, fan talk",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507023",
+    "reason": "meme-style fan reaction, not news",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507026",
+    "reason": "fan-filmed stage moment and outfit comment; event and date not named in candidate",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507027",
+    "reason": "outfit comment from fan post, no news, event not named",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507032",
+    "reason": "fan-filmed singing clip, event and date not named, unverified",
     "run": "2026-12-29"
   }
 ]
