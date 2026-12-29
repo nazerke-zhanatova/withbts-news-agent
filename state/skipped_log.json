@@ -1,75 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505810",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505814",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505815",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505816",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505817",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-btsnewsru0_84811",
-    "reason": "Suga Jakarta arrival: only 'reportedly' in detik; no verified Suga photo (airport photos show unidentified members, no captions)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-btsnewsru0_84821",
-    "reason": "fan account (uarmyhope) Instagram story screenshot 'Welcome to Indonesia', no member content",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58813",
-    "reason": "Jimin Instagram stories video: no caption or content description, still frame is a photo-booth image, member not confirmed",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58814",
-    "reason": "Jakarta D1 soundcheck: fan-watermarked frames, no photo shows all 7 members for group news, identities unclear",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505770",
-    "reason": "fan chant remark, no media of substance, duplicate of 505779 topic",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505772",
-    "reason": "fan-filmed concert clip; still does not clearly confirm Jimin, no official source",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505776",
-    "reason": "fan banter/meme about ARMY, not news",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505777",
-    "reason": "fan-filmed concert clip; still too small to confirm Jin, no official source",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505779",
-    "reason": "fan-filmed fanchant clip, no substance beyond concert mood",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_505780",
     "reason": "fan-made clip of Jin's part, fan edit style, not news",
     "run": "2026-12-26"
@@ -2496,6 +2426,76 @@
   },
   {
     "id": "tg-Crazy_Koreans_506961",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506973",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506974",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506976",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506977",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506979",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506980",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506982",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506985",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506988",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506989",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506991",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-btsnewsru0_84881",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506993",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506995",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
   }
