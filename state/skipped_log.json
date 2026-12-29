@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58884",
     "reason": "filter: same story already looked at",
     "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507141",
+    "reason": "fan-recorded speech translation from the Jakarta 3rd show (aggregator); WebSearch found no news report of the 3rd show speeches; no official or 2-outlet source (rules 1, 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507143",
+    "reason": "fan-recorded speech translation from the Jakarta 3rd show (aggregator); WebSearch found no news report of it; no official or 2-outlet source (rules 1, 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507144",
+    "reason": "fan-recorded speech translation from the Jakarta 3rd show (aggregator); WebSearch found no news report of it; no official or 2-outlet source (rules 1, 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507148",
+    "reason": "fan-recorded speech translation from the Jakarta 3rd show (aggregator); WebSearch found no news report of it; no official or 2-outlet source (rules 1, 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507142",
+    "reason": "fan-shot Cypher 4 clip; WebSearch found no report of it at the Jakarta shows; no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507145",
+    "reason": "fan-shot clip of the Jakarta show with commentary; no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507147",
+    "reason": "fan-shot full version of the Cypher 4 clip; no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58871",
+    "reason": "V birthday hashtag list only; no news content",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507149",
+    "reason": "birthday hashtag list only; no news content",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507150",
+    "reason": "unconfirmed hint of a future vlog; speculation, no official or news source (rule 3)",
+    "run": "2026-12-29"
   }
 ]
