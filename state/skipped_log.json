@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506078",
-    "reason": "aggregator (12b): fan joke about a filmed scene with fan photos of Jakarta Day-1; no news fact, no official source",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506135",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506137",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506148",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506157",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
@@ -2496,6 +2476,26 @@
   },
   {
     "id": "tg-koreaworld111_58874",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58875",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58877",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58881",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58884",
     "reason": "filter: same story already looked at",
     "run": "2026-12-29"
   }
