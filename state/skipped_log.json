@@ -1,55 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506009",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-koreaworld111_58831",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506044",
-    "reason": "aggregator (12b): fan comment with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted (digest-tg-Crazy_Koreans_505954)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506048",
-    "reason": "aggregator (12b): fan joke with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted (digest-tg-Crazy_Koreans_505954)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506054",
-    "reason": "aggregator (12b): fan chat invitation to discuss RM with a fan photo; no news fact, no official source",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506055",
-    "reason": "aggregator (12b): fan comment on V's outfit accents with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506059",
-    "reason": "aggregator (12b): fan joke about Jung Kook with a fan photo; no news fact, no official source",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506060",
-    "reason": "aggregator (12b): fan remark about j-hope with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506062",
-    "reason": "aggregator (12b): fan joke about Jin with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506067",
-    "reason": "aggregator (12b): fan remark about a group hug with fan photos of Jakarta Day-1; no news fact, Jakarta Day-1 already posted",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506071",
     "reason": "aggregator (12b): fan admiration of member photos with fan photos; no news fact, no official source",
     "run": "2026-12-27"
