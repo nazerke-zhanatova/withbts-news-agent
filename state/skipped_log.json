@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505608",
-    "reason": "Sound-check setlist guess (Yet to Come) from fan channel: speculation (rule 3)",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_505610",
     "reason": "Singapore concert fan photos: concert already covered with official photos; fan photos not usable (rules 1, 5)",
     "run": "2026-12-26"
@@ -2498,5 +2493,10 @@
     "id": "tg-Crazy_Koreans_506842",
     "reason": "filter: not about BTS",
     "run": "2026-12-28"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506843",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
   }
 ]
