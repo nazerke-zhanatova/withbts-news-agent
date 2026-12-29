@@ -1,70 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505999",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58822",
-    "reason": "RM Instagram story link only; the photo is a photo-booth card with no caption detail and members cannot be identified",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58823",
-    "reason": "fan-filmed Jakarta Day-1 frame, too small to identify the member; fan footage not used as video (rule 5c)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58824",
-    "reason": "fan-filmed Jakarta Day-1 frame, too small to identify the member; fan footage not used as video (rule 5c)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58825",
-    "reason": "fan-filmed Jakarta Day-1 frame, member not identifiable; fan footage not used as video (rule 5c)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58827",
-    "reason": "fan-filmed Jakarta Day-1 frame, member not identifiable; fan footage not used as video (rule 5c)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505952",
-    "reason": "three members on stage, caption does not name the one pictured; cannot identify the member (rule 5)",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58823",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58824",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58825",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-koreaworld111_58827",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505954",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-26"
-  },
-  {
-    "id": "tg-Crazy_Koreans_505956",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-Crazy_Koreans_505958",
     "reason": "filter: link already used in a post",
     "run": "2026-12-26"
@@ -2496,6 +2431,71 @@
   },
   {
     "id": "tg-Crazy_Koreans_507085",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507086",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507087",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507088",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507089",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507091",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507092",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507093",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507094",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507095",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507098",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507099",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507102",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507103",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
   }
