@@ -3244,5 +3244,29 @@
       "instagram": "17917955478570112",
       "threads": "18098094656669659"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_506840",
+    "time": "2026-12-29T15:28+05:00",
+    "headline": "V Spotify-да 23 миллион жазылушы",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/506840",
+      "https://t.me/btsnewsru0/84878",
+      "https://www.starnewskorea.com/en/music/2026/12/28/2026122807030671814"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "btsnewsru0",
+      "agustd",
+      "StarNews",
+      "BIGHIT MUSIC"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19758",
+      "instagram": "18097273670686423",
+      "threads": "18082732208745980"
+    }
   }
 ]
