@@ -2498,5 +2498,45 @@
     "id": "tg-Crazy_Koreans_506874",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506836",
+    "reason": "minor: profile photo change only, no verifiable detail; folded out of digest",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506837",
+    "reason": "duplicate of tg-Crazy_Koreans_506836",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506839",
+    "reason": "schedule list from aggregator only; event dates need official source (rule 16)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506841",
+    "reason": "duplicate of tg-Crazy_Koreans_506840 (covered in digest)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506844",
+    "reason": "fan-channel greeting text, no clear news fact",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506845",
+    "reason": "fan-organised Bangkok event, not official news; birthday item for later run",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506846",
+    "reason": "fan banners in Jakarta, not official news",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_506847",
+    "reason": "MURI record not confirmed by a second source; fan installation, no member news",
+    "run": "2026-12-29"
   }
 ]
