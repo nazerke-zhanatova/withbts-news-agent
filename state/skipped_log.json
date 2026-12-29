@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_505619",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-26"
-  },
-  {
     "id": "tg-btsnewsru0_84763",
     "reason": "filter: same story already looked at",
     "run": "2026-12-26"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_506813",
     "reason": "filter: link already used in a post",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-btsnewsru0_84875",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-29"
   }
 ]
