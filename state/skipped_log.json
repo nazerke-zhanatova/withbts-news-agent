@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506071",
-    "reason": "aggregator (12b): fan admiration of member photos with fan photos; no news fact, no official source",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506074",
-    "reason": "aggregator (12b): fan comment on a member's energy with fan photos of Jakarta Day-1; no news fact",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506076",
-    "reason": "aggregator (12b): fan question about a film scene with fan photos; no news fact, no official source",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506078",
     "reason": "aggregator (12b): fan joke about a filmed scene with fan photos of Jakarta Day-1; no news fact, no official source",
     "run": "2026-12-27"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_507122",
     "reason": "fan photos of a stadium birthday celebration; WebSearch found no report of it; no official or news source",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58872",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507156",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-koreaworld111_58874",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-29"
   }
 ]
