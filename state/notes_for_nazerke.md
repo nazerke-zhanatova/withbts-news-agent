@@ -1234,3 +1234,8 @@ All 10 are @Crazy_Koreans aggregator items with fan-taken Singapore Day-1 photos
 ## 2026-12-29 run (candidates: Crazy_Koreans 506890 to 506905, 10 items, all aggregator): no posts queued
 
 All 10 items are fan commentary, fancams or soundcheck clips from one fan channel. None has an official or news source, so under rule 12b none becomes a digest. Logged as skipped. Nothing else to report.
+
+## 2026-12-29 run (candidates: Crazy_Koreans 507080 to 507122, 11 items, all aggregator): no posts queued
+
+- Fan clips and fan photos of the Cypher pt.4, Killin' It Girl, Dynamite and the stadium birthday celebration for Tae. WebSearch found no report of these moments at the ARIRANG shows, so no digest. If an official post (BIGHIT MUSIC, Weverse, a member) or two outlets report the Tae birthday celebration at the Jakarta shows, it can be posted with official photos.
+- 507080 shows a member as a passenger in a car on a private trip: skipped as personal life (rule 3).

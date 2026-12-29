@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_507146",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507080",
+    "reason": "private life: member in a car as a passenger, private trip; fan-shot, no official or news source",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507090",
+    "reason": "fan-shot clip, no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507096",
+    "reason": "fan-shot clip of a song fragment, no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507097",
+    "reason": "meme-style fan clip, no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507115",
+    "reason": "fan-shot Cypher pt.4 clip; WebSearch found no report of it at the ARIRANG shows; no official or news source",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507118",
+    "reason": "fan-shot clip of a birthday message; no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507119",
+    "reason": "fan commentary on a fan clip; opinion, no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507120",
+    "reason": "fan commentary on a fan clip; opinion, no official or news source (rule 12b)",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507121",
+    "reason": "fan-shot choreography clip; WebSearch found no report of it; no official or news source",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507122",
+    "reason": "fan photos of a stadium birthday celebration; WebSearch found no report of it; no official or news source",
+    "run": "2026-12-29"
   }
 ]
