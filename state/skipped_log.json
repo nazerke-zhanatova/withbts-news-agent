@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506041",
-    "reason": "aggregator (12b): fan commentary on Jung Kook with fan photos of Jakarta Day-1; no news fact, no official source",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506009",
     "reason": "filter: link already used in a post",
     "run": "2026-12-27"
@@ -2496,6 +2491,11 @@
   },
   {
     "id": "tg-Crazy_Koreans_507136",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507146",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
   }
