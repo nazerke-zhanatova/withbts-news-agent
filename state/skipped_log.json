@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_507508",
     "reason": "filter: not about BTS",
     "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507427",
+    "reason": "members back home at Incheon (private travel, not a concert city arrival); New Year greeting clip only",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507428",
+    "reason": "New Year greeting clip from airport; no news content, private travel moment",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507429",
+    "reason": "airport photos of members returning home to Korea; private travel, not a tour or event arrival",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507432",
+    "reason": "fan birthday messages at airport; V birthday already posted (tg-koreaworld111_58873); private travel",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507433",
+    "reason": "airport birthday greeting clip; V birthday already posted; private travel",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507434",
+    "reason": "reporter's personal question about a member's outfit; negative and personal, no news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507435",
+    "reason": "return home and birthday update; birthday already posted (tg-koreaworld111_58873); return home is private travel",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507436",
+    "reason": "Jimin airport photo at return home; private travel, caption from fansite not verified by a second source",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507446",
+    "reason": "airport arrival at home with member interactions; private travel, no official source, birthday already posted",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58911",
+    "reason": "media plan to livestream the members' home airport arrival; private travel, no event",
+    "run": "2026-12-30"
   }
 ]
