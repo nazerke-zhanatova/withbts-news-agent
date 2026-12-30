@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_507189",
     "reason": "filter: same story already looked at",
     "run": "2026-12-29"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507151",
+    "reason": "fan birthday greeting plus Jakarta Day-3 fan photo; no news beyond the official V birthday greeting, which is covered by queue/tg-koreaworld111_58873 (rules 11, 12)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507152",
+    "reason": "Jakarta Day-3 surprise songs (Blue and Grey, CYPHER 4) from a fan repost; WebSearch found no outlet report of this setlist and no official source (rules 1, 12b)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507153",
+    "reason": "fan-recorded final-speech translation from Jakarta Day-3; no official or second-outlet source found (rules 1, 12b), same as 507148",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507155",
+    "reason": "fan video of members dancing with fan commentary; fan clip, not official or news (rules 1, 5c, 12b)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507157",
+    "reason": "repost of the official account's V birthday update; same news as queue/tg-koreaworld111_58873, used as a source there (rule 11)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507158",
+    "reason": "fan note that V can be greeted on Weverse; same V birthday news, covered by queue/tg-koreaworld111_58873 (rules 8, 12b)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507159",
+    "reason": "fan-shared V vlog video with no identified original post; no official or news source found (rules 1, 5c)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507160",
+    "reason": "in-game birthday event posted by the BTS Island game account; a game account is not an allowed source (rules 1, 17)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507161",
+    "reason": "fan clip joke about V's self-crowning; personal banter, no news fact (rules 3, 12b)",
+    "run": "2026-12-30"
   }
 ]

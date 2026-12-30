@@ -1239,3 +1239,9 @@ All 10 items are fan commentary, fancams or soundcheck clips from one fan channe
 
 - Fan clips and fan photos of the Cypher pt.4, Killin' It Girl, Dynamite and the stadium birthday celebration for Tae. WebSearch found no report of these moments at the ARIRANG shows, so no digest. If an official post (BIGHIT MUSIC, Weverse, a member) or two outlets report the Tae birthday celebration at the Jakarta shows, it can be posted with official photos.
 - 507080 shows a member as a passenger in a car on a private trip: skipped as personal life (rule 3).
+
+## 2026-12-30 run (candidates: Crazy_Koreans 507151 to 507161 and koreaworld111 58873): 1 post queued
+
+- **V birthday greeting (queue/tg-koreaworld111_58873.json, category birthday).** The official greeting («Congratulations! Happy V Day») is relayed by two fan channels with links to the BTS account on Instagram and X, which I could not open (login). The text is only the greeting; no other facts are used. The cover is the "Happy Birthday V" card in media/tg-koreaworld111_58873_0.jpg, credited to bts.bighitofficial. I could not confirm from the file that it is the official card and not a fan design. The Read shows only V. If you see it is a fan design, hold or delete the post.
+- Earlier today a V birthday post (tg-koreaworld111_58866, solo songs) was already published, so this one is a separate greeting. Check that the two posts are not too close.
+- The Jakarta Day-3 setlist claim (Blue and Grey, CYPHER 4) has no outlet report found by WebSearch, so it was skipped.
