@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506522",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506529",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506531",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_507564",
     "reason": "repeats V birthday news already published today (tg-koreaworld111_58873); Elle Taiwan quote compilation",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507622",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507631",
+    "reason": "filter: not about BTS",
     "run": "2026-12-30"
   }
 ]
