@@ -1254,3 +1254,10 @@ All 10 items are fan commentary, fancams or soundcheck clips from one fan channe
 4. **Skipped:** Spotify Premium promo (507172), fan birthday letters (507173, 507174), fan Jakarta clips (koreaworld111 58886, 58888).
 
 The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cover the birthday news, so this batch adds nothing new.
+
+## 2026-12-30 run (candidates: Crazy_Koreans 507448 to 507487): no posts queued
+
+1. **Jimin Weverse post (tg-Crazy_Koreans_507461).** Real official news: Jimin wrote on Weverse (Dec 30, 08:22) that he finished the year's last performance well and thanked ARMY. Held because the only photo is the photocard in his own post, and its subject is not captioned. The StarNews Jakarta photo is from a fan account on X, and WebSearch found no BIGHIT or news photo of Jimin for this. If you confirm the photocard is Jimin, or approve a specific photo, a short post can go out. The matching Weverse post is also in photo_library (koreaworld111 58957).
+2. **V "Post" part 1 and part 2 (tg-Crazy_Koreans_507466, 507474).** V posted on 2026.12.30 (8 photos, then a video). The candidates have no caption text, and the first photo is a childhood picture with no caption naming who is in it. Not posted until the content and the photo owner are confirmed.
+3. **Skipped as private travel:** Incheon Airport photos of Jung Kook, j-hope and Jimin (507458, 507484, 507487, 507448). Not an official tour or concert-city arrival, so Nazerke's exception does not apply.
+4. **Skipped:** V profile photo change (507483), and the V birthday greeting from Crazy_Koreans (507460), which repeats tg-koreaworld111_58873.

@@ -2498,5 +2498,50 @@
     "id": "tg-koreaworld111_58951",
     "reason": "filter: not about BTS",
     "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507448",
+    "reason": "private travel: Incheon Airport arrival photos, not an official tour or concert-city arrival; fan caption only",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507458",
+    "reason": "private travel: Incheon Airport photos of Jung Kook, no official statement",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507460",
+    "reason": "duplicate: V birthday greeting already covered by tg-koreaworld111_58873 (posted today)",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507461",
+    "reason": "held: Jimin Weverse post is real news, but no photo of Jimin verified for this post (Weverse card subject not captioned, StarNews photo is from a fan account); see notes_for_nazerke",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507466",
+    "reason": "held: V Post part 1, no caption text in candidate, photos not verified as V; see notes_for_nazerke",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507474",
+    "reason": "held: V Post part 2 (video), no caption text in candidate; see notes_for_nazerke",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507483",
+    "reason": "not worth posting: V profile photo change only",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507484",
+    "reason": "private travel: Incheon Airport photos of j-hope, fan commentary only",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507487",
+    "reason": "private travel: airport greeting and look reposts from Herald Muse Korea (aggregator item), not a tour arrival",
+    "run": "2026-12-30"
   }
 ]
