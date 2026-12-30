@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506428",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-koreaworld111_58835",
-    "reason": "aggregator (12b): soundcheck Jakarta D2 photos and clips from individual fan accounts (gees.eyes, dianesjavier, 7cosmos_bts); no official or news source, soundcheck not news in itself, no verifiable all-7 photo (rules 1, 5, 12)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506392",
-    "reason": "aggregator (12b): fan-filmed fancam of Yoongi solo in Merry go Round, Jakarta D2; no official or news source, fan video (rules 1, 5c, 12)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506393",
-    "reason": "aggregator (12b): fan-filmed fancam of V on screens during Merry go Round; no official or news source, fan video (rules 1, 5c, 12)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506395",
-    "reason": "aggregator (12b): fan-filmed fancam of V vocals; no news fact, no official source (rules 1, 5c, 12)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506398",
-    "reason": "aggregator (12b): fan-filmed close-up of V outfit and dance; fan commentary, no news fact (rules 1, 5c, 12)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506400",
-    "reason": "aggregator (12b): fan-filmed fancam of Jimin vocals in Merry go Round; no official or news source (rules 1, 5c, 12)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506401",
-    "reason": "aggregator (12b): fan praise of RM stage look with fan clip; opinion, no news fact (rules 1, 12)",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506402",
     "reason": "aggregator (12b): fan-filmed clip of ARMY cheering at intermission; fan commentary, no news fact (rules 1, 12)",
     "run": "2026-12-27"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_507487",
     "reason": "private travel: airport greeting and look reposts from Herald Muse Korea (aggregator item), not a tour arrival",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507447",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507466",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507474",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507487",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507501",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507511",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507513",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507515",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-30"
   }
 ]
