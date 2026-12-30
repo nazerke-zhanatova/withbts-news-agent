@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_507601",
     "reason": "filter: not about BTS",
     "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507509",
+    "reason": "member airport arrival home after tour, private travel (rule 3); no concert-city arrival",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507517",
+    "reason": "airport Q&A clip about clothing/shoulder, gossip-style personal content; no news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507518",
+    "reason": "j-hope 'Adios 2026' post: attached photos could not be confirmed as j-hope, no official or second source for the post; no photo for rule 5",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507529",
+    "reason": "j-hope 'Adios 2026' part 2 of same post; same photo problem as 507518",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58917",
+    "reason": "j-hope 'Adios 2026' post (same as 507518); photos not confirmed as j-hope",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58927",
+    "reason": "j-hope 'Adios 2026' post repeat; same photo problem",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507540",
+    "reason": "empty repost of own story, no news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58957",
+    "reason": "Jimin Weverse post (last performance of year): only photo is a photocard print, identity not 100% certain (rule 5); held for manual photo",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507542",
+    "reason": "Eyes Magazine V birthday compilation: V birthday already posted (tg-koreaworld111_58873); repackaged old photos",
+    "run": "2026-12-30"
   }
 ]
