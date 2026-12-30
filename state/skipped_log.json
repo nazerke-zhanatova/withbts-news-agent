@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506347",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506348",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506350",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
@@ -2497,6 +2487,66 @@
   {
     "id": "tg-Crazy_Koreans_507311",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507426",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507437",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58894",
+    "reason": "Jin's Weverse birthday reply to V; V's birthday already covered by today's post (tg-koreaworld111_58873); candidate photo shows a fan post about Taehyung, not Jin, so no usable photo",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58905",
+    "reason": "Media plan for an Incheon live broadcast; return home is private travel (not a concert city) and the report is unconfirmed",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58906",
+    "reason": "V birthday music video marathon: could not verify with WebSearch; candidate photo does not clearly show who is pictured; birthday already covered",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58907",
+    "reason": "FC Bayern birthday greeting for V: club greeting, not news about member work",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58908",
+    "reason": "Fan TikTok clip from Jakarta concert day: fan content, not official",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507377",
+    "reason": "Fansite concert photo post: fan content, not news; fansite photos not usable",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507380",
+    "reason": "Fan joke post with fansite photos: fan content, not news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507388",
+    "reason": "Fansite concert photo post: fan content, not news; fansite photos not usable",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507390",
+    "reason": "Fansite concert photo post: fan content, not news; fansite photos not usable",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507397",
+    "reason": "Fansite concert photo post: fan content, not news; fansite photos not usable",
     "run": "2026-12-30"
   }
 ]
