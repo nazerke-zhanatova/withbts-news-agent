@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_507611",
     "reason": "filter: same story already looked at",
     "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507509",
+    "reason": "private travel: Incheon airport photos of j-hope, not an official tour or concert-city arrival",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507517",
+    "reason": "private travel and fan commentary: airport exchange with a reporter, no official news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58957",
+    "reason": "held: real Jimin Weverse post, but no verified photo of Jimin (only the Jakarta photocard, subject not captioned); same news as held tg-Crazy_Koreans_507461, see notes",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507542",
+    "reason": "repeats V birthday news already published today (tg-koreaworld111_58866, _58873); old magazine compilation",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507553",
+    "reason": "recap: Vogue Korea best-of December roundup, no new news beyond the Jung Kook December cover already held",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507558",
+    "reason": "recap: Vogue Korea year-end quotes from earlier interviews, no new news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58959",
+    "reason": "unclear: Namjoon Instagram stories share with no caption text, content cannot be verified",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58960",
+    "reason": "unclear: Namjoon Instagram stories share with no caption text, content cannot be verified",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507563",
+    "reason": "fan commentary: Taehyung thank-you in several languages, no official source",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507564",
+    "reason": "repeats V birthday news already published today (tg-koreaworld111_58873); Elle Taiwan quote compilation",
+    "run": "2026-12-30"
   }
 ]

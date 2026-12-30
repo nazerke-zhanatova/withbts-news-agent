@@ -1266,3 +1266,9 @@ The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cove
 
 1. **Jimin Weverse post (tg-Crazy_Koreans_507461), still held.** The Weverse screenshot names Jimin and the text is his own (Dec 30, 08:22). The only photo is the Jakarta photocard, and its subject is not captioned. The StarNews Jakarta photos are credited to a fan account on X, which rule 5 excludes. WebSearch found no BIGHIT, HYBE or news photo of Jimin for this. Nazerke: approve a specific photo, or confirm the photocard is Jimin, and a short post can go out.
 2. **Airport arrival items (507488, 507489, 507503, 507505):** private travel, fan commentary, or an aggregator recap with no new news. Logged as skipped.
+
+## 2026-12-30 third run (candidates: Crazy_Koreans 507509 to 507564 and koreaworld111 58957 to 58960): no posts queued
+
+1. **Jimin Weverse post (tg-koreaworld111_58957), still held.** Same news as tg-Crazy_Koreans_507461 above. Still no verified photo of Jimin: the only candidate photo is the Jakarta photocard (subject not captioned), and WebSearch found only fan-shot Jakarta photos on X, which rule 5 excludes. Nazerke: approve a specific photo of Jimin, and a short post can go out.
+2. **V birthday recaps (Eyes Magazine 507542, Elle Taiwan 507564):** the birthday is already covered by tg-koreaworld111_58866 and _58873 today, so these are skipped.
+3. **Skipped as unclear or not news:** Namjoon Instagram stories shares with no caption text (58959, 58960), a Taehyung thank-you relayed by a fan channel (507563), Jin and Jungkook airport items (507509, 507517), and Vogue Korea year-end recaps (507553, 507558).
