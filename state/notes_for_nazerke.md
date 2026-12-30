@@ -1245,3 +1245,12 @@ All 10 items are fan commentary, fancams or soundcheck clips from one fan channe
 - **V birthday greeting (queue/tg-koreaworld111_58873.json, category birthday).** The official greeting («Congratulations! Happy V Day») is relayed by two fan channels with links to the BTS account on Instagram and X, which I could not open (login). The text is only the greeting; no other facts are used. The cover is the "Happy Birthday V" card in media/tg-koreaworld111_58873_0.jpg, credited to bts.bighitofficial. I could not confirm from the file that it is the official card and not a fan design. The Read shows only V. If you see it is a fan design, hold or delete the post.
 - Earlier today a V birthday post (tg-koreaworld111_58866, solo songs) was already published, so this one is a separate greeting. Check that the two posts are not too close.
 - The Jakarta Day-3 setlist claim (Blue and Grey, CYPHER 4) has no outlet report found by WebSearch, so it was skipped.
+
+## 2026-12-30 run (candidates: Crazy_Koreans 507162 to 507175 and koreaworld111 58886 to 58889): no posts queued
+
+1. **Todd Owyoung iHeartRadio photos of V (tg-Crazy_Koreans_507162, tg-koreaworld111_58889).** Photos from the photographer's own account, reposted by two fan channels. Not an official, brand or news account, and WebSearch found no outlet covering these photos. Held (rule 1). If a news outlet reports them, or you approve it, a V birthday post with these photos can go out.
+2. **Jin's Weverse comment on V's birthday post (tg-Crazy_Koreans_507175).** Official member comment ("Happy birthday, bro~", Dec 29), but the only image is the Weverse screenshot with V's small profile picture. No allowed all-clear photo of Jin and V was found (rule 5). WebSearch found no second report. Held.
+3. **RM "Thank you for this year" post (tg-Crazy_Koreans_507167, 507170).** Fan repost. WebSearch found no RM post in December 2026, and the photos do not let me be certain who is pictured. Not posted.
+4. **Skipped:** Spotify Premium promo (507172), fan birthday letters (507173, 507174), fan Jakarta clips (koreaworld111 58886, 58888).
+
+The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cover the birthday news, so this batch adds nothing new.

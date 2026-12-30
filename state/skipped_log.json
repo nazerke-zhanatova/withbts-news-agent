@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_58904",
     "reason": "filter: same story already looked at",
     "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507162",
+    "reason": "photographer's own post (Todd Owyoung), not an official or news source; no second outlet found by WebSearch; V birthday already covered today",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58889",
+    "reason": "same photographer post as 507162 (fan repost), held with it",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507167",
+    "reason": "RM 'thank you for this year' post: no source found on RM's account, members in photos not identifiable with certainty",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507170",
+    "reason": "fan repost of a story clip, no caption or source; fan video",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507175",
+    "reason": "Jin Weverse birthday comment to V: official, but only a screenshot is available, no all-clear photo of Jin and V (rule 5); held",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507172",
+    "reason": "Spotify Premium streaming promo, not news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507173",
+    "reason": "fan birthday letter to V, fan-authored, not news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507174",
+    "reason": "fan birthday letter, fan-authored, not news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58886",
+    "reason": "Jakarta D3 fan video, fan-filmed, not official or trusted; no text news",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58888",
+    "reason": "Jakarta D3 fan video, fan-filmed, not official or trusted; no text news",
+    "run": "2026-12-30"
   }
 ]
