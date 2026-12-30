@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506434",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506435",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506437",
     "reason": "filter: no text (photo or video only)",
     "run": "2026-12-27"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_507505",
     "reason": "Incheon airport photos of Jimin after flight; private travel, fan commentary",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507590",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58961",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-30"
   }
 ]
