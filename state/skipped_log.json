@@ -2498,5 +2498,25 @@
     "id": "tg-Crazy_Koreans_507561",
     "reason": "filter: same story already looked at",
     "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507488",
+    "reason": "airport arrival interview video (Incheon, private travel); no official event, fan-channel source only",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507489",
+    "reason": "aggregator recap of airport arrival and birthday mention; no new news, repeats posted birthday coverage",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507503",
+    "reason": "fan commentary on Incheon airport photos; private travel",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507505",
+    "reason": "Incheon airport photos of Jimin after flight; private travel, fan commentary",
+    "run": "2026-12-30"
   }
 ]
