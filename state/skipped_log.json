@@ -1,45 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506455",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506461",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506463",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506467",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506469",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506470",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506472",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-27"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506474",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506478",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
@@ -2497,6 +2457,46 @@
   {
     "id": "tg-Crazy_Koreans_507542",
     "reason": "Eyes Magazine V birthday compilation: V birthday already posted (tg-koreaworld111_58873); repackaged old photos",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507518",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58917",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507529",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-koreaworld111_58927",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507540",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507550",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507551",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507593",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-30"
   }
 ]
