@@ -3312,5 +3312,30 @@
       "instagram": "18133778080881804",
       "threads": "18103132583691539"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_507550",
+    "time": "2026-12-31T01:02+05:00",
+    "headline": "ARIRANG туры жыл соңы гастроль чартында №1",
+    "category": "news",
+    "source_urls": [
+      "https://www.koreatimes.co.kr/entertainment/k-pop/20261209/bts-tops-billboards-year-end-top-tours-chart-with-record-gross",
+      "https://sports.khan.co.kr/en/article/202612121623007",
+      "https://www.koreajoongangdaily.com/entertainment/bts-tops-pollstars-yearend-touring-chart-as-seventeen-tomorrow-x-together-make-list/13025520",
+      "https://t.me/Crazy_Koreans/507550"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "BIGHIT MUSIC",
+      "The Korea Times",
+      "Korea JoongAng Daily",
+      "Sports Khan"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19761",
+      "instagram": "18044684570896878",
+      "threads": "18135579694851995"
+    }
   }
 ]
