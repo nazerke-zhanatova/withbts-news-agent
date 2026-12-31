@@ -3380,5 +3380,50 @@
       "instagram": "18616999618071189",
       "threads": "18097684349300240"
     }
+  },
+  {
+    "id": "digest-tg-Crazy_Koreans_507755",
+    "time": "2027-01-01T01:35+05:00",
+    "headline": "BTS 2026: AMAs, MTV VMA және Billboard жеңістері",
+    "category": "award",
+    "source_urls": [
+      "https://t.me/Crazy_Koreans/507755",
+      "https://t.me/Crazy_Koreans/507759",
+      "https://t.me/Crazy_Koreans/507760",
+      "https://t.me/Crazy_Koreans/507762",
+      "https://t.me/Crazy_Koreans/507763",
+      "https://t.me/Crazy_Koreans/507766"
+    ],
+    "credits": [
+      "Crazy_Koreans",
+      "btschartsxdaily",
+      "mniani"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19771",
+      "instagram": "17908055505377994",
+      "threads": "18662721835003572"
+    }
+  },
+  {
+    "id": "tg-koreaworld111_59015",
+    "time": "2027-01-01T01:37+05:00",
+    "headline": "J-hope ARMY-ге Жаңа жыл алдында жазды",
+    "category": "news",
+    "source_urls": [
+      "https://weverse.io/bts/artist/3-245516012",
+      "https://t.me/koreaworld111/59015"
+    ],
+    "credits": [
+      "j-hope Weverse",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19774",
+      "instagram": "18599465938078562",
+      "threads": "18123668021045735"
+    }
   }
 ]
