@@ -3359,5 +3359,26 @@
       "instagram": "18107080262386571",
       "threads": "17919163197283993"
     }
+  },
+  {
+    "id": "tg-koreaworld111_58965",
+    "time": "2026-12-31T19:35+05:00",
+    "headline": "Jimin Instagram-да жаңа фотолар бөлісті",
+    "category": "news",
+    "source_urls": [
+      "https://t.me/koreaworld111/58965",
+      "https://t.me/koreaworld111/58975",
+      "https://www.instagram.com/share/HcrIeD8VI"
+    ],
+    "credits": [
+      "j.m",
+      "koreaworld111"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19763",
+      "instagram": "18616999618071189",
+      "threads": "18097684349300240"
+    }
   }
 ]

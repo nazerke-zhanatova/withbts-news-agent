@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506724",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506730",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506731",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506733",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506654",
-    "reason": "aggregator (12b): fan commentary with fan photos of Jakarta Day-2 (cr fan accounts); no news fact, concert already covered by official Day-2 photo post tg-Crazy_Koreans_506592 (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506656",
-    "reason": "aggregator (12b): fan comment with fan photos of Jakarta Day-2; no news fact, same concert already covered (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506659",
     "reason": "aggregator (12b): fansite photo set of Yoongi from Jakarta Day-2; no official source or news fact, fan photographer credits only (rules 1, 5, 12b)",
     "run": "2026-12-28"
