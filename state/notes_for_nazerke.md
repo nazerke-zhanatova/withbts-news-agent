@@ -1280,3 +1280,12 @@ The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cove
 3. **Promise 8-year anniversary (507614).** Promise came out on SoundCloud on 31 Dec 2018, and the 8.5M first-24-hours record is confirmed by Guinness and Soompi. It is an anniversary recap, not new news, and no verified photo of Jimin was found. Today is the exact anniversary date, so if you want a post, approve a specific Jimin photo and it can go out.
 4. **V brand ambassador recap (507620).** The Nothing global ambassador deal is confirmed (Hypebeast, Music Week, Sep 2026), but it is not new. The charity and award claims in the recap were not checked. Skipped.
 5. **Skipped:** brand reputation ranking with other artists listed (507598, same rule as earlier rankings), the V chart and streaming claims list (507619), speculation about a February announcement (507616).
+
+## 2026-12-31 run (candidates: Crazy_Koreans 507621 to 507638, 10 items, all aggregator): no posts queued
+
+1. **Tour total 4.83M attendance and 77 sold-out concerts (507638).** WebSearch did not confirm these figures. The closest found is Business Today (10 Dec 2026): about 4M tickets and 65 shows so far. The 2027 dates in the same item are not from an official source, so they are not posted either. If BIGHIT MUSIC or Billboard Boxscore publishes the totals, a post can go out.
+2. **Schedule list (507633).** Concert dates and times from a fan channel, converted from MSK. Rule 16 needs official sources for dates, so not posted. The Weverse Magazine New Year cards on 31 Dec are official but were not checked.
+3. **THE CITY ARIRANG Singapore wrap-up (507637).** Mostly repeats earlier THE CITY posts. The only photo shows silhouettes, so no member can be confirmed.
+4. **SUGA Instagram 56M followers (507626).** WebSearch shows about 55M in Sep/Oct 2026 data. Not confirmed, so not posted.
+5. **SUGA travel items (507624, 507627, 507628).** Airport coverage of SUGA returning from Jakarta to Korea. Not an arrival in a concert city, so private travel under rule 3.
+6. **Skipped:** V charity and brand recap (507621), pinned duplicate and news digest (507634, 507635).

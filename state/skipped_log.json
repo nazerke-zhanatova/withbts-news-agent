@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_507620",
     "reason": "profile recap of old brand deals and charity claims; Nothing ambassador news dates from Sep 2026 and is not new (rule 8), charity claims unconfirmed",
     "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507621",
+    "reason": "V profile recap of brand deals, charity donation and chart claims from a fan channel; not new and the charity claims are unconfirmed (rule 2), same as 507620",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507624",
+    "reason": "live airport coverage of SUGA returning home to Korea from Jakarta; not an arrival in a concert city, private travel (rule 3)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507626",
+    "reason": "SUGA Instagram 56M followers claim from aggregator; WebSearch shows about 55M, figure not confirmed (rule 2)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507627",
+    "reason": "SUGA back in Korea after Jakarta; private travel, not an arrival in a concert city (rule 3)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507628",
+    "reason": "full airport arrival recording in Incheon; private travel footage (rule 3)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507633",
+    "reason": "fan-channel schedule with many concert dates and times in MSK; concert dates need official sources (rule 16), not verifiable here",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507634",
+    "reason": "digest of 30 Dec news; achievements, birthdays and chart news already posted, the rest is private travel or opinion (rules 3, 8, 12)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507635",
+    "reason": "pinned duplicate of 507634 from the same channel (rule 8)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507637",
+    "reason": "THE CITY ARIRANG Singapore wrap-up; mostly repeats earlier THE CITY posts, photo shows only silhouettes so members cannot be confirmed (rule 5)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507638",
+    "reason": "tour total 4.83M attendance and 77 sold-out concerts not confirmed by WebSearch (rule 2); 2027 dates from an aggregator need official sources (rule 16)",
+    "run": "2026-12-31"
   }
 ]
