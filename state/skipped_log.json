@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506729",
-    "reason": "holiday greeting with a fan video and photo; no news fact (rule 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-koreaworld111_58855",
-    "reason": "caption only 'Шуга stories inst' with a link; no content of the stories known, and the two local frames cannot be confirmed as SUGA from a caption (rule 5)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506735",
-    "reason": "Weverse release-day update (New Jersey) is official, but the only local still is a title card with no members and no all-7 photo was found (WebSearch 28 Dec); held, see notes_for_nazerke.md",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506736",
-    "reason": "Weverse City Interview video relay with no text; content unverified and no member photo (rules 2, 5)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506737",
     "reason": "single-member (RM) Weverse variant clip of the same New Jersey release; held with the release post for the same photo reason (rules 5, 5c)",
     "run": "2026-12-28"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_507771",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507791",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507792",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507793",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507794",
+    "reason": "filter: no text (photo or video only)",
     "run": "2026-12-31"
   }
 ]
