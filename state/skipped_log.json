@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506737",
-    "reason": "single-member (RM) Weverse variant clip of the same New Jersey release; held with the release post for the same photo reason (rules 5, 5c)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506738",
-    "reason": "single-member (V) Weverse variant clip of the same New Jersey release; held with the release post (rules 5, 5c)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506739",
     "reason": "single-member (V) Weverse variant clip of the same New Jersey release; held with the release post (rules 5, 5c)",
     "run": "2026-12-28"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_507794",
     "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507796",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507806",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-31"
   }
 ]
