@@ -2498,5 +2498,20 @@
     "id": "tg-koreaworld111_59013",
     "reason": "V Weverse live link: no verified photo of V in the local still (rule 5), no second outlet or official notice found (WebSearch 31 Dec)",
     "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507753",
+    "reason": "aggregator (12b): nostalgic album-promo clip with no concrete news fact; no usable video link beyond the repost (rules 12b, 12c)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507756",
+    "reason": "aggregator (12b): one-line BANGTANTV update with no details; no usable video or photo; Singapore show already covered in posted (rules 8, 12b)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507770",
+    "reason": "aggregator (12c): recollection of a past FIFA halftime show, not new; digest capped at 6 items (rules 8, 12c)",
+    "run": "2026-12-31"
   }
 ]
