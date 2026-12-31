@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506531",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-27"
-  },
-  {
     "id": "tg-Crazy_Koreans_506544",
     "reason": "filter: not about BTS",
     "run": "2026-12-27"
@@ -2498,5 +2493,55 @@
     "id": "tg-Crazy_Koreans_507631",
     "reason": "filter: not about BTS",
     "run": "2026-12-30"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507636",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507572",
+    "reason": "birthday ad screens in Seoul are a fan-funded project relayed by a fan channel, not official news; same as tg-Crazy_Koreans_506758 (rules 1, 12)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507573",
+    "reason": "Code Kunst repost of an ARMY fan video singing Love Is Blind; fan-level moment, no news fact (rule 12b)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507575",
+    "reason": "Marie Claire Taiwan editorial recap of V's past hair colours for his birthday; retrospective with old photos, not new news",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507581",
+    "reason": "second part of the same Marie Claire hair-colour recap (507575); not new news",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507587",
+    "reason": "fan project: birthday video with 81 greetings from fans; V's GIF comment relayed by a fan channel; fan project, not official news (rules 1, 12)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507592",
+    "reason": "Dispatch focus clip of V at Incheon airport after returning home from Jakarta: private travel, not an arrival in a concert city for a tour (rule 3); video not available locally",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507595",
+    "reason": "bts.bighitofficial update has only a Jewel Changi Airport frame and a video with no caption; its content and purpose cannot be stated without guessing (rule 2); retry if an official caption or article appears",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507596",
+    "reason": "re-translation of a 2020 BE album interview about Blue & Grey; old content, not news",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507597",
+    "reason": "channel promo asking fans to move to the MAX messenger; not news (rule 17)",
+    "run": "2026-12-31"
   }
 ]
