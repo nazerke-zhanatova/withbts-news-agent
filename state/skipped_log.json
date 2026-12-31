@@ -1,35 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506659",
-    "reason": "aggregator (12b): fansite photo set of Yoongi from Jakarta Day-2; no official source or news fact, fan photographer credits only (rules 1, 5, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506662",
-    "reason": "aggregator (12b): fansite photo set of Jimin from Jakarta Day-2; no official source or news fact, fan photographer credits only (rules 1, 5, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506665",
-    "reason": "aggregator (12b): fan remark with five fan photos from Jakarta Day-2; no news fact, no official source (rules 1, 5, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506670",
-    "reason": "aggregator (12b): fan photo post with a fan comment, Jakarta Day-2; no news fact, no official source (rules 1, 5, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506671",
-    "reason": "aggregator (12b): fansite photo set of Jung Kook from Jakarta Day-2; no official source or news fact (rules 1, 5, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506675",
-    "reason": "aggregator (12b): fan joke comparing two members in fan photos of Jakarta Day-2; comparison content, no news fact (rules 1, 5, 12b)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506677",
     "reason": "aggregator (12b): fan admiration post with fan photos of Jin, Jakarta Day-2; no news fact, no official source (rules 1, 5, 12b)",
     "run": "2026-12-28"
@@ -2497,6 +2467,36 @@
   {
     "id": "tg-Crazy_Koreans_507733",
     "reason": "V Weverse live start (fan repost, official link found in koreaworld111/59013), but no usable photo of V for this news: candidate has no media, the only local V screenshot is 211x320 px, and the 59003 photos cannot be confirmed as V. Photo rule 5 not met; needs a V photo from Nazerke or a later run",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507640",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507653",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507674",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_58965",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_58975",
+    "reason": "filter: link already used in a post",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507767",
+    "reason": "filter: same story already looked at",
     "run": "2026-12-31"
   }
 ]
