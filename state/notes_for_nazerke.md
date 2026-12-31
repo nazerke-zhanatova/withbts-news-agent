@@ -1289,3 +1289,9 @@ The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cove
 4. **SUGA Instagram 56M followers (507626).** WebSearch shows about 55M in Sep/Oct 2026 data. Not confirmed, so not posted.
 5. **SUGA travel items (507624, 507627, 507628).** Airport coverage of SUGA returning from Jakarta to Korea. Not an arrival in a concert city, so private travel under rule 3.
 6. **Skipped:** V charity and brand recap (507621), pinned duplicate and news digest (507634, 507635).
+
+## 2026-12-31 run, second batch (Crazy_Koreans 507753 to 507784, koreaworld111 59016 to 59017): 1 post queued, 1 held
+
+1. **New Year greetings for 2027 (507772 + 507773 + koreaworld111 59016), queued.** Fan channels relay a BTS_official update with a New Year video. The 7-member still is used as the cover (credit Crazy_Koreans). No video file was available, and I could not confirm the YouTube channel (WebFetch did not return the uploader), so the YouTube link is left out of the texts. If you confirm it is the official channel, the link can be added in a later post.
+2. **Jimin Weverse New Year letter (koreaworld111 59017), held.** It is real news from Jimin's own Weverse post, but no photo of Jimin could be verified. Photo 0 is a back view with "J.M" on the shirt, with no face and no caption naming the subject. Photo 1 is a microphone. WebSearch found no Jimin 2027 letter photo from an article. Nazerke: approve a specific Jimin photo (or confirm the back view is Jimin), and the post can go out.
+3. **Mikrokosmos at the Lotte countdown (507780), skipped.** WebSearch confirms the 2027 Lotte World Tower Countdown and the fireworks, but nothing about the song. Needs a second outlet.

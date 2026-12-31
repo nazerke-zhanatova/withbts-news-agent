@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_507806",
     "reason": "filter: same story already looked at",
     "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507753",
+    "reason": "no new news: nostalgic repost of an old 2026 album promo video, no facts to check",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507770",
+    "reason": "old event recap (World Cup final halftime show, July 2026) reposted as nostalgia, no new news",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_59016",
+    "reason": "merged into queue/tg-Crazy_Koreans_507772.json (same New Year greetings video)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507773",
+    "reason": "translation of the New Year greetings; merged into queue/tg-Crazy_Koreans_507772.json (original in run)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507774",
+    "reason": "fan sentiment repost, no news",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507780",
+    "reason": "Mikrokosmos at Lotte World Tower countdown: not confirmed by 2 outlets (WebSearch found the event but no mention of the song)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507781",
+    "reason": "MTV year-end top-9 recap mixing many artists; BTS items already covered in posted digest tg-Crazy_Koreans_507755",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_59017",
+    "reason": "held: real Jimin Weverse New Year letter, but no verified photo of Jimin (only a back view with 'J.M' on the shirt, and a microphone); see notes_for_nazerke",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507784",
+    "reason": "news about other artists' cover of a Jung Kook song (RESCENE, MBC Gayo Daejejeon); not confirmed by 2 outlets",
+    "run": "2026-12-31"
   }
 ]
