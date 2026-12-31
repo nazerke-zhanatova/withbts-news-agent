@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_507597",
     "reason": "channel promo asking fans to move to the MAX messenger; not news (rule 17)",
     "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507598",
+    "reason": "brand/star reputation ranking that lists other artists; comparison with other artists (rule 3), same as earlier rankings",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507602",
+    "reason": "V birthday greeting; birthday already covered by tg-koreaworld111_58866 and _58873 (rule 8)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507603",
+    "reason": "Billboard France 2026 K-pop streaming list not found by WebSearch (only 2025 list); item also compares with other groups (rule 3)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507612",
+    "reason": "V birthday greeting from Deezer Brazil; repeat of birthday news already posted (rule 8)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507614",
+    "reason": "Promise 8-year anniversary recap from fan channel; not new news, no verified Jimin photo for a post (rule 5)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507615",
+    "reason": "V birthday greeting from UMG; repeat of birthday news already posted (rule 8)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507616",
+    "reason": "speculation about a February announcement from balloon and post hints; rumor (rule 3)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507618",
+    "reason": "World Music Awards birthday greeting with long unverified achievement claims; repeat of birthday news (rule 8)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507619",
+    "reason": "long list of V chart and streaming claims from a fan channel; not verifiable item by item (rule 2)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507620",
+    "reason": "profile recap of old brand deals and charity claims; Nothing ambassador news dates from Sep 2026 and is not new (rule 8), charity claims unconfirmed",
+    "run": "2026-12-31"
   }
 ]

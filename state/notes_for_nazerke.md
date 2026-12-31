@@ -1272,3 +1272,11 @@ The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cove
 1. **Jimin Weverse post (tg-koreaworld111_58957), still held.** Same news as tg-Crazy_Koreans_507461 above. Still no verified photo of Jimin: the only candidate photo is the Jakarta photocard (subject not captioned), and WebSearch found only fan-shot Jakarta photos on X, which rule 5 excludes. Nazerke: approve a specific photo of Jimin, and a short post can go out.
 2. **V birthday recaps (Eyes Magazine 507542, Elle Taiwan 507564):** the birthday is already covered by tg-koreaworld111_58866 and _58873 today, so these are skipped.
 3. **Skipped as unclear or not news:** Namjoon Instagram stories shares with no caption text (58959, 58960), a Taehyung thank-you relayed by a fan channel (507563), Jin and Jungkook airport items (507509, 507517), and Vogue Korea year-end recaps (507553, 507558).
+
+## 2026-12-31 run (candidates: Crazy_Koreans 507598 to 507620, 10 items, all aggregator): no posts queued
+
+1. **V birthday greetings (507602, 507612, 507615, 507618).** Stationhead, Deezer Brazil, UMG and World Music Awards greetings for V's birthday (30 Dec). The birthday is already covered by tg-koreaworld111_58866 and _58873, so these add nothing.
+2. **Billboard France 2026 K-pop streaming list (507603).** WebSearch found only the 2025 Billboard France list. The 2026 list is not confirmed, so not posted. The item also names other groups. If Billboard France publishes the 2026 list, a short post without the comparison could go out.
+3. **Promise 8-year anniversary (507614).** Promise came out on SoundCloud on 31 Dec 2018, and the 8.5M first-24-hours record is confirmed by Guinness and Soompi. It is an anniversary recap, not new news, and no verified photo of Jimin was found. Today is the exact anniversary date, so if you want a post, approve a specific Jimin photo and it can go out.
+4. **V brand ambassador recap (507620).** The Nothing global ambassador deal is confirmed (Hypebeast, Music Week, Sep 2026), but it is not new. The charity and award claims in the recap were not checked. Skipped.
+5. **Skipped:** brand reputation ranking with other artists listed (507598, same rule as earlier rankings), the V chart and streaming claims list (507619), speculation about a February announcement (507616).
