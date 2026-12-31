@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506723",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506724",
     "reason": "filter: not about BTS",
     "run": "2026-12-28"
@@ -2497,6 +2492,41 @@
   {
     "id": "tg-Crazy_Koreans_507751",
     "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507754",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507689",
+    "reason": "Year-end recap of the ARIRANG release already covered; no new fact",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507692",
+    "reason": "Fan channel's own announcement about moving to another app: not BTS news",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507694",
+    "reason": "Fan channel's personal New Year message: not BTS news",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507696",
+    "reason": "GQ recap of its March 2026 BTS interview: old material, no new fact",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_58975",
+    "reason": "Same Jimin Instagram post as tg-koreaworld111_58965 (covered by that queue file, one post only)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507733",
+    "reason": "V Weverse live start (fan repost, official link found in koreaworld111/59013), but no usable photo of V for this news: candidate has no media, the only local V screenshot is 211x320 px, and the 59003 photos cannot be confirmed as V. Photo rule 5 not met; needs a V photo from Nazerke or a later run",
     "run": "2026-12-31"
   }
 ]
