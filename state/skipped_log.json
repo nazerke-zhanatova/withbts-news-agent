@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506680",
-    "reason": "aggregator (12b): fan admiration post with fan photos of Jimin, Jakarta Day-2; no news fact, no official source (rules 1, 5, 12b)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506683",
     "reason": "aggregator (12b): fan remark with fan-shot photos of Yoongi from Jakarta Day-2; no news fact, no official source (rules 1, 5, 12b)",
     "run": "2026-12-28"
@@ -2497,6 +2492,36 @@
   {
     "id": "tg-Crazy_Koreans_507775",
     "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-btsnewsru0_84882",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507737",
+    "reason": "duplicate of tg-Crazy_Koreans_507733 (V Weverse live start); no usable verified V photo (rule 5), no second outlet found (WebSearch 31 Dec)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507747",
+    "reason": "detail from the V Weverse live (song listened to during the broadcast), fan repost with no verified V photo (rule 5) and no second source",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507752",
+    "reason": "Run BTS 2.0 year-end recap: the show is old news and no new fact is given",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_58989",
+    "reason": "V Instagram stories year-end message: the story frames cannot be confirmed as V (rule 5: never a photo of uncertain member), no second outlet found (WebSearch 31 Dec)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_59013",
+    "reason": "V Weverse live link: no verified photo of V in the local still (rule 5), no second outlet or official notice found (WebSearch 31 Dec)",
     "run": "2026-12-31"
   }
 ]
