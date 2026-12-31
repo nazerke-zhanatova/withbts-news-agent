@@ -1,95 +1,5 @@
 [
   {
-    "id": "tg-koreaworld111_58844",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506588",
-    "reason": "aggregator (12b): fan-captioned clip of Jung Kook and V joking about photoshoot photos on an iPad; no news fact, no official source, speculation about a shoot (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506590",
-    "reason": "V personal story about a past crush who married; personal life, not news (rule 3)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506596",
-    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a fan joke caption; no news fact, concert already covered by the official Jakarta photos post tg-Crazy_Koreans_506592 (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506598",
-    "reason": "aggregator (12b): fan photos of members from Jakarta Day-2 with fan commentary; no news fact, concert already covered (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506602",
-    "reason": "aggregator (12b): fan photo set from Jakarta Day-2 with a fan comment on a member's eyes; no news fact, concert already covered (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506610",
-    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a fan reaction caption; no news fact, concert already covered (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506614",
-    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a joke caption; no news fact, concert already covered (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506618",
-    "reason": "aggregator (12b): fan photos from Jakarta Day-2 with a fan remark about Jung Kook; no news fact, concert already covered (rules 1, 8, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506624",
-    "reason": "fan caption claims a stylist-of-the-year award for BTS stylists; WebSearch found no such award and no second outlet (rule 1, rule 2)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506626",
-    "reason": "aggregator (12b): single fan photo of Jin from Jakarta Day-2 with a fan remark; no news fact (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506712",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506627",
-    "reason": "aggregator (12b): fan-shot photos of members on stage at Jakarta Day-2, credited to fansite accounts; no news fact from official or trusted source (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506632",
-    "reason": "aggregator (12b): fan remark with fan-shot photo of RM; no news fact (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506636",
-    "reason": "aggregator (12b): fan remark with fan-shot photo of V; no news fact (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506640",
-    "reason": "aggregator (12b): fan photos of V credited to fansite account; no news fact (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506642",
-    "reason": "aggregator (12b): fan-shot photo of a member smiling, fan remark only; no news fact (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506644",
-    "reason": "aggregator (12b): fan photo cards of RM credited to fansite account; no news fact (rules 1, 12b)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506646",
     "reason": "aggregator (12b): fan-shot photos of Jung Kook under stage light, fan remark only; no news fact (rules 1, 12b)",
     "run": "2026-12-28"
@@ -2496,6 +2406,96 @@
   },
   {
     "id": "tg-Crazy_Koreans_507693",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507705",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507707",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507709",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507711",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507721",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507731",
+    "reason": "filter: same story already looked at",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507734",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507735",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507736",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507738",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507739",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507740",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507741",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507742",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507743",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507744",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_58993",
+    "reason": "filter: not about BTS",
+    "run": "2026-12-31"
+  },
+  {
+    "id": "tg-koreaworld111_59003",
     "reason": "filter: not about BTS",
     "run": "2026-12-31"
   }
