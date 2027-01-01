@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84851",
-    "reason": "member Instagram story repost with no text content, media only; nothing to report",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-btsnewsru0_84854",
-    "reason": "Jakarta setlist claim (If I Ruled the World) not confirmed by a second outlet; only fan-filmed watermarked frames, no official photo",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-btsnewsru0_84864",
     "reason": "Jakarta setlist claim (Save Me surprise) not confirmed by a second outlet; only fan-filmed watermarked frames, no official photo",
     "run": "2026-12-28"
@@ -2497,6 +2487,16 @@
   {
     "id": "rss-Google_News_EN-CBMiZkFVX3lxTE1GcHcwUllYQ3JhNnJYWkNyWXdJRFRfQ3R5ZTdzbkEyazFYcjNFUDkwYnJDTzZuNFFqc0Fib2JHMDJJdjl1dTl0W",
     "reason": "title-only Google News item 'BTS – ARIRANG' from The Hype Magazine; no article or magazine post found (WebSearch), no content to verify",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59020",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59030",
+    "reason": "filter: not about BTS",
     "run": "2027-01-01"
   }
 ]
