@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_507917",
     "reason": "filter: not about BTS",
     "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507880",
+    "reason": "RM Weverse live already posted as tg-Crazy_Koreans_507853; New Year quote is secondhand translation, not reused",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507881",
+    "reason": "RM Weverse live already posted as tg-Crazy_Koreans_507853; secondhand translated quote, not reused",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59043",
+    "reason": "link to RM Weverse live already posted as tg-Crazy_Koreans_507853",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507882",
+    "reason": "end of RM Weverse live, covered by tg-Crazy_Koreans_507853",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507885",
+    "reason": "repost of the RM New Year quote, covered by tg-Crazy_Koreans_507853",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59044",
+    "reason": "bare TikTok link, no news",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507889",
+    "reason": "secondhand translation of RM Weverse live part 1, covered by tg-Crazy_Koreans_507853",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507893",
+    "reason": "Run BTS 2.0 Sao Paulo part 2 (1 Jan 2027, official BANGTANTV); no verified photo of all 7 members (Korea Times BigHit photo caption names no members); retry when a captioned all-7 photo exists",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507894",
+    "reason": "Run BTS 2.0 Sao Paulo part 2 (1 Jan 2027, official BANGTANTV); no verified photo of all 7 members; stills show no members; retry when a captioned all-7 photo exists",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507896",
+    "reason": "fan-made clip compilation of Jung Kook, no news",
+    "run": "2027-01-01"
   }
 ]
