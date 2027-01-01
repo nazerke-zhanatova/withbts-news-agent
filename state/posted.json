@@ -3446,5 +3446,26 @@
       "instagram": "17916560208309303",
       "threads": "18379414831246314"
     }
+  },
+  {
+    "id": "tg-Crazy_Koreans_507853",
+    "time": "2027-01-01T16:35+05:00",
+    "headline": "RM Weverse-те тікелей эфир өткізді",
+    "category": "live",
+    "source_urls": [
+      "https://weverse.io/bts/live/3-245576295",
+      "https://t.me/Crazy_Koreans/507853",
+      "https://t.me/Crazy_Koreans/507855"
+    ],
+    "credits": [
+      "Weverse",
+      "Crazy_Koreans"
+    ],
+    "dry_run": false,
+    "results": {
+      "telegram": "19776",
+      "instagram": "ERROR: container failed: {'error': {'message': 'The token has expired on Friday, 01-Jan-27 03:25:03 PST. The current time is Friday, 01-Jan-27 03:34:19 PST.', 'code': 190, 'type': 'OAuthException', 'fbtrace_id': 'A0ucrXo_KAHeFPaCoZ-RVlH'}}",
+      "threads": "18118207526241988"
+    }
   }
 ]
