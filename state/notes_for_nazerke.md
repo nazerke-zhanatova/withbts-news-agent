@@ -1303,3 +1303,9 @@ The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cove
 3. **Year-end stats (507795), skipped.** WebSearch confirms the 5B Spotify milestone for ARIRANG (Oct 2026), not 5.93B. The $586.3M Billboard year-end top tour is already posted (ARIRANG туры жыл соңы гастроль чартында №1). Not found: 771M gross, 1.16B SWIM, 70 awards (81 Daesangs career total is reported by one source only).
 4. **Google News item "BTS – ARIRANG" from The Hype Magazine (rss), skipped.** Title only. No Hype Magazine cover or article found.
 5. **Jimin's family cafe post (507817), skipped** as family and personal life (rule 3).
+
+## 2027-01-01 run (candidates: Crazy_Koreans 507852 to 507877, 10 items, all aggregator): 1 post queued
+
+1. **RM Weverse live, 1 Jan 2027 (507853, 507855, 507858, 507867, 507868, 507872, 507876, 507877), queued.** WebSearch found the Weverse live page "BTS Weverse LIVE - 남준 - RM" (https://weverse.io/bts/live/3-245576295), dated 1 Jan 2027, 09:22 UTC = 14:22 Almaty. The post says only that RM held the live, that he is back in his studio after about six months, and the 77-concert ARIRANG tour recap. The Russian fan relay is the only source for what he said, so the post paraphrases and quotes nothing. Photo: RM in the studio from the relay (507855_0, eyes open, Weverse screenshot). Nazerke: check the live page if you want the exact wording.
+2. **Possible hiatus line, not posted.** The relay has RM saying he needs to recharge and will "stay as he is" for a while. That is ambiguous and could be read as a break announcement, so it is left out. Worth checking on the Weverse live itself before any post about it.
+3. **Paradise City New Year greeting with V (507852), skipped.** A brand holiday graphic with no member statement. The brand post itself is not in the candidates.

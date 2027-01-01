@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506860",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506861",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506863",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506870",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506874",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_506836",
     "reason": "minor: profile photo change only, no verifiable detail; folded out of digest",
     "run": "2026-12-29"
@@ -2497,6 +2472,71 @@
   {
     "id": "tg-Crazy_Koreans_507891",
     "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507895",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507897",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507902",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59045",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507904",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507852",
+    "reason": "brand New Year greeting graphic with no member statement or news; relayed by aggregator, no link to the brand post",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507858",
+    "reason": "same RM Weverse live as queued post tg-Crazy_Koreans_507853 (quotes not used: secondhand translation)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507867",
+    "reason": "same RM Weverse live as queued post tg-Crazy_Koreans_507853 (quotes not used: secondhand translation)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507868",
+    "reason": "same RM Weverse live as queued post tg-Crazy_Koreans_507853 (covered)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507871",
+    "reason": "fan comment with a clip, no news",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507872",
+    "reason": "repost of 507867 (same RM live text), covered by tg-Crazy_Koreans_507853",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507876",
+    "reason": "same RM Weverse live as queued post tg-Crazy_Koreans_507853 (covered)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507877",
+    "reason": "pinned repost of the RM live start, covered by tg-Crazy_Koreans_507853",
     "run": "2027-01-01"
   }
 ]
