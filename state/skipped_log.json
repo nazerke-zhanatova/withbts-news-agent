@@ -2498,5 +2498,55 @@
     "id": "tg-btsnewsru0_84958",
     "reason": "filter: not about BTS",
     "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507923",
+    "reason": "Run BTS asai bowl segment (aggregator item, held for digest): no photo of all 7 members for this segment in candidate media, photo library or web search; no outlet confirmed the episode",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507924",
+    "reason": "Run BTS asai secret-friend segment (aggregator item, held for digest): no photo of all 7 members available; not confirmed by a second source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507925",
+    "reason": "Jungkook asai cup logo (aggregator item, held for digest): no photo of all 7 members available; not confirmed by a second source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507926",
+    "reason": "Jin asai cup eye-drawing bit: repeats the same segment as 507934; no all-7 photo available",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507927",
+    "reason": "ARMY asai cup idea (aggregator item, held for digest): no photo of all 7 members available; not confirmed by a second source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507929",
+    "reason": "Repeat of Jungkook asai cup item 507925 (same photo and topic)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507930",
+    "reason": "Yoongi Portuguese ordering bit (aggregator item, held for digest): no photo of all 7 members available; not confirmed by a second source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507931",
+    "reason": "Taehyung and Hoseok asai bowl banter (aggregator item, held for digest): no photo of all 7 members available; not confirmed by a second source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507933",
+    "reason": "Jungkook asai cup banter (aggregator item, held for digest): no photo of all 7 members available; not confirmed by a second source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507934",
+    "reason": "Jin love-drawing asai cup (aggregator item, held for digest): no photo of all 7 members available; not confirmed by a second source",
+    "run": "2027-01-01"
   }
 ]
