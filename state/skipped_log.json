@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506825",
-    "reason": "giveaway with merch prizes (rule 17)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506828",
-    "reason": "HYBE chairman prosecution questioning: business/legal news about HYBE investors, not BTS news (rule 3, business)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506858",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_506860",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_507886",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507887",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507890",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507891",
     "reason": "filter: not about BTS",
     "run": "2027-01-01"
   }
