@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84875",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506817",
-    "reason": "HYBE MERCH cinema reminder, same text as 506815; ARIRANG Jakarta cinema broadcast already posted (tg-Crazy_Koreans_502960)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506822",
-    "reason": "fan project (VBAR LED tunnel for V's birthday) from a fanbase repost; no official or second-outlet source (rule 1)",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_506825",
     "reason": "giveaway with merch prizes (rule 17)",
     "run": "2026-12-29"
@@ -2496,6 +2481,21 @@
   },
   {
     "id": "tg-Crazy_Koreans_507879",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507883",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507884",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507886",
     "reason": "filter: not about BTS",
     "run": "2027-01-01"
   }
