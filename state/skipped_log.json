@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-btsnewsru0_84864",
-    "reason": "Jakarta setlist claim (Save Me surprise) not confirmed by a second outlet; only fan-filmed watermarked frames, no official photo",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-btsnewsru0_84871",
-    "reason": "BigHit Jakarta day-1 photos already posted (tg-Crazy_Koreans_506009, digest-tg-Crazy_Koreans_505954)",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506756",
     "reason": "Weverse New Year postcard delivery notice not found in search; candidate image is a plain placeholder, no usable photo of members",
     "run": "2026-12-28"
@@ -2497,6 +2487,26 @@
   {
     "id": "tg-koreaworld111_59030",
     "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507840",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507842",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59019",
+    "reason": "Suga Instagram story with a New Year greeting, relayed by an aggregator; same news as the 2027 New Year greetings already posted (BTS ARMY-ді 2027 жылмен құттықтады, 2027-01-01 04:34); no new fact (rule 8, rule 12a)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507838",
+    "reason": "Yoongi Instagram story with a New Year greeting only, relayed by an aggregator; same news as the 2027 New Year greetings already posted; no new fact (rule 8, rule 12a)",
     "run": "2027-01-01"
   }
 ]
