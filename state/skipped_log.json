@@ -2498,5 +2498,55 @@
     "id": "tg-btsnewsru0_84883",
     "reason": "filter: no text (photo or video only)",
     "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507912",
+    "reason": "aggregator item 1/10 of a fan-relayed clip series (acai bowl cooking scene): fan captions with fan credits (cr), memes; no official or news-media source in this run; WebSearch found no coverage (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507913",
+    "reason": "aggregator item 2/10 of the same fan-relayed clip series: fan caption and fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507914",
+    "reason": "aggregator item 3/10 of the same fan-relayed clip series: fan caption and fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507915",
+    "reason": "aggregator item 4/10 of the same fan-relayed clip series: fan caption and fan credits, meme-style, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507916",
+    "reason": "aggregator item 5/10 of the same fan-relayed clip series: fan caption, fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507918",
+    "reason": "aggregator item 6/10 of the same fan-relayed clip series: fan caption, fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507919",
+    "reason": "aggregator item 7/10 of the same fan-relayed clip series: meme-style fan caption, fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507920",
+    "reason": "aggregator item 8/10 of the same fan-relayed clip series: fan caption, fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507921",
+    "reason": "aggregator item 9/10 of the same fan-relayed clip series: fan caption and fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507922",
+    "reason": "aggregator item 10/10 of the same fan-relayed clip series: fan caption and fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
   }
 ]
