@@ -2498,5 +2498,55 @@
     "id": "tg-Crazy_Koreans_507816",
     "reason": "filter: not about BTS",
     "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507785",
+    "reason": "other artists' cover of a Jung Kook song (RESCENE); same news as 507784, not confirmed by 2 outlets",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507787",
+    "reason": "fan New Year wish video, no news; fan-channel repost",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507788",
+    "reason": "tour/schedule roundup from fan channel (MSK times); dates only from ticket partners and press, no official BTS source (rule 16); Sapporo and Tokyo 2027 dates not found in any source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507789",
+    "reason": "year-end digest: New Year greetings already posted; Singapore wrap and 4.83M attendance repeat or unconfirmed",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507790",
+    "reason": "pinned copy of 507789, repeat",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507795",
+    "reason": "year-end stats: ARIRANG 5.93B and SWIM 1.16B Spotify, 771M gross and 70 awards not confirmed by WebSearch (5B milestone, SWIM 1B and $586.3M Billboard top tour already posted or verified only in part)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507817",
+    "reason": "family business post (member's family cafe), not a member's own post: personal life (rule 3)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507818",
+    "reason": "fan good-morning photo compilation, no news",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507828",
+    "reason": "part 2 of fan good-morning photo compilation, no news",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiZkFVX3lxTE1GcHcwUllYQ3JhNnJYWkNyWXdJRFRfQ3R5ZTdzbkEyazFYcjNFUDkwYnJDTzZuNFFqc0Fib2JHMDJJdjl1dTl0W",
+    "reason": "title-only Google News item 'BTS – ARIRANG' from The Hype Magazine; no article or magazine post found (WebSearch), no content to verify",
+    "run": "2027-01-01"
   }
 ]
