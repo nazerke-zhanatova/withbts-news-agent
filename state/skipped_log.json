@@ -1,30 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506772",
-    "reason": "V Spotify 23M followers: no second reliable outlet found, figure unconfirmed",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506773",
-    "reason": "giveaway advertisement (#Реклама), unofficial",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506774",
-    "reason": "fan edit fancam compilation, fan edits not allowed",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506783",
-    "reason": "fan edit fancam compilation part 2, fan edits not allowed",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506798",
-    "reason": "fan-organized Jakarta motorcade: single outlet, no second source found",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_506799",
     "reason": "alcohol brand pop-up with member (no alcohol promotion); single outlet; Japan version already posted",
     "run": "2026-12-29"
@@ -2497,6 +2472,31 @@
   {
     "id": "rss-Google_News_EN-CBMimgFBVV95cUxNM0pfMll4UGI0SENCaVJIc1o1TUQ5V3dvdDh0SENEcmNDY3pCeksxYmFZYkZpeDh1QnRkdWVjdlpfU3VsUC04b",
     "reason": "tour total 4.8M fans / 77 sellouts (Variety): figure not verifiable; conflicting with Billboard-based 3.82M tickets / 62 shows; no confirmed second outlet (rule 2)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507854",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59042",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507856",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507857",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507859",
+    "reason": "filter: not about BTS",
     "run": "2027-01-01"
   }
 ]
