@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506836",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506837",
-    "reason": "filter: same story already looked at",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506840",
-    "reason": "filter: link already used in a post",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_506844",
     "reason": "filter: same story already looked at",
     "run": "2026-12-29"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_507877",
     "reason": "pinned repost of the RM live start, covered by tg-Crazy_Koreans_507853",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507906",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507911",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507917",
+    "reason": "filter: not about BTS",
     "run": "2027-01-01"
   }
 ]
