@@ -1,15 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506763",
-    "reason": "fan-shot Jakarta day-2 photos reposted with fan credits; no official source, not used",
-    "run": "2026-12-28"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506823",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-28"
-  },
-  {
     "id": "tg-Crazy_Koreans_506826",
     "reason": "filter: same story already looked at",
     "run": "2026-12-28"
@@ -2497,6 +2487,16 @@
   {
     "id": "tg-Crazy_Koreans_507838",
     "reason": "Yoongi Instagram story with a New Year greeting only, relayed by an aggregator; same news as the 2027 New Year greetings already posted; no new fact (rule 8, rule 12a)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507847",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-koreaworld111_59040",
+    "reason": "filter: same story already looked at",
     "run": "2027-01-01"
   }
 ]
