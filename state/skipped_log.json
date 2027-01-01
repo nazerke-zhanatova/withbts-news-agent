@@ -1,20 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_506974",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506976",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_506977",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_506979",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
@@ -2497,6 +2482,21 @@
   {
     "id": "tg-Crazy_Koreans_507922",
     "reason": "aggregator item 10/10 of the same fan-relayed clip series: fan caption and fan credits, no official or news source (rules 1, 12)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-btsnewsru0_84909",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-btsnewsru0_84929",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-btsnewsru0_84950",
+    "reason": "filter: not about BTS",
     "run": "2027-01-01"
   }
 ]
