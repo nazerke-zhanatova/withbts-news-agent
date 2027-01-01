@@ -2498,5 +2498,55 @@
     "id": "tg-koreaworld111_59040",
     "reason": "filter: same story already looked at",
     "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507844",
+    "reason": "speculation: possible fashion-week attendance by members is unconfirmed, and it is a private schedule guess (rules 3, 13); no official source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507849",
+    "reason": "incidental TV broadcast banter about BTS at NYC Times Square; no BTS news fact, not an official or confirmed source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507850",
+    "reason": "duplicate: New Year message already posted as tg-Crazy_Koreans_507772; year-end Pollstar ranking covered by tg-Crazy_Koreans_507550; tour recap adds no new confirmed date",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507851",
+    "reason": "fan streaming-milestone tally from a fan playlist; not official news, no second source",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiX0FVX3lxTE4xSmhjYkQtZlY3RWc5SXdrbDVhWnk2M25Ram5FelBJTFdIZDZoaERuVU02Q2JweV9KUGVqTXBsdnRfSTVOUlQ3N",
+    "reason": "no content: headline-only Weverse fan letter entry with no details",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMipgFBVV95cUxPT0pLZVIyRVpjZUZfejYwT3VKTkJpV2luQmNIVEJJUDY5UFMtcEk1T0tOWHNjeFcyelBrUUE4SlpFMndEUHVST",
+    "reason": "box-office tracker (Sacnilk) for a cinema live viewing: unreliable source, business-style figures, no official confirmation",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMiO0FVX3lxTFAzZEIyZVpLNTBxeWZJX1pkdC1MNnhrSkRQc3JEQUdVaGNCVHQzM2NHZjN6bllVYVBNZ2VR",
+    "reason": "vague headline from a TikTok-hosting aggregator (Howl.Link); no concrete news fact",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMimAFBVV95cUxOVFlObkVYcGpBa0pYdjMwZ1JOUnUtOUNYUFh5QzVXVHprdDJIOGRsallRNko5QU4xa0hQY3RhT2FVQk9WaThwV",
+    "reason": "tour total 4.83M fans / 77 shows (Tempo.co): not confirmed; WebSearch found Billboard-based figures of 3.82M tickets / 62 shows, conflicting data, no verifiable second outlet (rule 2)",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMi0wFBVV95cUxOOEVaY3JtOVhfZmFyNUdvQ0otVXVCS2JtNG5hZFU5TU5MdE1uX2Z3SllISVRlVS1qUWxZZWd3ZmtINFJJeWVOT",
+    "reason": "duplicate: Jimin's 2027 Instagram photos already posted as tg-koreaworld111_58965 (Dec 31); same post, no new detail",
+    "run": "2027-01-01"
+  },
+  {
+    "id": "rss-Google_News_EN-CBMimgFBVV95cUxNM0pfMll4UGI0SENCaVJIc1o1TUQ5V3dvdDh0SENEcmNDY3pCeksxYmFZYkZpeDh1QnRkdWVjdlpfU3VsUC04b",
+    "reason": "tour total 4.8M fans / 77 sellouts (Variety): figure not verifiable; conflicting with Billboard-based 3.82M tickets / 62 shows; no confirmed second outlet (rule 2)",
+    "run": "2027-01-01"
   }
 ]
