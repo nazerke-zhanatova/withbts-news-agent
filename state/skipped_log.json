@@ -2498,5 +2498,55 @@
     "id": "tg-btsnewsru0_84976",
     "reason": "filter: no text (photo or video only)",
     "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507935",
+    "reason": "Jin asai-bowl banter clip (aggregator, fan-recorded, no official or 2-outlet source found by WebSearch; no all-7 photo); same series as held 507930-507934 (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507936",
+    "reason": "asai-bowl banter clip (aggregator, fan-recorded, no official or 2-outlet source found by WebSearch; no all-7 photo); same series (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507937",
+    "reason": "asai-bowl reaction clip (aggregator, fan-recorded, no official or 2-outlet source found by WebSearch; no all-7 photo); same series (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507938",
+    "reason": "asai-bowl clip with fan joke caption (aggregator, fan-recorded, no official or 2-outlet source; no all-7 photo); same series (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507939",
+    "reason": "asai-bowl banter clip (aggregator, fan-recorded, no official or 2-outlet source found by WebSearch; no all-7 photo); same series (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507940",
+    "reason": "asai-bowl banter clip (aggregator, fan-recorded, no official or 2-outlet source found by WebSearch; no all-7 photo); same series (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507941",
+    "reason": "asai-bowl banter clip (aggregator, fan-recorded, no official or 2-outlet source found by WebSearch; no all-7 photo); same series (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507942",
+    "reason": "asai-bowl fan joke clip (aggregator, fan-recorded, no official or 2-outlet source; no all-7 photo); same series (rules 1, 12b)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84893",
+    "reason": "Jakarta tour wrap-up and return to Korea: Jakarta shows already covered in posted.json; return home is private travel, not an arrival in a concert city (rule 3, precedent tg-btsnewsru0/84903 class of airport-return skips); Russian aggregator only",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84903",
+    "reason": "Yoongi return to Korea after Jakarta: private travel, not an arrival in a concert city (rule 3); aggregator only",
+    "run": "2027-01-02"
   }
 ]
