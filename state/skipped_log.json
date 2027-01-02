@@ -2498,5 +2498,30 @@
     "id": "tg-btsnewsru0_84903",
     "reason": "Yoongi return to Korea after Jakarta: private travel, not an arrival in a concert city (rule 3); aggregator only",
     "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84949",
+    "reason": "J-hope Weverse year-end letter already posted (tg-koreaworld111_59015, 2027-01-01); aggregator item",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84960",
+    "reason": "BTS New Year 2027 video already posted (tg-Crazy_Koreans_507772, 2027-01-01); aggregator item",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84924",
+    "reason": "V Instagram stories clips with only a one-word caption, no news content; aggregator item not included in digest",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507950",
+    "reason": "D'FESTA THE ORIGIN Tokyo instant-print autographs: only a merch/event card graphic with several artists, no clean BTS member photo; aggregator item not included in digest",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507951",
+    "reason": "J-hope Instagram 58M followers: only a profile screenshot, no member photo; aggregator item not included in digest",
+    "run": "2027-01-02"
   }
 ]
