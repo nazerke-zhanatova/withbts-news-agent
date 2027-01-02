@@ -2498,5 +2498,50 @@
     "id": "tg-Crazy_Koreans_508082",
     "reason": "filter: not about BTS",
     "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507984",
+    "reason": "Aggregator digest of 1 Jan news: New Year message and RM live already posted; Sao Paulo episode 2 is the same held Run BTS 2.0 item (no usable photo under rule 5); SFMOMA photo and Spotify goals are vague with no verified detail; SUGA donation is fan-side news, not BTS news",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507985",
+    "reason": "Repost of the same 1 Jan digest (507984), duplicate",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507986",
+    "reason": "Jung Kook Instagram story screenshots: text-only New Year wishes, no usable photo of the member with certainty (rule 5); one of several repeats",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507988",
+    "reason": "Jung Kook Instagram story screenshot (New Year wish), no usable photo of the member (rule 5); repeat of the same story set",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507990",
+    "reason": "Jung Kook Instagram story screenshot (New Year wish), no usable photo of the member (rule 5); repeat of the same story set",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507992",
+    "reason": "Jung Kook Instagram story screenshots: text-only screens, low news value; member photo not usable (rule 5)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59064",
+    "reason": "Repost of the Jung Kook Instagram story set, duplicate of 507986-507992",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59112",
+    "reason": "Repost of the Jung Kook Instagram story set, duplicate and truncated",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508015",
+    "reason": "SUGA Instagram Jakarta photo set: no caption naming who is pictured and the members cannot be identified with certainty from the frames (rule 5 photo identification)",
+    "run": "2027-01-02"
   }
 ]
