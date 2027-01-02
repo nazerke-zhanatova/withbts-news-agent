@@ -2498,5 +2498,15 @@
     "id": "tg-Crazy_Koreans_508066",
     "reason": "filter: same story already looked at",
     "run": "2027-01-02"
-  }
+  },
+  {"id": "tg-btsnewsru0_84966", "reason": "New Year greeting from aggregator, no news", "run": "2027-01-02"},
+  {"id": "tg-btsnewsru0_84995", "reason": "Suga New Year story: photos show a cat, no member in the photo; New Year wishes already posted", "run": "2027-01-02"},
+  {"id": "tg-btsnewsru0_84997", "reason": "Namjoon Instagram story: photos show food and a plush toy, no member in the photo; New Year wishes already posted", "run": "2027-01-02"},
+  {"id": "tg-Crazy_Koreans_507954", "reason": "iTunes chart position from a fan channel only, not verified by a second outlet", "run": "2027-01-02"},
+  {"id": "tg-Crazy_Koreans_507956", "reason": "Namjoon 10-year anniversary of a song; quotes a personal low period (sensitive), no official source", "run": "2027-01-02"},
+  {"id": "tg-Crazy_Koreans_507957", "reason": "Jimin comment under a fan video, not news", "run": "2027-01-02"},
+  {"id": "tg-Crazy_Koreans_507959", "reason": "Year-end stats list: 5.9B ARIRANG and Hanteo/ELLE figures not verified by two outlets; 10B annual Spotify milestone is from Oct 2026 (Khan) and no all-7 photo found", "run": "2027-01-02"},
+  {"id": "tg-Crazy_Koreans_507960", "reason": "SFMOMA RM exhibition already posted 2026-12-23; first collection work is not new news", "run": "2027-01-02"},
+  {"id": "tg-Crazy_Koreans_507962", "reason": "Hublot watch compilation from fan and fashion channels; no official source or second outlet; Hublot ambassador news already posted 2026-11-26", "run": "2027-01-02"},
+  {"id": "tg-Crazy_Koreans_507972", "reason": "Part 2 of the same Hublot watch compilation; same reason", "run": "2027-01-02"}
 ]
