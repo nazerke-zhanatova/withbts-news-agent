@@ -1,50 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_507093",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507094",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507095",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507098",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507099",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507102",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507103",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507104",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507105",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_507106",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
@@ -2497,6 +2452,51 @@
   {
     "id": "tg-Crazy_Koreans_508015",
     "reason": "SUGA Instagram Jakarta photo set: no caption naming who is pictured and the members cannot be identified with certainty from the frames (rule 5 photo identification)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507986",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507988",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507990",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507992",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59064",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59068",
+    "reason": "filter: link already used in a post",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59112",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508015",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508023",
+    "reason": "filter: same story already looked at",
     "run": "2027-01-02"
   }
 ]
