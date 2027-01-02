@@ -1,40 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_507058",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507061",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507062",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507065",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507066",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507067",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507068",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_507070",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
@@ -2497,6 +2462,41 @@
   {
     "id": "tg-Crazy_Koreans_507953",
     "reason": "same fan-donation story (Korea University and Seoul National University hospitals, Jin and RM donations from 2025); fan charity, not new member news, single fan-channel source (rules 1, 2)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59082",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59072",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59102",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59092",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-koreaworld111_59113",
+    "reason": "filter: no text (photo or video only)",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508013",
+    "reason": "filter: not about BTS",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508014",
+    "reason": "filter: not about BTS",
     "run": "2027-01-02"
   }
 ]
