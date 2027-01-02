@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_507070",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507071",
-    "reason": "filter: not about BTS",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-koreaworld111_58858",
-    "reason": "J-hope soundcheck stories; no verifiable member photo (only a crowd shot), low news value",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-koreaworld111_58859",
-    "reason": "soundcheck photos are fan-watermarked; members not identifiable, no confirmed group photo",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-koreaworld111_58870",
     "reason": "duplicate of tg-koreaworld111_58858 (same J-hope soundcheck story)",
     "run": "2026-12-29"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_508014",
     "reason": "filter: not about BTS",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508036",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508046",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508056",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508066",
+    "reason": "filter: same story already looked at",
     "run": "2027-01-02"
   }
 ]
