@@ -2498,5 +2498,15 @@
     "id": "tg-Crazy_Koreans_508081",
     "reason": "filter: not about BTS",
     "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507982",
+    "reason": "SWIM on Times Square New Year show: no 2027 lineup or BTS performance confirmed by any outlet found; fan channel only",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507983",
+    "reason": "Schedule from fan channel: Melbourne/Sydney/Hong Kong/Manila dates partly confirmed, but Sapporo and 2027 Tokyo dates not found in official or news sources; no official schedule to convert times from",
+    "run": "2027-01-02"
   }
 ]
