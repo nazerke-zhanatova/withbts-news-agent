@@ -1,25 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_507036",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507037",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507039",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
-    "id": "tg-Crazy_Koreans_507040",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_507041",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
@@ -2497,6 +2477,26 @@
   {
     "id": "tg-Crazy_Koreans_507951",
     "reason": "J-hope Instagram 58M followers: only a profile screenshot, no member photo; aggregator item not included in digest",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84919",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84939",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_507951",
+    "reason": "filter: same story already looked at",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-btsnewsru0_84986",
+    "reason": "filter: same story already looked at",
     "run": "2027-01-02"
   }
 ]
