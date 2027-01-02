@@ -1,10 +1,5 @@
 [
   {
-    "id": "tg-Crazy_Koreans_507082",
-    "reason": "filter: no text (photo or video only)",
-    "run": "2026-12-29"
-  },
-  {
     "id": "tg-Crazy_Koreans_507083",
     "reason": "filter: not about BTS",
     "run": "2026-12-29"
@@ -2497,6 +2492,11 @@
   {
     "id": "tg-Crazy_Koreans_507983",
     "reason": "Schedule from fan channel: Melbourne/Sydney/Hong Kong/Manila dates partly confirmed, but Sapporo and 2027 Tokyo dates not found in official or news sources; no official schedule to convert times from",
+    "run": "2027-01-02"
+  },
+  {
+    "id": "tg-Crazy_Koreans_508082",
+    "reason": "filter: not about BTS",
     "run": "2027-01-02"
   }
 ]
