@@ -1313,3 +1313,9 @@ The V birthday posts from today (tg-koreaworld111_58866 and _58873) already cove
 ## 2027-01-01 run (candidates: Crazy_Koreans 507912 to 507922, 10 items, all aggregator): 0 posts queued
 
 1. **Acai bowl cooking clip series (507912 to 507922), all skipped.** Fan-relayed captions and clips with fan credits (cr), no official or news-media source in the run. WebSearch found no coverage of a "secret friend" acai bowl video. If an official Weverse or YouTube post or a news article appears later, these can be re-checked.
+
+## 2027-01-02 run (candidates: 10 items, btsnewsru0 and Crazy_Koreans aggregators, 1 Jan 2027): 1 post queued
+
+1. **Queued: V Weverse New Year live (tg-btsnewsru0_84951, queue/tg-btsnewsru0_84951.json).** Posted as a video (tg_video_from the btsnewsru0 repost of the live), with V's Weverse frame as the still and image_credit "V Weverse". The text only quotes the two lines in the relay ("you worked hard in 2026", "Happy New Year") and does not name the time of the live. Please check the live on V's Weverse if you want the exact wording, and confirm the still frame is V (the candidate gives no caption, the face is visible in the frame).
+2. **Held: Jimin Weverse New Year letter (tg-btsnewsru0_84956, 84959).** Real member post, but no usable Jimin photo: the two local frames are a back view of a person in a shirt with printed text and a microphone, neither can be confirmed as Jimin. The letter also mentions completing military service (rule 15). If you send a verified Jimin photo and approve the military line, a post with needs_approval can go out.
+3. **Skipped: 00:00 lyric countdown note (84964), donation stories (Crazy_Koreans 507952, 507953).** The donations are fan-organised charity around SUGA's and other members' hospital gifts, relayed by one fan channel, not member news.
